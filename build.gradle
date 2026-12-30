@@ -1,0 +1,90 @@
+plugins {
+    id 'java-library'
+    id 'maven-publish'
+}
+
+group = 'io.github.syncro'
+version = '0.1.0'
+
+repositories { mavenCentral() }
+
+// UNIGINE project directory (the one with bin/, data/ and include/): -PunigineSdk=..., gradle.properties or $UNIGINE_SDK
+def sdkPath = providers.gradleProperty('unigineSdk').orElse(providers.environmentVariable('UNIGINE_SDK'))
+def sdk = sdkPath.getOrElse('UNIGINE_SDK-is-not-set')
+def needsSdk = { if (!sdkPath.present) throw new GradleException('Set unigineSdk or UNIGINE_SDK to a UNIGINE project directory') }
+
+java {
+    toolchain { languageVersion = JavaLanguageVersion.of(25) }
+    withSourcesJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 22          // first release with the final Foreign Function & Memory API
+    options.encoding = 'UTF-8'
+}
+
+sourceSets {
+    main.java.srcDir 'src/generated/java'
+    examples {
+        compileClasspath += main.output
+        runtimeClasspath += main.output
+    }
+}
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.13.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.register('generate', Exec) {
+    description = 'Regenerates src/generated/java from the SDK headers (needs g++ and Python with libclang).'
+    doFirst needsSdk
+    commandLine providers.gradleProperty('python').getOrElse('python3'), 'generator/generate.py',
+            '--sdk', sdk, '--out', 'src/generated/java', '--report', 'generator/report.txt'
+}
+
+test {
+    doFirst needsSdk
+    useJUnitPlatform()
+    forkEvery = 1                 // one engine per process
+    maxParallelForks = 4
+    jvmArgs '--enable-native-access=ALL-UNNAMED'
+    systemProperty 'unigine.bin', "$sdk/bin"
+    systemProperty 'unigine.data', "$sdk/data"
+    workingDir = projectDir
+    testLogging { events 'passed', 'failed', 'skipped'; exceptionFormat = 'full' }
+}
+
+tasks.register('runExample', JavaExec) {
+    description = 'Runs an example: -Pexample=SpinningBoxes'
+    doFirst needsSdk
+    javaLauncher = javaToolchains.launcherFor(java.toolchain)
+    classpath = sourceSets.examples.runtimeClasspath
+    systemProperties System.properties.subMap(['screenshot'])
+    mainClass = 'org.unigine.examples.' + providers.gradleProperty('example').getOrElse('SpinningBoxes')
+    jvmArgs '--enable-native-access=ALL-UNNAMED'
+    systemProperty 'unigine.bin', "$sdk/bin"
+    systemProperty 'unigine.data', "$sdk/data"
+}
+
+// ./gradlew publish -PpagesDir=<checkout of the gh-pages branch>
+publishing {
+    publications {
+        maven(MavenPublication) {
+            from components.java
+            pom {
+                name = 'unigine-java'
+                description = 'Unofficial Java (FFM API) bindings for the UNIGINE 2.22 engine'
+                url = 'https://github.com/syncro/unigine-java'
+                scm { url = 'https://github.com/syncro/unigine-java' }
+            }
+        }
+    }
+    repositories {
+        maven {
+            name = 'pages'
+            url = providers.gradleProperty('pagesDir').map { file(it).toURI() }.getOrElse(layout.buildDirectory.dir('repo').get().asFile.toURI())
+        }
+    }
+}

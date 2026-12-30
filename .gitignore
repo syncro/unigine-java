@@ -1,0 +1,7 @@
+.gradle/
+build/
+.idea/
+__pycache__/
+*.log
+# machine-specific, see gradle.properties.example
+/gradle.properties

@@ -1,0 +1,2 @@
+WidgetButton.getImage
+WidgetButton.getStyleImage
