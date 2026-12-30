@@ -41,7 +41,9 @@ applies to it. `src/generated/java` is derived from the declarations in the UNIG
 ### 1. UNIGINE
 
 1. Install the [UNIGINE SDK Browser](https://unigine.com/get-unigine/), sign in and install SDK 2.22.0.2.
-2. Create a C++ project: *Templates*, choose a template, *Create Project*, set *Precision* to *Double*.
+2. Create a C++ project: *Templates*, choose a template, *Create Project*, set *Precision* to *Double*. It is only used for its
+   engine files and resources, see [Working with a UNIGINE project](#working-with-a-unigine-project). There is no C++ to write
+   or compile.
 3. Keep the SDK Browser running while you develop. The engine library in a project's `bin/` is a development build, which checks
    the license through the SDK Browser: without it a window shows "Failed to connect to SDK Browser", and a headless run quits by
    itself after a few seconds. Release builds of the engine, in `bin/` of the SDK itself, do not need the SDK Browser.
@@ -88,6 +90,19 @@ Pass these options to the JVM (the `UNIGINE_BIN` variable works instead of `unig
 and give the engine the data directory: `Engine.options().dataPath(Path.of("<project>/data"))`. For runs without a window use
 `Engine.options().headless()`; `-video_offscreen` is not supported by the Community edition.
 
+## Working with a UNIGINE project
+
+Use the project for resources and Java for code:
+
+- **UNIGINE project, SDK Browser and UnigineEditor**: worlds, materials, meshes, textures, lighting and render settings, all
+  stored in `<project>/data`.
+- **Java project**: all game logic. Load a world with `World.loadWorld("name")` and find its nodes with
+  `World.getNodeByName("name")`.
+
+The C++ sources that the project template creates can be ignored. C++ components assigned to nodes in the editor do not run in a
+Java application; write that logic in Java. C++ is only needed for what the bindings do not cover, such as engine and editor
+plugins (see [How it works](#how-it-works)).
+
 ## Building from source
 
 Copy `gradle.properties.example` to `gradle.properties` and set `unigineSdk` to `<project>`, or set `UNIGINE_SDK`.
@@ -126,6 +141,11 @@ World.getRootNodes(list);
 Vector<Node> vector = new Vector<>();       // java.util.Vector works too
 World.getRootNodes(vector);
 ```
+
+These are lists, unrelated to the Java Vector API (`jdk.incubator.vector`), which computes on several numbers with one CPU
+instruction (SIMD). The bindings do not use that API: it is still an incubator module in JDK 25, so every application would need
+`--add-modules jdk.incubator.vector`. You can use it in your own code for bulk calculations, for example on thousands of
+particles or vertices. For 3D math use the records in `org.unigine.math`, such as `Vec3f` and `Mat4d`.
 
 An overload whose Java signature would clash gets a trailing `_`, for example `World.getIntersection_(bounds, objects)`.
 
