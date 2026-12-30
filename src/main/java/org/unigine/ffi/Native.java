@@ -1,5 +1,11 @@
 package org.unigine.ffi;
 
+import java.io.EOFException;
+import java.io.IOException;
+import java.io.UncheckedIOException;
+import java.nio.ByteBuffer;
+import java.nio.ByteOrder;
+import java.nio.channels.FileChannel;
 import java.lang.foreign.*;
 import java.lang.invoke.MethodHandle;
 import java.nio.file.Files;
@@ -32,7 +38,41 @@ public final class Native {
             Path p = Path.of(dir).toAbsolutePath().normalize();
             if (!Files.isReadable(p.resolve(Abi.LIBRARY)))
                 throw new UnsatisfiedLinkError(Abi.LIBRARY + " not found in " + p);
+            int exported = exportedSymbols(p.resolve(Abi.LIBRARY));
+            if (exported != Abi.EXPORTED_SYMBOLS) throw new UnsatisfiedLinkError(
+                    "These bindings are for UNIGINE SDK " + Abi.SDK_RELEASE + ", but " + p.resolve(Abi.LIBRARY)
+                    + " is from another release (" + exported + " exported symbols instead of " + Abi.EXPORTED_SYMBOLS
+                    + "). Use the matching unigine-java version, or run ./gradlew generate");
             return p;
+        }
+
+        /**
+         * Counts the defined entries of the ELF section .dynsym. Hotfix releases of the SDK report the same version but may
+         * insert enum constants, which would silently give calls another meaning.
+         */
+        private static int exportedSymbols(Path lib) {
+            try (FileChannel c = FileChannel.open(lib)) {
+                ByteBuffer h = read(c, 0, 64);
+                long sections = h.getLong(40);
+                int entry = h.getShort(58) & 0xffff, n = h.getShort(60) & 0xffff;
+                ByteBuffer t = read(c, sections, entry * n);
+                for (int i = 0; i < n; i++) {
+                    if (t.getInt(i * entry + 4) != 11) continue;            // SHT_DYNSYM
+                    ByteBuffer s = read(c, t.getLong(i * entry + 24), (int) t.getLong(i * entry + 32));
+                    int count = 0;
+                    for (int e = 0; e < s.limit(); e += 24) if (s.getShort(e + 6) != 0) count++;
+                    return count;
+                }
+                return 0;
+            } catch (IOException e) {
+                throw new UncheckedIOException(e);
+            }
+        }
+
+        private static ByteBuffer read(FileChannel c, long offset, int size) throws IOException {
+            ByteBuffer b = ByteBuffer.allocate(size).order(ByteOrder.LITTLE_ENDIAN);
+            while (b.hasRemaining()) if (c.read(b, offset + b.position()) < 0) throw new EOFException();
+            return b.flip();
         }
     }
 
@@ -41,7 +81,7 @@ public final class Native {
 
     public static MemorySegment symbol(String name) {
         return Lib.LOOKUP.find(name).orElseThrow(() -> new UnsatisfiedLinkError(name + " is missing from " + Abi.LIBRARY
-                + "; the bindings were generated for UNIGINE " + Abi.ENGINE_VERSION));
+                + "; the bindings were generated for UNIGINE SDK " + Abi.SDK_RELEASE));
     }
 
     public static MethodHandle link(FunctionDescriptor fd) { return LINKER.downcallHandle(fd); }

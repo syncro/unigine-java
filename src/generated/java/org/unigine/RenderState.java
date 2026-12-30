@@ -78,75 +78,77 @@ public final class RenderState {
     private static final MemorySegment F6 = Native.symbol("_ZN7Unigine11RenderState11clearBufferEiRKNS_4Math4vec4Efi");
     private static final MemorySegment F7 = Native.symbol("_ZN7Unigine11RenderState8dispatchEiii");
     private static final MemorySegment F8 = Native.symbol("_ZN7Unigine11RenderState6renderENS0_11RENDER_MODEEiiii");
-    private static final MemorySegment F9 = Native.symbol("_ZN7Unigine11RenderState15setVertexBufferEiRKNS_3PtrINS_16StructuredBufferEEEii");
-    private static final MemorySegment F10 = Native.symbol("_ZN7Unigine11RenderState14setIndexBufferERKNS_3PtrINS_16StructuredBufferEEEii");
-    private static final MemorySegment F11 = Native.symbol("_ZN7Unigine11RenderState9saveStateEv");
-    private static final MemorySegment F12 = Native.symbol("_ZN7Unigine11RenderState12restoreStateEv");
-    private static final MemorySegment F13 = Native.symbol("_ZN7Unigine11RenderState11flushStatesEv");
-    private static final MemorySegment F14 = Native.symbol("_ZN7Unigine11RenderState11flushRenderEv");
-    private static final MemorySegment F15 = Native.symbol("_ZN7Unigine11RenderState11setViewportEiiii");
-    private static final MemorySegment F16 = Native.symbol("_ZN7Unigine11RenderState8getWidthEv");
-    private static final MemorySegment F17 = Native.symbol("_ZN7Unigine11RenderState9getHeightEv");
-    private static final MemorySegment F18 = Native.symbol("_ZN7Unigine11RenderState9getCoordXEv");
-    private static final MemorySegment F19 = Native.symbol("_ZN7Unigine11RenderState9getCoordYEv");
-    private static final MemorySegment F20 = Native.symbol("_ZN7Unigine11RenderState14setScissorTestEffff");
-    private static final MemorySegment F21 = Native.symbol("_ZN7Unigine11RenderState14setScissorTestERKNS_4Math4vec4E");
-    private static final MemorySegment F22 = Native.symbol("_ZN7Unigine11RenderState14setScissorTestERKNS_4Math5ivec4E");
-    private static final MemorySegment F23 = Native.symbol("_ZN7Unigine11RenderState14getScissorTestEv");
-    private static final MemorySegment F24 = Native.symbol("_ZN7Unigine11RenderState35setConservativeRasterizationEnabledEb");
-    private static final MemorySegment F25 = Native.symbol("_ZN7Unigine11RenderState34isConservativeRasterizationEnabledEv");
-    private static final MemorySegment F26 = Native.symbol("_ZN7Unigine11RenderState13setBufferMaskEii");
-    private static final MemorySegment F27 = Native.symbol("_ZN7Unigine11RenderState13getBufferMaskEi");
-    private static final MemorySegment F28 = Native.symbol("_ZN7Unigine11RenderState12setDepthFuncEi");
-    private static final MemorySegment F29 = Native.symbol("_ZN7Unigine11RenderState12getDepthFuncEv");
-    private static final MemorySegment F30 = Native.symbol("_ZN7Unigine11RenderState13setDepthWriteEb");
-    private static final MemorySegment F31 = Native.symbol("_ZN7Unigine11RenderState12isDepthWriteEv");
-    private static final MemorySegment F32 = Native.symbol("_ZN7Unigine11RenderState14setStencilFuncEi");
-    private static final MemorySegment F33 = Native.symbol("_ZN7Unigine11RenderState14getStencilFuncEv");
-    private static final MemorySegment F34 = Native.symbol("_ZN7Unigine11RenderState14setStencilPassEi");
-    private static final MemorySegment F35 = Native.symbol("_ZN7Unigine11RenderState14getStencilPassEv");
-    private static final MemorySegment F36 = Native.symbol("_ZN7Unigine11RenderState13setStencilRefEi");
-    private static final MemorySegment F37 = Native.symbol("_ZN7Unigine11RenderState13getStencilRefEv");
-    private static final MemorySegment F38 = Native.symbol("_ZN7Unigine11RenderState12setBlendFuncEiii");
-    private static final MemorySegment F39 = Native.symbol("_ZN7Unigine11RenderState15setBlendSrcFuncEi");
-    private static final MemorySegment F40 = Native.symbol("_ZN7Unigine11RenderState15getBlendSrcFuncEv");
-    private static final MemorySegment F41 = Native.symbol("_ZN7Unigine11RenderState16setBlendDestFuncEi");
-    private static final MemorySegment F42 = Native.symbol("_ZN7Unigine11RenderState16getBlendDestFuncEv");
-    private static final MemorySegment F43 = Native.symbol("_ZN7Unigine11RenderState17setBlendOperationEi");
-    private static final MemorySegment F44 = Native.symbol("_ZN7Unigine11RenderState17getBlendOperationEv");
-    private static final MemorySegment F45 = Native.symbol("_ZN7Unigine11RenderState20setBlendAlphaSrcFuncEi");
-    private static final MemorySegment F46 = Native.symbol("_ZN7Unigine11RenderState20getBlendAlphaSrcFuncEv");
-    private static final MemorySegment F47 = Native.symbol("_ZN7Unigine11RenderState18setBlendFuncBufferEiiii");
-    private static final MemorySegment F48 = Native.symbol("_ZN7Unigine11RenderState21getBlendSrcFuncBufferEi");
-    private static final MemorySegment F49 = Native.symbol("_ZN7Unigine11RenderState22getBlendDestFuncBufferEi");
-    private static final MemorySegment F50 = Native.symbol("_ZN7Unigine11RenderState23getBlendOperationBufferEi");
-    private static final MemorySegment F51 = Native.symbol("_ZN7Unigine11RenderState26getBlendAlphaSrcFuncBufferEi");
-    private static final MemorySegment F52 = Native.symbol("_ZN7Unigine11RenderState26setBlendAlphaSrcFuncBufferEii");
-    private static final MemorySegment F53 = Native.symbol("_ZN7Unigine11RenderState15setPolygonFrontEi");
-    private static final MemorySegment F54 = Native.symbol("_ZN7Unigine11RenderState15getPolygonFrontEv");
-    private static final MemorySegment F55 = Native.symbol("_ZN7Unigine11RenderState14setPolygonCullEi");
-    private static final MemorySegment F56 = Native.symbol("_ZN7Unigine11RenderState14getPolygonCullEv");
-    private static final MemorySegment F57 = Native.symbol("_ZN7Unigine11RenderState14setPolygonFillEi");
-    private static final MemorySegment F58 = Native.symbol("_ZN7Unigine11RenderState14getPolygonFillEv");
-    private static final MemorySegment F59 = Native.symbol("_ZN7Unigine11RenderState16setPolygonOffsetEff");
-    private static final MemorySegment F60 = Native.symbol("_ZN7Unigine11RenderState14setPolygonBiasEf");
-    private static final MemorySegment F61 = Native.symbol("_ZN7Unigine11RenderState14getPolygonBiasEv");
-    private static final MemorySegment F62 = Native.symbol("_ZN7Unigine11RenderState15setPolygonSlopeEf");
-    private static final MemorySegment F63 = Native.symbol("_ZN7Unigine11RenderState15getPolygonSlopeEv");
-    private static final MemorySegment F64 = Native.symbol("_ZN7Unigine11RenderState13setAnisotropyEi");
-    private static final MemorySegment F65 = Native.symbol("_ZN7Unigine11RenderState13getAnisotropyEv");
-    private static final MemorySegment F66 = Native.symbol("_ZN7Unigine11RenderState9setShaderERKNS_3PtrINS_6ShaderEEE");
-    private static final MemorySegment F67 = Native.symbol("_ZN7Unigine11RenderState9getShaderEv");
-    private static final MemorySegment F68 = Native.symbol("_ZN7Unigine11RenderState11setMaterialERKNS_3PtrINS_8MaterialEEE");
-    private static final MemorySegment F69 = Native.symbol("_ZN7Unigine11RenderState11getMaterialEv");
-    private static final MemorySegment F70 = Native.symbol("_ZN7Unigine11RenderState11setMaterialENS_6Render4PASSERKNS_3PtrINS_8MaterialEEE");
-    private static final MemorySegment F71 = Native.symbol("_ZN7Unigine11RenderState10setTextureEiiRKNS_3PtrINS_7TextureEEE");
-    private static final MemorySegment F72 = Native.symbol("_ZN7Unigine11RenderState10setTextureEiiRKNS_3PtrINS_7TextureEEEi");
-    private static final MemorySegment F73 = Native.symbol("_ZN7Unigine11RenderState19setStructuredBufferEiRKNS_3PtrINS_16StructuredBufferEEE");
-    private static final MemorySegment F74 = Native.symbol("_ZN7Unigine11RenderState10getTextureEi");
-    private static final MemorySegment F75 = Native.symbol("_ZN7Unigine11RenderState19getStructuredBufferEi");
-    private static final MemorySegment F76 = Native.symbol("_ZN7Unigine11RenderState21getScreenDepthTextureEv");
-    private static final MemorySegment F77 = Native.symbol("_ZN7Unigine11RenderState21getScreenColorTextureEv");
+    private static final MemorySegment F9 = Native.symbol("_ZN7Unigine11RenderState16dispatchIndirectERKNS_3PtrINS_16StructuredBufferEEEi");
+    private static final MemorySegment F10 = Native.symbol("_ZN7Unigine11RenderState14renderIndirectENS0_11RENDER_MODEERKNS_3PtrINS_16StructuredBufferEEEi");
+    private static final MemorySegment F11 = Native.symbol("_ZN7Unigine11RenderState15setVertexBufferEiRKNS_3PtrINS_16StructuredBufferEEEii");
+    private static final MemorySegment F12 = Native.symbol("_ZN7Unigine11RenderState14setIndexBufferERKNS_3PtrINS_16StructuredBufferEEEii");
+    private static final MemorySegment F13 = Native.symbol("_ZN7Unigine11RenderState9saveStateEv");
+    private static final MemorySegment F14 = Native.symbol("_ZN7Unigine11RenderState12restoreStateEv");
+    private static final MemorySegment F15 = Native.symbol("_ZN7Unigine11RenderState11flushStatesEv");
+    private static final MemorySegment F16 = Native.symbol("_ZN7Unigine11RenderState11flushRenderEv");
+    private static final MemorySegment F17 = Native.symbol("_ZN7Unigine11RenderState11setViewportEiiii");
+    private static final MemorySegment F18 = Native.symbol("_ZN7Unigine11RenderState8getWidthEv");
+    private static final MemorySegment F19 = Native.symbol("_ZN7Unigine11RenderState9getHeightEv");
+    private static final MemorySegment F20 = Native.symbol("_ZN7Unigine11RenderState9getCoordXEv");
+    private static final MemorySegment F21 = Native.symbol("_ZN7Unigine11RenderState9getCoordYEv");
+    private static final MemorySegment F22 = Native.symbol("_ZN7Unigine11RenderState14setScissorTestEffff");
+    private static final MemorySegment F23 = Native.symbol("_ZN7Unigine11RenderState14setScissorTestERKNS_4Math4vec4E");
+    private static final MemorySegment F24 = Native.symbol("_ZN7Unigine11RenderState14setScissorTestERKNS_4Math5ivec4E");
+    private static final MemorySegment F25 = Native.symbol("_ZN7Unigine11RenderState14getScissorTestEv");
+    private static final MemorySegment F26 = Native.symbol("_ZN7Unigine11RenderState35setConservativeRasterizationEnabledEb");
+    private static final MemorySegment F27 = Native.symbol("_ZN7Unigine11RenderState34isConservativeRasterizationEnabledEv");
+    private static final MemorySegment F28 = Native.symbol("_ZN7Unigine11RenderState13setBufferMaskEii");
+    private static final MemorySegment F29 = Native.symbol("_ZN7Unigine11RenderState13getBufferMaskEi");
+    private static final MemorySegment F30 = Native.symbol("_ZN7Unigine11RenderState12setDepthFuncEi");
+    private static final MemorySegment F31 = Native.symbol("_ZN7Unigine11RenderState12getDepthFuncEv");
+    private static final MemorySegment F32 = Native.symbol("_ZN7Unigine11RenderState13setDepthWriteEb");
+    private static final MemorySegment F33 = Native.symbol("_ZN7Unigine11RenderState12isDepthWriteEv");
+    private static final MemorySegment F34 = Native.symbol("_ZN7Unigine11RenderState14setStencilFuncEi");
+    private static final MemorySegment F35 = Native.symbol("_ZN7Unigine11RenderState14getStencilFuncEv");
+    private static final MemorySegment F36 = Native.symbol("_ZN7Unigine11RenderState14setStencilPassEi");
+    private static final MemorySegment F37 = Native.symbol("_ZN7Unigine11RenderState14getStencilPassEv");
+    private static final MemorySegment F38 = Native.symbol("_ZN7Unigine11RenderState13setStencilRefEi");
+    private static final MemorySegment F39 = Native.symbol("_ZN7Unigine11RenderState13getStencilRefEv");
+    private static final MemorySegment F40 = Native.symbol("_ZN7Unigine11RenderState12setBlendFuncEiii");
+    private static final MemorySegment F41 = Native.symbol("_ZN7Unigine11RenderState15setBlendSrcFuncEi");
+    private static final MemorySegment F42 = Native.symbol("_ZN7Unigine11RenderState15getBlendSrcFuncEv");
+    private static final MemorySegment F43 = Native.symbol("_ZN7Unigine11RenderState16setBlendDestFuncEi");
+    private static final MemorySegment F44 = Native.symbol("_ZN7Unigine11RenderState16getBlendDestFuncEv");
+    private static final MemorySegment F45 = Native.symbol("_ZN7Unigine11RenderState17setBlendOperationEi");
+    private static final MemorySegment F46 = Native.symbol("_ZN7Unigine11RenderState17getBlendOperationEv");
+    private static final MemorySegment F47 = Native.symbol("_ZN7Unigine11RenderState20setBlendAlphaSrcFuncEi");
+    private static final MemorySegment F48 = Native.symbol("_ZN7Unigine11RenderState20getBlendAlphaSrcFuncEv");
+    private static final MemorySegment F49 = Native.symbol("_ZN7Unigine11RenderState18setBlendFuncBufferEiiii");
+    private static final MemorySegment F50 = Native.symbol("_ZN7Unigine11RenderState21getBlendSrcFuncBufferEi");
+    private static final MemorySegment F51 = Native.symbol("_ZN7Unigine11RenderState22getBlendDestFuncBufferEi");
+    private static final MemorySegment F52 = Native.symbol("_ZN7Unigine11RenderState23getBlendOperationBufferEi");
+    private static final MemorySegment F53 = Native.symbol("_ZN7Unigine11RenderState26getBlendAlphaSrcFuncBufferEi");
+    private static final MemorySegment F54 = Native.symbol("_ZN7Unigine11RenderState26setBlendAlphaSrcFuncBufferEii");
+    private static final MemorySegment F55 = Native.symbol("_ZN7Unigine11RenderState15setPolygonFrontEi");
+    private static final MemorySegment F56 = Native.symbol("_ZN7Unigine11RenderState15getPolygonFrontEv");
+    private static final MemorySegment F57 = Native.symbol("_ZN7Unigine11RenderState14setPolygonCullEi");
+    private static final MemorySegment F58 = Native.symbol("_ZN7Unigine11RenderState14getPolygonCullEv");
+    private static final MemorySegment F59 = Native.symbol("_ZN7Unigine11RenderState14setPolygonFillEi");
+    private static final MemorySegment F60 = Native.symbol("_ZN7Unigine11RenderState14getPolygonFillEv");
+    private static final MemorySegment F61 = Native.symbol("_ZN7Unigine11RenderState16setPolygonOffsetEff");
+    private static final MemorySegment F62 = Native.symbol("_ZN7Unigine11RenderState14setPolygonBiasEf");
+    private static final MemorySegment F63 = Native.symbol("_ZN7Unigine11RenderState14getPolygonBiasEv");
+    private static final MemorySegment F64 = Native.symbol("_ZN7Unigine11RenderState15setPolygonSlopeEf");
+    private static final MemorySegment F65 = Native.symbol("_ZN7Unigine11RenderState15getPolygonSlopeEv");
+    private static final MemorySegment F66 = Native.symbol("_ZN7Unigine11RenderState13setAnisotropyEi");
+    private static final MemorySegment F67 = Native.symbol("_ZN7Unigine11RenderState13getAnisotropyEv");
+    private static final MemorySegment F68 = Native.symbol("_ZN7Unigine11RenderState9setShaderERKNS_3PtrINS_6ShaderEEE");
+    private static final MemorySegment F69 = Native.symbol("_ZN7Unigine11RenderState9getShaderEv");
+    private static final MemorySegment F70 = Native.symbol("_ZN7Unigine11RenderState11setMaterialERKNS_3PtrINS_8MaterialEEE");
+    private static final MemorySegment F71 = Native.symbol("_ZN7Unigine11RenderState11getMaterialEv");
+    private static final MemorySegment F72 = Native.symbol("_ZN7Unigine11RenderState11setMaterialENS_6Render4PASSERKNS_3PtrINS_8MaterialEEE");
+    private static final MemorySegment F73 = Native.symbol("_ZN7Unigine11RenderState10setTextureEiiRKNS_3PtrINS_7TextureEEE");
+    private static final MemorySegment F74 = Native.symbol("_ZN7Unigine11RenderState10setTextureEiiRKNS_3PtrINS_7TextureEEEi");
+    private static final MemorySegment F75 = Native.symbol("_ZN7Unigine11RenderState19setStructuredBufferEiRKNS_3PtrINS_16StructuredBufferEEE");
+    private static final MemorySegment F76 = Native.symbol("_ZN7Unigine11RenderState10getTextureEi");
+    private static final MemorySegment F77 = Native.symbol("_ZN7Unigine11RenderState19getStructuredBufferEi");
+    private static final MemorySegment F78 = Native.symbol("_ZN7Unigine11RenderState21getScreenDepthTextureEv");
+    private static final MemorySegment F79 = Native.symbol("_ZN7Unigine11RenderState21getScreenColorTextureEv");
 
     private RenderState() {}
 
@@ -251,10 +253,28 @@ public final class RenderState {
         }
     }
 
+    /** {@code void dispatchIndirect(const Ptr<StructuredBuffer> & args, int byte_offset)} */
+    public static void dispatchIndirect(StructuredBuffer args, int byte_offset) {
+        try (Scratch s = Scratch.push()) {
+            Shapes.V_AI.H.invokeExact(F9, s.cell(args), byte_offset);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        }
+    }
+
+    /** {@code void renderIndirect(RenderState::RENDER_MODE mode, const Ptr<StructuredBuffer> & args, int byte_offset)} */
+    public static void renderIndirect(RenderState.RENDER_MODE mode, StructuredBuffer args, int byte_offset) {
+        try (Scratch s = Scratch.push()) {
+            Shapes.V_IAI.H.invokeExact(F10, mode.value(), s.cell(args), byte_offset);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        }
+    }
+
     /** {@code void setVertexBuffer(int num, const Ptr<StructuredBuffer> & buffer, int offset, int num_vertex)} */
     public static void setVertexBuffer(int num, StructuredBuffer buffer, int offset, int num_vertex) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_IAII.H.invokeExact(F9, num, s.cell(buffer), offset, num_vertex);
+            Shapes.V_IAII.H.invokeExact(F11, num, s.cell(buffer), offset, num_vertex);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -263,7 +283,7 @@ public final class RenderState {
     /** {@code void setIndexBuffer(const Ptr<StructuredBuffer> & buffer, int offset, int num_indices)} */
     public static void setIndexBuffer(StructuredBuffer buffer, int offset, int num_indices) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AII.H.invokeExact(F10, s.cell(buffer), offset, num_indices);
+            Shapes.V_AII.H.invokeExact(F12, s.cell(buffer), offset, num_indices);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -272,7 +292,7 @@ public final class RenderState {
     /** {@code void saveState()} */
     public static void saveState() {
         try {
-            Shapes.V_.H.invokeExact(F11);
+            Shapes.V_.H.invokeExact(F13);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -281,7 +301,7 @@ public final class RenderState {
     /** {@code void restoreState()} */
     public static void restoreState() {
         try {
-            Shapes.V_.H.invokeExact(F12);
+            Shapes.V_.H.invokeExact(F14);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -290,7 +310,7 @@ public final class RenderState {
     /** {@code void flushStates()} */
     public static void flushStates() {
         try {
-            Shapes.V_.H.invokeExact(F13);
+            Shapes.V_.H.invokeExact(F15);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -299,7 +319,7 @@ public final class RenderState {
     /** {@code void flushRender()} */
     public static void flushRender() {
         try {
-            Shapes.V_.H.invokeExact(F14);
+            Shapes.V_.H.invokeExact(F16);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -308,7 +328,7 @@ public final class RenderState {
     /** {@code void setViewport(int x, int y, int width, int height)} */
     public static void setViewport(int x, int y, int width, int height) {
         try {
-            Shapes.V_IIII.H.invokeExact(F15, x, y, width, height);
+            Shapes.V_IIII.H.invokeExact(F17, x, y, width, height);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -317,7 +337,7 @@ public final class RenderState {
     /** {@code int getWidth()} */
     public static int getWidth() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F16);
+            return (int) Shapes.I_.H.invokeExact(F18);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -326,7 +346,7 @@ public final class RenderState {
     /** {@code int getHeight()} */
     public static int getHeight() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F17);
+            return (int) Shapes.I_.H.invokeExact(F19);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -335,7 +355,7 @@ public final class RenderState {
     /** {@code int getCoordX()} */
     public static int getCoordX() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F18);
+            return (int) Shapes.I_.H.invokeExact(F20);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -344,7 +364,7 @@ public final class RenderState {
     /** {@code int getCoordY()} */
     public static int getCoordY() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F19);
+            return (int) Shapes.I_.H.invokeExact(F21);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -353,7 +373,7 @@ public final class RenderState {
     /** {@code void setScissorTest(float x, float y, float width, float height)} */
     public static void setScissorTest(float x, float y, float width, float height) {
         try {
-            Shapes.V_FFFF.H.invokeExact(F20, x, y, width, height);
+            Shapes.V_FFFF.H.invokeExact(F22, x, y, width, height);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -362,7 +382,7 @@ public final class RenderState {
     /** {@code void setScissorTest(const Math::vec4 & rectangle)} */
     public static void setScissorTest(Vec4f rectangle) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F21, s.in(Vec4f.CODEC, rectangle));
+            Shapes.V_A.H.invokeExact(F23, s.in(Vec4f.CODEC, rectangle));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -371,7 +391,7 @@ public final class RenderState {
     /** {@code void setScissorTest(const Math::ivec4 & rectangle)} */
     public static void setScissorTest(Vec4i rectangle) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F22, s.in(Vec4i.CODEC, rectangle));
+            Shapes.V_A.H.invokeExact(F24, s.in(Vec4i.CODEC, rectangle));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -380,7 +400,7 @@ public final class RenderState {
     /** {@code int getScissorTest()} */
     public static int getScissorTest() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F23);
+            return (int) Shapes.I_.H.invokeExact(F25);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -389,7 +409,7 @@ public final class RenderState {
     /** {@code void setConservativeRasterizationEnabled(bool enabled)} */
     public static void setConservativeRasterizationEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F24, enabled);
+            Shapes.V_Z.H.invokeExact(F26, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -398,7 +418,7 @@ public final class RenderState {
     /** {@code bool isConservativeRasterizationEnabled()} */
     public static boolean isConservativeRasterizationEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F25);
+            return (boolean) Shapes.Z_.H.invokeExact(F27);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -407,7 +427,7 @@ public final class RenderState {
     /** {@code void setBufferMask(int num, int mask)} */
     public static void setBufferMask(int num, int mask) {
         try {
-            Shapes.V_II.H.invokeExact(F26, num, mask);
+            Shapes.V_II.H.invokeExact(F28, num, mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -416,7 +436,7 @@ public final class RenderState {
     /** {@code int getBufferMask(int num)} */
     public static int getBufferMask(int num) {
         try {
-            return (int) Shapes.I_I.H.invokeExact(F27, num);
+            return (int) Shapes.I_I.H.invokeExact(F29, num);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -425,7 +445,7 @@ public final class RenderState {
     /** {@code void setDepthFunc(int func)} */
     public static void setDepthFunc(int func) {
         try {
-            Shapes.V_I.H.invokeExact(F28, func);
+            Shapes.V_I.H.invokeExact(F30, func);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -434,7 +454,7 @@ public final class RenderState {
     /** {@code int getDepthFunc()} */
     public static int getDepthFunc() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F29);
+            return (int) Shapes.I_.H.invokeExact(F31);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -443,7 +463,7 @@ public final class RenderState {
     /** {@code void setDepthWrite(bool write)} */
     public static void setDepthWrite(boolean write) {
         try {
-            Shapes.V_Z.H.invokeExact(F30, write);
+            Shapes.V_Z.H.invokeExact(F32, write);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -452,7 +472,7 @@ public final class RenderState {
     /** {@code bool isDepthWrite()} */
     public static boolean isDepthWrite() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F31);
+            return (boolean) Shapes.Z_.H.invokeExact(F33);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -461,7 +481,7 @@ public final class RenderState {
     /** {@code void setStencilFunc(int func)} */
     public static void setStencilFunc(int func) {
         try {
-            Shapes.V_I.H.invokeExact(F32, func);
+            Shapes.V_I.H.invokeExact(F34, func);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -470,7 +490,7 @@ public final class RenderState {
     /** {@code int getStencilFunc()} */
     public static int getStencilFunc() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F33);
+            return (int) Shapes.I_.H.invokeExact(F35);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -479,7 +499,7 @@ public final class RenderState {
     /** {@code void setStencilPass(int pass)} */
     public static void setStencilPass(int pass) {
         try {
-            Shapes.V_I.H.invokeExact(F34, pass);
+            Shapes.V_I.H.invokeExact(F36, pass);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -488,7 +508,7 @@ public final class RenderState {
     /** {@code int getStencilPass()} */
     public static int getStencilPass() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F35);
+            return (int) Shapes.I_.H.invokeExact(F37);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -497,7 +517,7 @@ public final class RenderState {
     /** {@code void setStencilRef(int ref)} */
     public static void setStencilRef(int ref) {
         try {
-            Shapes.V_I.H.invokeExact(F36, ref);
+            Shapes.V_I.H.invokeExact(F38, ref);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -506,7 +526,7 @@ public final class RenderState {
     /** {@code int getStencilRef()} */
     public static int getStencilRef() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F37);
+            return (int) Shapes.I_.H.invokeExact(F39);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -515,7 +535,7 @@ public final class RenderState {
     /** {@code void setBlendFunc(int src, int dest, int blend_op)} */
     public static void setBlendFunc(int src, int dest, int blend_op) {
         try {
-            Shapes.V_III.H.invokeExact(F38, src, dest, blend_op);
+            Shapes.V_III.H.invokeExact(F40, src, dest, blend_op);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -524,7 +544,7 @@ public final class RenderState {
     /** {@code void setBlendSrcFunc(int func)} */
     public static void setBlendSrcFunc(int func) {
         try {
-            Shapes.V_I.H.invokeExact(F39, func);
+            Shapes.V_I.H.invokeExact(F41, func);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -533,7 +553,7 @@ public final class RenderState {
     /** {@code int getBlendSrcFunc()} */
     public static int getBlendSrcFunc() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F40);
+            return (int) Shapes.I_.H.invokeExact(F42);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -542,7 +562,7 @@ public final class RenderState {
     /** {@code void setBlendDestFunc(int func)} */
     public static void setBlendDestFunc(int func) {
         try {
-            Shapes.V_I.H.invokeExact(F41, func);
+            Shapes.V_I.H.invokeExact(F43, func);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -551,7 +571,7 @@ public final class RenderState {
     /** {@code int getBlendDestFunc()} */
     public static int getBlendDestFunc() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F42);
+            return (int) Shapes.I_.H.invokeExact(F44);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -560,7 +580,7 @@ public final class RenderState {
     /** {@code void setBlendOperation(int operation)} */
     public static void setBlendOperation(int operation) {
         try {
-            Shapes.V_I.H.invokeExact(F43, operation);
+            Shapes.V_I.H.invokeExact(F45, operation);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -569,7 +589,7 @@ public final class RenderState {
     /** {@code int getBlendOperation()} */
     public static int getBlendOperation() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F44);
+            return (int) Shapes.I_.H.invokeExact(F46);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -578,7 +598,7 @@ public final class RenderState {
     /** {@code void setBlendAlphaSrcFunc(int func)} */
     public static void setBlendAlphaSrcFunc(int func) {
         try {
-            Shapes.V_I.H.invokeExact(F45, func);
+            Shapes.V_I.H.invokeExact(F47, func);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -587,7 +607,7 @@ public final class RenderState {
     /** {@code int getBlendAlphaSrcFunc()} */
     public static int getBlendAlphaSrcFunc() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F46);
+            return (int) Shapes.I_.H.invokeExact(F48);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -596,7 +616,7 @@ public final class RenderState {
     /** {@code void setBlendFuncBuffer(int num, int src, int dest, int blend_op)} */
     public static void setBlendFuncBuffer(int num, int src, int dest, int blend_op) {
         try {
-            Shapes.V_IIII.H.invokeExact(F47, num, src, dest, blend_op);
+            Shapes.V_IIII.H.invokeExact(F49, num, src, dest, blend_op);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -605,7 +625,7 @@ public final class RenderState {
     /** {@code int getBlendSrcFuncBuffer(int num)} */
     public static int getBlendSrcFuncBuffer(int num) {
         try {
-            return (int) Shapes.I_I.H.invokeExact(F48, num);
+            return (int) Shapes.I_I.H.invokeExact(F50, num);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -614,7 +634,7 @@ public final class RenderState {
     /** {@code int getBlendDestFuncBuffer(int num)} */
     public static int getBlendDestFuncBuffer(int num) {
         try {
-            return (int) Shapes.I_I.H.invokeExact(F49, num);
+            return (int) Shapes.I_I.H.invokeExact(F51, num);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -623,7 +643,7 @@ public final class RenderState {
     /** {@code int getBlendOperationBuffer(int num)} */
     public static int getBlendOperationBuffer(int num) {
         try {
-            return (int) Shapes.I_I.H.invokeExact(F50, num);
+            return (int) Shapes.I_I.H.invokeExact(F52, num);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -632,7 +652,7 @@ public final class RenderState {
     /** {@code int getBlendAlphaSrcFuncBuffer(int num)} */
     public static int getBlendAlphaSrcFuncBuffer(int num) {
         try {
-            return (int) Shapes.I_I.H.invokeExact(F51, num);
+            return (int) Shapes.I_I.H.invokeExact(F53, num);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -641,7 +661,7 @@ public final class RenderState {
     /** {@code void setBlendAlphaSrcFuncBuffer(int num, int src)} */
     public static void setBlendAlphaSrcFuncBuffer(int num, int src) {
         try {
-            Shapes.V_II.H.invokeExact(F52, num, src);
+            Shapes.V_II.H.invokeExact(F54, num, src);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -650,7 +670,7 @@ public final class RenderState {
     /** {@code void setPolygonFront(int front)} */
     public static void setPolygonFront(int front) {
         try {
-            Shapes.V_I.H.invokeExact(F53, front);
+            Shapes.V_I.H.invokeExact(F55, front);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -659,7 +679,7 @@ public final class RenderState {
     /** {@code int getPolygonFront()} */
     public static int getPolygonFront() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F54);
+            return (int) Shapes.I_.H.invokeExact(F56);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -668,7 +688,7 @@ public final class RenderState {
     /** {@code void setPolygonCull(int cull)} */
     public static void setPolygonCull(int cull) {
         try {
-            Shapes.V_I.H.invokeExact(F55, cull);
+            Shapes.V_I.H.invokeExact(F57, cull);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -677,7 +697,7 @@ public final class RenderState {
     /** {@code int getPolygonCull()} */
     public static int getPolygonCull() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F56);
+            return (int) Shapes.I_.H.invokeExact(F58);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -686,7 +706,7 @@ public final class RenderState {
     /** {@code void setPolygonFill(int fill)} */
     public static void setPolygonFill(int fill) {
         try {
-            Shapes.V_I.H.invokeExact(F57, fill);
+            Shapes.V_I.H.invokeExact(F59, fill);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -695,7 +715,7 @@ public final class RenderState {
     /** {@code int getPolygonFill()} */
     public static int getPolygonFill() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F58);
+            return (int) Shapes.I_.H.invokeExact(F60);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -704,7 +724,7 @@ public final class RenderState {
     /** {@code void setPolygonOffset(float bias, float offset)} */
     public static void setPolygonOffset(float bias, float offset) {
         try {
-            Shapes.V_FF.H.invokeExact(F59, bias, offset);
+            Shapes.V_FF.H.invokeExact(F61, bias, offset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -713,7 +733,7 @@ public final class RenderState {
     /** {@code void setPolygonBias(float bias)} */
     public static void setPolygonBias(float bias) {
         try {
-            Shapes.V_F.H.invokeExact(F60, bias);
+            Shapes.V_F.H.invokeExact(F62, bias);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -722,7 +742,7 @@ public final class RenderState {
     /** {@code float getPolygonBias()} */
     public static float getPolygonBias() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F61);
+            return (float) Shapes.F_.H.invokeExact(F63);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -731,7 +751,7 @@ public final class RenderState {
     /** {@code void setPolygonSlope(float slope)} */
     public static void setPolygonSlope(float slope) {
         try {
-            Shapes.V_F.H.invokeExact(F62, slope);
+            Shapes.V_F.H.invokeExact(F64, slope);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -740,7 +760,7 @@ public final class RenderState {
     /** {@code float getPolygonSlope()} */
     public static float getPolygonSlope() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F63);
+            return (float) Shapes.F_.H.invokeExact(F65);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -749,7 +769,7 @@ public final class RenderState {
     /** {@code void setAnisotropy(int anisotropy)} */
     public static void setAnisotropy(int anisotropy) {
         try {
-            Shapes.V_I.H.invokeExact(F64, anisotropy);
+            Shapes.V_I.H.invokeExact(F66, anisotropy);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -758,7 +778,7 @@ public final class RenderState {
     /** {@code int getAnisotropy()} */
     public static int getAnisotropy() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F65);
+            return (int) Shapes.I_.H.invokeExact(F67);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -767,7 +787,7 @@ public final class RenderState {
     /** {@code void setShader(const Ptr<Shader> & shader)} */
     public static void setShader(Shader shader) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F66, s.cell(shader));
+            Shapes.V_A.H.invokeExact(F68, s.cell(shader));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -777,7 +797,7 @@ public final class RenderState {
     public static Shader getShader() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F67, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F69, r);
             return (Shader) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -787,7 +807,7 @@ public final class RenderState {
     /** {@code void setMaterial(const Ptr<Material> & material)} */
     public static void setMaterial(Material material) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F68, s.cell(material));
+            Shapes.V_A.H.invokeExact(F70, s.cell(material));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -797,7 +817,7 @@ public final class RenderState {
     public static Material getMaterial() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F69, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F71, r);
             return (Material) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -807,7 +827,7 @@ public final class RenderState {
     /** {@code void setMaterial(Render::PASS pass, const Ptr<Material> & material)} */
     public static void setMaterial(Render.PASS pass, Material material) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_IA.H.invokeExact(F70, pass.value(), s.cell(material));
+            Shapes.V_IA.H.invokeExact(F72, pass.value(), s.cell(material));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -816,7 +836,7 @@ public final class RenderState {
     /** {@code void setTexture(int binding, int slot, const Ptr<Texture> & texture)} */
     public static void setTexture(int binding, int slot, Texture texture) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_IIA.H.invokeExact(F71, binding, slot, s.cell(texture));
+            Shapes.V_IIA.H.invokeExact(F73, binding, slot, s.cell(texture));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -825,7 +845,7 @@ public final class RenderState {
     /** {@code void setTexture(int binding, int slot, const Ptr<Texture> & texture, int sampler_flags)} */
     public static void setTexture(int binding, int slot, Texture texture, int sampler_flags) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_IIAI.H.invokeExact(F72, binding, slot, s.cell(texture), sampler_flags);
+            Shapes.V_IIAI.H.invokeExact(F74, binding, slot, s.cell(texture), sampler_flags);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -834,7 +854,7 @@ public final class RenderState {
     /** {@code void setStructuredBuffer(int slot, const Ptr<StructuredBuffer> & buffer)} */
     public static void setStructuredBuffer(int slot, StructuredBuffer buffer) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_IA.H.invokeExact(F73, slot, s.cell(buffer));
+            Shapes.V_IA.H.invokeExact(F75, slot, s.cell(buffer));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -844,7 +864,7 @@ public final class RenderState {
     public static Texture getTexture(int slot) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AI.H.invokeExact(F74, r, slot);
+            MemorySegment ignored = (MemorySegment) Shapes.A_AI.H.invokeExact(F76, r, slot);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -855,7 +875,7 @@ public final class RenderState {
     public static StructuredBuffer getStructuredBuffer(int slot) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AI.H.invokeExact(F75, r, slot);
+            MemorySegment ignored = (MemorySegment) Shapes.A_AI.H.invokeExact(F77, r, slot);
             return (StructuredBuffer) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -866,7 +886,7 @@ public final class RenderState {
     public static Texture getScreenDepthTexture() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F76, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F78, r);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -877,7 +897,7 @@ public final class RenderState {
     public static Texture getScreenColorTexture() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F77, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F79, r);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -897,6 +917,16 @@ public final class RenderState {
     /** Uses the C++ default arguments: {@code 0.0f, 0}. */
     public static void clearBuffer(int buffer, Vec4f color) {
         clearBuffer(buffer, color, 0.0f, 0);
+    }
+
+    /** Uses the C++ default arguments: {@code 0}. */
+    public static void dispatchIndirect(StructuredBuffer args) {
+        dispatchIndirect(args, 0);
+    }
+
+    /** Uses the C++ default arguments: {@code 0}. */
+    public static void renderIndirect(RenderState.RENDER_MODE mode, StructuredBuffer args) {
+        renderIndirect(mode, args, 0);
     }
 
     /** Uses the C++ default arguments: {@code -1}. */

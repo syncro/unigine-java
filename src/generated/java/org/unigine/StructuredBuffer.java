@@ -16,6 +16,7 @@ public class StructuredBuffer extends NativeObject {
     public static final int USAGE_STAGING = 4;
     public static final int USAGE_DYNAMIC = 8;
     public static final int USAGE_SHARED = 16;
+    public static final int USAGE_INDIRECT = 32;
     private static final MemorySegment F0 = Native.symbol("_ZN7Unigine16StructuredBuffer6createEv");
     private static final MemorySegment F1 = Native.symbol("_ZN7Unigine16StructuredBuffer6createEiPKvjj");
     private static final MemorySegment F2 = Native.symbol("_ZN7Unigine16StructuredBuffer6createEijj");
@@ -23,15 +24,18 @@ public class StructuredBuffer extends NativeObject {
     private static final MemorySegment F4 = Native.symbol("_ZNK7Unigine16StructuredBuffer16isUsageImmutableEv");
     private static final MemorySegment F5 = Native.symbol("_ZNK7Unigine16StructuredBuffer14isUsageStagingEv");
     private static final MemorySegment F6 = Native.symbol("_ZNK7Unigine16StructuredBuffer13isUsageSharedEv");
-    private static final MemorySegment F7 = Native.symbol("_ZN7Unigine16StructuredBuffer5clearEv");
-    private static final MemorySegment F8 = Native.symbol("_ZN7Unigine16StructuredBuffer7destroyEv");
-    private static final MemorySegment F9 = Native.symbol("_ZN7Unigine16StructuredBuffer11clearBufferEv");
-    private static final MemorySegment F10 = Native.symbol("_ZN7Unigine16StructuredBuffer4copyERKNS_3PtrIS0_EE");
-    private static final MemorySegment F11 = Native.symbol("_ZNK7Unigine16StructuredBuffer14getNumElementsEv");
-    private static final MemorySegment F12 = Native.symbol("_ZN7Unigine16StructuredBuffer12setDebugNameEPKc");
-    private static final MemorySegment F13 = Native.symbol("_ZNK7Unigine16StructuredBuffer12getDebugNameEv");
-    private static final MemorySegment F14 = Native.symbol("_ZN7Unigine16StructuredBuffer19getVideoMemoryUsageEv");
-    private static final MemorySegment F15 = Native.symbol("_ZNK7Unigine16StructuredBuffer25getResourceExternalMemoryEv");
+    private static final MemorySegment F7 = Native.symbol("_ZNK7Unigine16StructuredBuffer15isUsageIndirectEv");
+    private static final MemorySegment F8 = Native.symbol("_ZN7Unigine16StructuredBuffer5clearEv");
+    private static final MemorySegment F9 = Native.symbol("_ZN7Unigine16StructuredBuffer7destroyEv");
+    private static final MemorySegment F10 = Native.symbol("_ZN7Unigine16StructuredBuffer11clearBufferEv");
+    private static final MemorySegment F11 = Native.symbol("_ZN7Unigine16StructuredBuffer4copyERKNS_3PtrIS0_EE");
+    private static final MemorySegment F12 = Native.symbol("_ZN7Unigine16StructuredBuffer7setDataEPKvjj");
+    private static final MemorySegment F13 = Native.symbol("_ZN7Unigine16StructuredBuffer7setDataEPKv");
+    private static final MemorySegment F14 = Native.symbol("_ZNK7Unigine16StructuredBuffer14getNumElementsEv");
+    private static final MemorySegment F15 = Native.symbol("_ZN7Unigine16StructuredBuffer12setDebugNameEPKc");
+    private static final MemorySegment F16 = Native.symbol("_ZNK7Unigine16StructuredBuffer12getDebugNameEv");
+    private static final MemorySegment F17 = Native.symbol("_ZN7Unigine16StructuredBuffer19getVideoMemoryUsageEv");
+    private static final MemorySegment F18 = Native.symbol("_ZNK7Unigine16StructuredBuffer25getResourceExternalMemoryEv");
 
     protected StructuredBuffer(long address) { super(address); }
 
@@ -114,10 +118,21 @@ public class StructuredBuffer extends NativeObject {
         }
     }
 
+    /** {@code bool isUsageIndirect() const} */
+    public boolean isUsageIndirect() {
+        try {
+            return (boolean) Shapes.Z_A.H.invokeExact(F7, self());
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
     /** {@code void clear()} */
     public void clear() {
         try {
-            Shapes.V_A.H.invokeExact(F7, self());
+            Shapes.V_A.H.invokeExact(F8, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -128,7 +143,7 @@ public class StructuredBuffer extends NativeObject {
     /** {@code void destroy()} */
     public void destroy() {
         try {
-            Shapes.V_A.H.invokeExact(F8, self());
+            Shapes.V_A.H.invokeExact(F9, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -139,7 +154,7 @@ public class StructuredBuffer extends NativeObject {
     /** {@code void clearBuffer()} */
     public void clearBuffer() {
         try {
-            Shapes.V_A.H.invokeExact(F9, self());
+            Shapes.V_A.H.invokeExact(F10, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -150,7 +165,29 @@ public class StructuredBuffer extends NativeObject {
     /** {@code void copy(const Ptr<StructuredBuffer> & src)} */
     public void copy(StructuredBuffer src) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AA.H.invokeExact(F10, self(), s.cell(src));
+            Shapes.V_AA.H.invokeExact(F11, self(), s.cell(src));
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
+    /** {@code void setData(const void * data, unsigned int start_element, unsigned int num_elements)} */
+    public void setData(MemorySegment data, int start_element, int num_elements) {
+        try {
+            Shapes.V_AAII.H.invokeExact(F12, self(), Native.nn(data), start_element, num_elements);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
+    /** {@code void setData(const void * data)} */
+    public void setData(MemorySegment data) {
+        try {
+            Shapes.V_AA.H.invokeExact(F13, self(), Native.nn(data));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -161,7 +198,7 @@ public class StructuredBuffer extends NativeObject {
     /** {@code int getNumElements() const} */
     public int getNumElements() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F11, self());
+            return (int) Shapes.I_A.H.invokeExact(F14, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -172,7 +209,7 @@ public class StructuredBuffer extends NativeObject {
     /** {@code void setDebugName(const char * name)} */
     public void setDebugName(String name) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AA.H.invokeExact(F12, self(), s.utf8(name));
+            Shapes.V_AA.H.invokeExact(F15, self(), s.utf8(name));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -183,7 +220,7 @@ public class StructuredBuffer extends NativeObject {
     /** {@code const char * getDebugName() const} */
     public String getDebugName() {
         try {
-            return Native.string((MemorySegment) Shapes.A_A.H.invokeExact(F13, self()));
+            return Native.string((MemorySegment) Shapes.A_A.H.invokeExact(F16, self()));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -194,7 +231,7 @@ public class StructuredBuffer extends NativeObject {
     /** {@code size_t getVideoMemoryUsage()} */
     public long getVideoMemoryUsage() {
         try {
-            return (long) Shapes.J_A.H.invokeExact(F14, self());
+            return (long) Shapes.J_A.H.invokeExact(F17, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -206,7 +243,7 @@ public class StructuredBuffer extends NativeObject {
     public ResourceExternalMemory getResourceExternalMemory() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AA.H.invokeExact(F15, r, self());
+            MemorySegment ignored = (MemorySegment) Shapes.A_AA.H.invokeExact(F18, r, self());
             return (ResourceExternalMemory) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);

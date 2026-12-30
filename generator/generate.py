@@ -7,7 +7,7 @@ Two sources of truth, neither of them hand-written:
   * libclang    - declarations and Itanium-mangled names, cross-checked against `nm` of libUnigine;
   * g++ (probe) - sizes, field offsets, by-value passing rules and vtable slots.
 """
-import argparse, collections, glob, json, os, re, shutil, subprocess, sys, tempfile
+import argparse, collections, glob, json, os, re, shutil, subprocess, sys, tempfile, struct
 from clang.cindex import Index, TranslationUnit, CursorKind as CK, TypeKind as TK, AccessSpecifier as AS
 
 ap = argparse.ArgumentParser()
@@ -15,6 +15,7 @@ ap.add_argument('--sdk', required=True)
 ap.add_argument('--out', required=True)
 ap.add_argument('--lib', default='libUnigine_double_x64.so')
 ap.add_argument('--report', default=None)
+ap.add_argument('--release', default=None, help='SDK release shown in messages, e.g. 2.22.0.2; the headers do not state hotfix numbers')
 opt = ap.parse_args()
 INC, LIB = opt.sdk + '/include', opt.sdk + '/bin/' + opt.lib
 DEFS = ['-std=c++17', '-D_LINUX', '-DNDEBUG', '-DUNIGINE_DOUBLE=1', '-msse4.2', '-I' + INC]
@@ -548,8 +549,19 @@ for k, a in keys.items():
     assert abi[a] >= 0, a
     t += f'    public static final int {k} = {abi[a] - (1 << 32) if abi[a] >= 1 << 31 else abi[a]};\n'
 ver = re.search(r'UNIGINE_VERSION "([^"]+)"', open(INC + '/UnigineVersion.h').read()).group(1)
+def exported_symbols(path):
+    '''Defined entries of .dynsym, counted like Native.exportedSymbols does.'''
+    b = open(path, 'rb').read()
+    shoff, (shentsize, shnum) = struct.unpack_from('<Q', b, 40)[0], struct.unpack_from('<HH', b, 58)
+    for i in range(shnum):
+        h = shoff + i * shentsize
+        if struct.unpack_from('<I', b, h + 4)[0] == 11:
+            off, size = struct.unpack_from('<QQ', b, h + 24)
+            return sum(struct.unpack_from('<H', b, e + 6)[0] != 0 for e in range(off, off + size, 24))
+    raise SystemExit('no .dynsym in ' + path)
+
 initsym = next(f.mangled_name for f in free['Unigine'] if f.spelling == 'Engine_internal_init' and 'wchar_t' not in f.type.spelling)
-t += f'    public static final String ENGINE_VERSION = "{ver}";\n    public static final String LIBRARY = "{opt.lib}";\n    public static final String ENGINE_INIT = "{initsym}";\n}}\n'
+t += f'    public static final String ENGINE_VERSION = "{ver}";\n    /** The SDK release, for messages: hotfix releases do not change ENGINE_VERSION. */\n    public static final String SDK_RELEASE = "{opt.release or ver}";\n    /** Number of symbols the library exports. Tells SDK releases with the same ENGINE_VERSION apart. */\n    public static final int EXPORTED_SYMBOLS = {exported_symbols(LIB)};\n    public static final String LIBRARY = "{opt.lib}";\n    public static final String ENGINE_INIT = "{initsym}";\n}}\n'
 write(PKG + '.ffi', 'Abi', t)
 
 # math records

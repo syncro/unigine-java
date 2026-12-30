@@ -25,7 +25,13 @@ try (Engine engine = Engine.init(Engine.options().dataPath(data))) {
 ## Requirements
 
 - Linux x86-64. JDK 22 or newer at run time; building this repository uses JDK 25, which Gradle downloads if needed
-- UNIGINE 2.22, **double precision**, and the SDK Browser running and signed in
+- UNIGINE, **double precision**, and the SDK Browser running and signed in. The library version is the SDK
+  release it was built for, and they have to match:
+
+| unigine-java | UNIGINE SDK |
+|---|---|
+| 2.22.0.2 | 2.22.0.2 |
+| 0.1.0 (before this scheme) | 2.22 (2.22.0.0) |
 
 UNIGINE is not included: the bindings need your own copy, and the [UNIGINE license](https://unigine.com/en/company/legal/)
 applies to it. `src/generated/java` is derived from the declarations in the UNIGINE SDK headers.
@@ -34,7 +40,7 @@ applies to it. `src/generated/java` is derived from the declarations in the UNIG
 
 ### 1. UNIGINE
 
-1. Install the [UNIGINE SDK Browser](https://unigine.com/get-unigine/), sign in and install SDK 2.22.
+1. Install the [UNIGINE SDK Browser](https://unigine.com/get-unigine/), sign in and install SDK 2.22.0.2.
 2. Create a C++ project: *Templates*, choose a template, *Create Project*, set *Precision* to *Double*.
 3. Keep the SDK Browser running. Without it the Community edition shows "Failed to connect to SDK Browser", or, when headless,
    quits by itself after a few seconds.
@@ -51,7 +57,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'io.github.syncro:unigine-java:0.1.0'
+    implementation 'io.github.syncro:unigine-java:2.22.0.2'
 }
 ```
 
@@ -66,7 +72,7 @@ Maven:
 <dependency>
     <groupId>io.github.syncro</groupId>
     <artifactId>unigine-java</artifactId>
-    <version>0.1.0</version>
+    <version>2.22.0.2</version>
 </dependency>
 ```
 
@@ -136,12 +142,13 @@ are returned in registers, vtable slots. From that it writes `src/generated/java
 `src/main/java/org/unigine/ffi` is the hand-written runtime: C++ strings, vectors and reference counts; callback and logic
 objects whose vtables are built from upcall stubs. It is internal, not API.
 
-Coverage: 15,106 of the 15,363 exported public methods considered (98%). `generator/report.txt` lists the rest with reasons;
+Coverage: 15,150 of the 15,407 exported public methods considered (98%). `generator/report.txt` lists the rest with reasons;
 mostly instance methods of utility classes outside the `Ptr<>` model. Not covered: header-only C++ (the C++ component
 system, math functions; the math records have the common operations), `EditorLogic`, plugins, single precision, Windows.
 
-The bindings are tied to an exact SDK version: symbols and layouts change between releases, so run `./gradlew generate`
-after an update. A mismatch is reported when the engine starts.
+The bindings are tied to an exact SDK release. Even hotfixes insert enum constants and change signatures, while the engine
+keeps reporting 2.22.0.0, so the number of exported symbols is compared when the library is loaded and a mismatch is an error.
+For another release run `./gradlew generate -PunigineRelease=<release>`.
 
 ## Engine crashes that are not binding bugs
 

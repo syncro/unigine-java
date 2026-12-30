@@ -50,6 +50,10 @@ public final class Abi {
     public static final int SLOT_WorldLogic_updatePhysics = 8;
     public static final int SLOT_WorldLogic_swap = 9;
     public static final String ENGINE_VERSION = "2.22.0.0";
+    /** The SDK release, for messages: hotfix releases do not change ENGINE_VERSION. */
+    public static final String SDK_RELEASE = "2.22.0.2";
+    /** Number of symbols the library exports. Tells SDK releases with the same ENGINE_VERSION apart. */
+    public static final int EXPORTED_SYMBOLS = 18488;
     public static final String LIBRARY = "libUnigine_double_x64.so";
     public static final String ENGINE_INIT = "_ZN7Unigine20Engine_internal_initEiPNS_17CustomSystemProxyEPKcS3_S3_S3_S3_S3_iPPc";
 }

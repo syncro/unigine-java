@@ -24,73 +24,77 @@ public class ObjectGrass extends SceneObject {
     private static final MemorySegment F10 = Native.symbol("_ZNK7Unigine11ObjectGrass15getIntersectionEv");
     private static final MemorySegment F11 = Native.symbol("_ZN7Unigine11ObjectGrass19setIntersectionMaskEi");
     private static final MemorySegment F12 = Native.symbol("_ZNK7Unigine11ObjectGrass19getIntersectionMaskEv");
-    private static final MemorySegment F13 = Native.symbol("_ZN7Unigine11ObjectGrass14setNumTexturesEi");
-    private static final MemorySegment F14 = Native.symbol("_ZNK7Unigine11ObjectGrass14getNumTexturesEv");
-    private static final MemorySegment F15 = Native.symbol("_ZN7Unigine11ObjectGrass7setSeedEi");
-    private static final MemorySegment F16 = Native.symbol("_ZNK7Unigine11ObjectGrass7getSeedEv");
-    private static final MemorySegment F17 = Native.symbol("_ZN7Unigine11ObjectGrass8setSizeXEf");
-    private static final MemorySegment F18 = Native.symbol("_ZNK7Unigine11ObjectGrass8getSizeXEv");
-    private static final MemorySegment F19 = Native.symbol("_ZN7Unigine11ObjectGrass8setSizeYEf");
-    private static final MemorySegment F20 = Native.symbol("_ZNK7Unigine11ObjectGrass8getSizeYEv");
-    private static final MemorySegment F21 = Native.symbol("_ZN7Unigine11ObjectGrass7setStepEf");
-    private static final MemorySegment F22 = Native.symbol("_ZNK7Unigine11ObjectGrass7getStepEv");
-    private static final MemorySegment F23 = Native.symbol("_ZN7Unigine11ObjectGrass14setSubdivisionEi");
-    private static final MemorySegment F24 = Native.symbol("_ZNK7Unigine11ObjectGrass14getSubdivisionEv");
-    private static final MemorySegment F25 = Native.symbol("_ZN7Unigine11ObjectGrass10setDensityEf");
-    private static final MemorySegment F26 = Native.symbol("_ZNK7Unigine11ObjectGrass10getDensityEv");
-    private static final MemorySegment F27 = Native.symbol("_ZN7Unigine11ObjectGrass12setThresholdEf");
-    private static final MemorySegment F28 = Native.symbol("_ZNK7Unigine11ObjectGrass12getThresholdEv");
-    private static final MemorySegment F29 = Native.symbol("_ZN7Unigine11ObjectGrass8setAngleEf");
-    private static final MemorySegment F30 = Native.symbol("_ZNK7Unigine11ObjectGrass8getAngleEv");
-    private static final MemorySegment F31 = Native.symbol("_ZN7Unigine11ObjectGrass14setProbabilityERKNS_4Math4vec4E");
-    private static final MemorySegment F32 = Native.symbol("_ZNK7Unigine11ObjectGrass14getProbabilityEv");
-    private static final MemorySegment F33 = Native.symbol("_ZN7Unigine11ObjectGrass10setMinBendERKNS_4Math4vec4ES4_");
-    private static final MemorySegment F34 = Native.symbol("_ZNK7Unigine11ObjectGrass14getMinBendMeanEv");
-    private static final MemorySegment F35 = Native.symbol("_ZNK7Unigine11ObjectGrass16getMinBendSpreadEv");
-    private static final MemorySegment F36 = Native.symbol("_ZN7Unigine11ObjectGrass10setMaxBendERKNS_4Math4vec4ES4_");
-    private static final MemorySegment F37 = Native.symbol("_ZNK7Unigine11ObjectGrass14getMaxBendMeanEv");
-    private static final MemorySegment F38 = Native.symbol("_ZNK7Unigine11ObjectGrass16getMaxBendSpreadEv");
-    private static final MemorySegment F39 = Native.symbol("_ZN7Unigine11ObjectGrass12setMinHeightERKNS_4Math4vec4ES4_");
-    private static final MemorySegment F40 = Native.symbol("_ZNK7Unigine11ObjectGrass16getMinHeightMeanEv");
-    private static final MemorySegment F41 = Native.symbol("_ZNK7Unigine11ObjectGrass18getMinHeightSpreadEv");
-    private static final MemorySegment F42 = Native.symbol("_ZN7Unigine11ObjectGrass12setMaxHeightERKNS_4Math4vec4ES4_");
-    private static final MemorySegment F43 = Native.symbol("_ZNK7Unigine11ObjectGrass16getMaxHeightMeanEv");
-    private static final MemorySegment F44 = Native.symbol("_ZNK7Unigine11ObjectGrass18getMaxHeightSpreadEv");
-    private static final MemorySegment F45 = Native.symbol("_ZN7Unigine11ObjectGrass9setAspectERKNS_4Math4vec4ES4_");
-    private static final MemorySegment F46 = Native.symbol("_ZNK7Unigine11ObjectGrass13getAspectMeanEv");
-    private static final MemorySegment F47 = Native.symbol("_ZNK7Unigine11ObjectGrass15getAspectSpreadEv");
-    private static final MemorySegment F48 = Native.symbol("_ZN7Unigine11ObjectGrass9setOffsetERKNS_4Math4vec4ES4_");
-    private static final MemorySegment F49 = Native.symbol("_ZNK7Unigine11ObjectGrass13getOffsetMeanEv");
-    private static final MemorySegment F50 = Native.symbol("_ZNK7Unigine11ObjectGrass15getOffsetSpreadEv");
-    private static final MemorySegment F51 = Native.symbol("_ZN7Unigine11ObjectGrass11setRotationERKNS_4Math4vec4ES4_");
-    private static final MemorySegment F52 = Native.symbol("_ZNK7Unigine11ObjectGrass15getRotationMeanEv");
-    private static final MemorySegment F53 = Native.symbol("_ZNK7Unigine11ObjectGrass17getRotationSpreadEv");
-    private static final MemorySegment F54 = Native.symbol("_ZN7Unigine11ObjectGrass12setMaskImageERKNS_3PtrINS_5ImageEEEi");
-    private static final MemorySegment F55 = Native.symbol("_ZNK7Unigine11ObjectGrass12getMaskImageERKNS_3PtrINS_5ImageEEE");
-    private static final MemorySegment F56 = Native.symbol("_ZN7Unigine11ObjectGrass16setMaskImageNameEPKci");
-    private static final MemorySegment F57 = Native.symbol("_ZNK7Unigine11ObjectGrass16getMaskImageNameEv");
-    private static final MemorySegment F58 = Native.symbol("_ZN7Unigine11ObjectGrass12setMaskFlipXEi");
-    private static final MemorySegment F59 = Native.symbol("_ZNK7Unigine11ObjectGrass12getMaskFlipXEv");
-    private static final MemorySegment F60 = Native.symbol("_ZN7Unigine11ObjectGrass12setMaskFlipYEi");
-    private static final MemorySegment F61 = Native.symbol("_ZNK7Unigine11ObjectGrass12getMaskFlipYEv");
-    private static final MemorySegment F62 = Native.symbol("_ZN7Unigine11ObjectGrass15setMaskMinValueEi");
-    private static final MemorySegment F63 = Native.symbol("_ZNK7Unigine11ObjectGrass15getMaskMinValueEv");
-    private static final MemorySegment F64 = Native.symbol("_ZN7Unigine11ObjectGrass15setMaskMaxValueEi");
-    private static final MemorySegment F65 = Native.symbol("_ZNK7Unigine11ObjectGrass15getMaskMaxValueEv");
-    private static final MemorySegment F66 = Native.symbol("_ZN7Unigine11ObjectGrass11setMaskMeshERKNS_3PtrIKNS_4MeshEEEi");
-    private static final MemorySegment F67 = Native.symbol("_ZNK7Unigine11ObjectGrass11getMaskMeshERKNS_3PtrINS_4MeshEEE");
-    private static final MemorySegment F68 = Native.symbol("_ZN7Unigine11ObjectGrass15setMaskMeshNameEPKci");
-    private static final MemorySegment F69 = Native.symbol("_ZNK7Unigine11ObjectGrass15getMaskMeshNameEv");
-    private static final MemorySegment F70 = Native.symbol("_ZN7Unigine11ObjectGrass15setTerrainMasksERKNS_4Math5ivec4E");
-    private static final MemorySegment F71 = Native.symbol("_ZNK7Unigine11ObjectGrass15getTerrainMasksEv");
-    private static final MemorySegment F72 = Native.symbol("_ZN7Unigine11ObjectGrass14setMaskInverseEb");
-    private static final MemorySegment F73 = Native.symbol("_ZNK7Unigine11ObjectGrass14getMaskInverseEv");
-    private static final MemorySegment F74 = Native.symbol("_ZN7Unigine11ObjectGrass25setCutoutIntersectionMaskEi");
-    private static final MemorySegment F75 = Native.symbol("_ZNK7Unigine11ObjectGrass25getCutoutIntersectionMaskEv");
-    private static final MemorySegment F76 = Native.symbol("_ZN7Unigine11ObjectGrass16setCutoutInverseEb");
-    private static final MemorySegment F77 = Native.symbol("_ZNK7Unigine11ObjectGrass16getCutoutInverseEv");
-    private static final MemorySegment F78 = Native.symbol("_ZN7Unigine11ObjectGrass10invalidateEv");
-    private static final MemorySegment F79 = Native.symbol("_ZN7Unigine11ObjectGrass10invalidateERKNS_4Math13WorldBoundBoxE");
+    private static final MemorySegment F13 = Native.symbol("_ZN7Unigine11ObjectGrass26setIntersectionDistanceMinEf");
+    private static final MemorySegment F14 = Native.symbol("_ZNK7Unigine11ObjectGrass26getIntersectionDistanceMinEv");
+    private static final MemorySegment F15 = Native.symbol("_ZN7Unigine11ObjectGrass26setIntersectionDistanceMaxEf");
+    private static final MemorySegment F16 = Native.symbol("_ZNK7Unigine11ObjectGrass26getIntersectionDistanceMaxEv");
+    private static final MemorySegment F17 = Native.symbol("_ZN7Unigine11ObjectGrass14setNumTexturesEi");
+    private static final MemorySegment F18 = Native.symbol("_ZNK7Unigine11ObjectGrass14getNumTexturesEv");
+    private static final MemorySegment F19 = Native.symbol("_ZN7Unigine11ObjectGrass7setSeedEi");
+    private static final MemorySegment F20 = Native.symbol("_ZNK7Unigine11ObjectGrass7getSeedEv");
+    private static final MemorySegment F21 = Native.symbol("_ZN7Unigine11ObjectGrass8setSizeXEf");
+    private static final MemorySegment F22 = Native.symbol("_ZNK7Unigine11ObjectGrass8getSizeXEv");
+    private static final MemorySegment F23 = Native.symbol("_ZN7Unigine11ObjectGrass8setSizeYEf");
+    private static final MemorySegment F24 = Native.symbol("_ZNK7Unigine11ObjectGrass8getSizeYEv");
+    private static final MemorySegment F25 = Native.symbol("_ZN7Unigine11ObjectGrass7setStepEf");
+    private static final MemorySegment F26 = Native.symbol("_ZNK7Unigine11ObjectGrass7getStepEv");
+    private static final MemorySegment F27 = Native.symbol("_ZN7Unigine11ObjectGrass14setSubdivisionEi");
+    private static final MemorySegment F28 = Native.symbol("_ZNK7Unigine11ObjectGrass14getSubdivisionEv");
+    private static final MemorySegment F29 = Native.symbol("_ZN7Unigine11ObjectGrass10setDensityEf");
+    private static final MemorySegment F30 = Native.symbol("_ZNK7Unigine11ObjectGrass10getDensityEv");
+    private static final MemorySegment F31 = Native.symbol("_ZN7Unigine11ObjectGrass12setThresholdEf");
+    private static final MemorySegment F32 = Native.symbol("_ZNK7Unigine11ObjectGrass12getThresholdEv");
+    private static final MemorySegment F33 = Native.symbol("_ZN7Unigine11ObjectGrass8setAngleEf");
+    private static final MemorySegment F34 = Native.symbol("_ZNK7Unigine11ObjectGrass8getAngleEv");
+    private static final MemorySegment F35 = Native.symbol("_ZN7Unigine11ObjectGrass14setProbabilityERKNS_4Math4vec4E");
+    private static final MemorySegment F36 = Native.symbol("_ZNK7Unigine11ObjectGrass14getProbabilityEv");
+    private static final MemorySegment F37 = Native.symbol("_ZN7Unigine11ObjectGrass10setMinBendERKNS_4Math4vec4ES4_");
+    private static final MemorySegment F38 = Native.symbol("_ZNK7Unigine11ObjectGrass14getMinBendMeanEv");
+    private static final MemorySegment F39 = Native.symbol("_ZNK7Unigine11ObjectGrass16getMinBendSpreadEv");
+    private static final MemorySegment F40 = Native.symbol("_ZN7Unigine11ObjectGrass10setMaxBendERKNS_4Math4vec4ES4_");
+    private static final MemorySegment F41 = Native.symbol("_ZNK7Unigine11ObjectGrass14getMaxBendMeanEv");
+    private static final MemorySegment F42 = Native.symbol("_ZNK7Unigine11ObjectGrass16getMaxBendSpreadEv");
+    private static final MemorySegment F43 = Native.symbol("_ZN7Unigine11ObjectGrass12setMinHeightERKNS_4Math4vec4ES4_");
+    private static final MemorySegment F44 = Native.symbol("_ZNK7Unigine11ObjectGrass16getMinHeightMeanEv");
+    private static final MemorySegment F45 = Native.symbol("_ZNK7Unigine11ObjectGrass18getMinHeightSpreadEv");
+    private static final MemorySegment F46 = Native.symbol("_ZN7Unigine11ObjectGrass12setMaxHeightERKNS_4Math4vec4ES4_");
+    private static final MemorySegment F47 = Native.symbol("_ZNK7Unigine11ObjectGrass16getMaxHeightMeanEv");
+    private static final MemorySegment F48 = Native.symbol("_ZNK7Unigine11ObjectGrass18getMaxHeightSpreadEv");
+    private static final MemorySegment F49 = Native.symbol("_ZN7Unigine11ObjectGrass9setAspectERKNS_4Math4vec4ES4_");
+    private static final MemorySegment F50 = Native.symbol("_ZNK7Unigine11ObjectGrass13getAspectMeanEv");
+    private static final MemorySegment F51 = Native.symbol("_ZNK7Unigine11ObjectGrass15getAspectSpreadEv");
+    private static final MemorySegment F52 = Native.symbol("_ZN7Unigine11ObjectGrass9setOffsetERKNS_4Math4vec4ES4_");
+    private static final MemorySegment F53 = Native.symbol("_ZNK7Unigine11ObjectGrass13getOffsetMeanEv");
+    private static final MemorySegment F54 = Native.symbol("_ZNK7Unigine11ObjectGrass15getOffsetSpreadEv");
+    private static final MemorySegment F55 = Native.symbol("_ZN7Unigine11ObjectGrass11setRotationERKNS_4Math4vec4ES4_");
+    private static final MemorySegment F56 = Native.symbol("_ZNK7Unigine11ObjectGrass15getRotationMeanEv");
+    private static final MemorySegment F57 = Native.symbol("_ZNK7Unigine11ObjectGrass17getRotationSpreadEv");
+    private static final MemorySegment F58 = Native.symbol("_ZN7Unigine11ObjectGrass12setMaskImageERKNS_3PtrINS_5ImageEEEi");
+    private static final MemorySegment F59 = Native.symbol("_ZNK7Unigine11ObjectGrass12getMaskImageERKNS_3PtrINS_5ImageEEE");
+    private static final MemorySegment F60 = Native.symbol("_ZN7Unigine11ObjectGrass16setMaskImageNameEPKci");
+    private static final MemorySegment F61 = Native.symbol("_ZNK7Unigine11ObjectGrass16getMaskImageNameEv");
+    private static final MemorySegment F62 = Native.symbol("_ZN7Unigine11ObjectGrass12setMaskFlipXEi");
+    private static final MemorySegment F63 = Native.symbol("_ZNK7Unigine11ObjectGrass12getMaskFlipXEv");
+    private static final MemorySegment F64 = Native.symbol("_ZN7Unigine11ObjectGrass12setMaskFlipYEi");
+    private static final MemorySegment F65 = Native.symbol("_ZNK7Unigine11ObjectGrass12getMaskFlipYEv");
+    private static final MemorySegment F66 = Native.symbol("_ZN7Unigine11ObjectGrass15setMaskMinValueEi");
+    private static final MemorySegment F67 = Native.symbol("_ZNK7Unigine11ObjectGrass15getMaskMinValueEv");
+    private static final MemorySegment F68 = Native.symbol("_ZN7Unigine11ObjectGrass15setMaskMaxValueEi");
+    private static final MemorySegment F69 = Native.symbol("_ZNK7Unigine11ObjectGrass15getMaskMaxValueEv");
+    private static final MemorySegment F70 = Native.symbol("_ZN7Unigine11ObjectGrass11setMaskMeshERKNS_3PtrIKNS_4MeshEEEi");
+    private static final MemorySegment F71 = Native.symbol("_ZNK7Unigine11ObjectGrass11getMaskMeshERKNS_3PtrINS_4MeshEEE");
+    private static final MemorySegment F72 = Native.symbol("_ZN7Unigine11ObjectGrass15setMaskMeshNameEPKci");
+    private static final MemorySegment F73 = Native.symbol("_ZNK7Unigine11ObjectGrass15getMaskMeshNameEv");
+    private static final MemorySegment F74 = Native.symbol("_ZN7Unigine11ObjectGrass15setTerrainMasksERKNS_4Math5ivec4E");
+    private static final MemorySegment F75 = Native.symbol("_ZNK7Unigine11ObjectGrass15getTerrainMasksEv");
+    private static final MemorySegment F76 = Native.symbol("_ZN7Unigine11ObjectGrass14setMaskInverseEb");
+    private static final MemorySegment F77 = Native.symbol("_ZNK7Unigine11ObjectGrass14getMaskInverseEv");
+    private static final MemorySegment F78 = Native.symbol("_ZN7Unigine11ObjectGrass25setCutoutIntersectionMaskEi");
+    private static final MemorySegment F79 = Native.symbol("_ZNK7Unigine11ObjectGrass25getCutoutIntersectionMaskEv");
+    private static final MemorySegment F80 = Native.symbol("_ZN7Unigine11ObjectGrass16setCutoutInverseEb");
+    private static final MemorySegment F81 = Native.symbol("_ZNK7Unigine11ObjectGrass16getCutoutInverseEv");
+    private static final MemorySegment F82 = Native.symbol("_ZN7Unigine11ObjectGrass10invalidateEv");
+    private static final MemorySegment F83 = Native.symbol("_ZN7Unigine11ObjectGrass10invalidateERKNS_4Math13WorldBoundBoxE");
 
     protected ObjectGrass(long address) { super(address); }
 
@@ -239,10 +243,54 @@ public class ObjectGrass extends SceneObject {
         }
     }
 
+    /** {@code void setIntersectionDistanceMin(float val)} */
+    public void setIntersectionDistanceMin(float val) {
+        try {
+            Shapes.V_AF.H.invokeExact(F13, self(), val);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
+    /** {@code float getIntersectionDistanceMin() const} */
+    public float getIntersectionDistanceMin() {
+        try {
+            return (float) Shapes.F_A.H.invokeExact(F14, self());
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
+    /** {@code void setIntersectionDistanceMax(float val)} */
+    public void setIntersectionDistanceMax(float val) {
+        try {
+            Shapes.V_AF.H.invokeExact(F15, self(), val);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
+    /** {@code float getIntersectionDistanceMax() const} */
+    public float getIntersectionDistanceMax() {
+        try {
+            return (float) Shapes.F_A.H.invokeExact(F16, self());
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
     /** {@code void setNumTextures(int textures)} */
     public void setNumTextures(int textures) {
         try {
-            Shapes.V_AI.H.invokeExact(F13, self(), textures);
+            Shapes.V_AI.H.invokeExact(F17, self(), textures);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -253,7 +301,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code int getNumTextures() const} */
     public int getNumTextures() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F14, self());
+            return (int) Shapes.I_A.H.invokeExact(F18, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -264,7 +312,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setSeed(int seed)} */
     public void setSeed(int seed) {
         try {
-            Shapes.V_AI.H.invokeExact(F15, self(), seed);
+            Shapes.V_AI.H.invokeExact(F19, self(), seed);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -275,7 +323,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code int getSeed() const} */
     public int getSeed() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F16, self());
+            return (int) Shapes.I_A.H.invokeExact(F20, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -286,7 +334,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setSizeX(float sizex)} */
     public void setSizeX(float sizex) {
         try {
-            Shapes.V_AF.H.invokeExact(F17, self(), sizex);
+            Shapes.V_AF.H.invokeExact(F21, self(), sizex);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -297,7 +345,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code float getSizeX() const} */
     public float getSizeX() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F18, self());
+            return (float) Shapes.F_A.H.invokeExact(F22, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -308,7 +356,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setSizeY(float sizey)} */
     public void setSizeY(float sizey) {
         try {
-            Shapes.V_AF.H.invokeExact(F19, self(), sizey);
+            Shapes.V_AF.H.invokeExact(F23, self(), sizey);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -319,7 +367,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code float getSizeY() const} */
     public float getSizeY() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F20, self());
+            return (float) Shapes.F_A.H.invokeExact(F24, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -330,7 +378,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setStep(float step)} */
     public void setStep(float step) {
         try {
-            Shapes.V_AF.H.invokeExact(F21, self(), step);
+            Shapes.V_AF.H.invokeExact(F25, self(), step);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -341,7 +389,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code float getStep() const} */
     public float getStep() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F22, self());
+            return (float) Shapes.F_A.H.invokeExact(F26, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -352,7 +400,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setSubdivision(int subdivision)} */
     public void setSubdivision(int subdivision) {
         try {
-            Shapes.V_AI.H.invokeExact(F23, self(), subdivision);
+            Shapes.V_AI.H.invokeExact(F27, self(), subdivision);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -363,7 +411,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code int getSubdivision() const} */
     public int getSubdivision() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F24, self());
+            return (int) Shapes.I_A.H.invokeExact(F28, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -374,7 +422,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setDensity(float density)} */
     public void setDensity(float density) {
         try {
-            Shapes.V_AF.H.invokeExact(F25, self(), density);
+            Shapes.V_AF.H.invokeExact(F29, self(), density);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -385,7 +433,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code float getDensity() const} */
     public float getDensity() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F26, self());
+            return (float) Shapes.F_A.H.invokeExact(F30, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -396,7 +444,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setThreshold(float threshold)} */
     public void setThreshold(float threshold) {
         try {
-            Shapes.V_AF.H.invokeExact(F27, self(), threshold);
+            Shapes.V_AF.H.invokeExact(F31, self(), threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -407,7 +455,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code float getThreshold() const} */
     public float getThreshold() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F28, self());
+            return (float) Shapes.F_A.H.invokeExact(F32, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -418,7 +466,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setAngle(float angle)} */
     public void setAngle(float angle) {
         try {
-            Shapes.V_AF.H.invokeExact(F29, self(), angle);
+            Shapes.V_AF.H.invokeExact(F33, self(), angle);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -429,7 +477,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code float getAngle() const} */
     public float getAngle() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F30, self());
+            return (float) Shapes.F_A.H.invokeExact(F34, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -440,7 +488,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setProbability(const Math::vec4 & probability)} */
     public void setProbability(Vec4f probability) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AA.H.invokeExact(F31, self(), s.in(Vec4f.CODEC, probability));
+            Shapes.V_AA.H.invokeExact(F35, self(), s.in(Vec4f.CODEC, probability));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -451,7 +499,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code Math::vec4 getProbability() const} */
     public Vec4f getProbability() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F32, (SegmentAllocator) s, self()), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F36, (SegmentAllocator) s, self()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -462,7 +510,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setMinBend(const Math::vec4 & mean, const Math::vec4 & spread)} */
     public void setMinBend(Vec4f mean, Vec4f spread) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AAA.H.invokeExact(F33, self(), s.in(Vec4f.CODEC, mean), s.in(Vec4f.CODEC, spread));
+            Shapes.V_AAA.H.invokeExact(F37, self(), s.in(Vec4f.CODEC, mean), s.in(Vec4f.CODEC, spread));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -473,7 +521,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code Math::vec4 getMinBendMean() const} */
     public Vec4f getMinBendMean() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F34, (SegmentAllocator) s, self()), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F38, (SegmentAllocator) s, self()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -484,7 +532,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code Math::vec4 getMinBendSpread() const} */
     public Vec4f getMinBendSpread() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F35, (SegmentAllocator) s, self()), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F39, (SegmentAllocator) s, self()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -495,7 +543,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setMaxBend(const Math::vec4 & mean, const Math::vec4 & spread)} */
     public void setMaxBend(Vec4f mean, Vec4f spread) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AAA.H.invokeExact(F36, self(), s.in(Vec4f.CODEC, mean), s.in(Vec4f.CODEC, spread));
+            Shapes.V_AAA.H.invokeExact(F40, self(), s.in(Vec4f.CODEC, mean), s.in(Vec4f.CODEC, spread));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -506,7 +554,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code Math::vec4 getMaxBendMean() const} */
     public Vec4f getMaxBendMean() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F37, (SegmentAllocator) s, self()), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F41, (SegmentAllocator) s, self()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -517,7 +565,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code Math::vec4 getMaxBendSpread() const} */
     public Vec4f getMaxBendSpread() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F38, (SegmentAllocator) s, self()), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F42, (SegmentAllocator) s, self()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -528,7 +576,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setMinHeight(const Math::vec4 & mean, const Math::vec4 & spread)} */
     public void setMinHeight(Vec4f mean, Vec4f spread) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AAA.H.invokeExact(F39, self(), s.in(Vec4f.CODEC, mean), s.in(Vec4f.CODEC, spread));
+            Shapes.V_AAA.H.invokeExact(F43, self(), s.in(Vec4f.CODEC, mean), s.in(Vec4f.CODEC, spread));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -539,7 +587,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code Math::vec4 getMinHeightMean() const} */
     public Vec4f getMinHeightMean() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F40, (SegmentAllocator) s, self()), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F44, (SegmentAllocator) s, self()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -550,7 +598,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code Math::vec4 getMinHeightSpread() const} */
     public Vec4f getMinHeightSpread() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F41, (SegmentAllocator) s, self()), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F45, (SegmentAllocator) s, self()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -561,7 +609,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setMaxHeight(const Math::vec4 & mean, const Math::vec4 & spread)} */
     public void setMaxHeight(Vec4f mean, Vec4f spread) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AAA.H.invokeExact(F42, self(), s.in(Vec4f.CODEC, mean), s.in(Vec4f.CODEC, spread));
+            Shapes.V_AAA.H.invokeExact(F46, self(), s.in(Vec4f.CODEC, mean), s.in(Vec4f.CODEC, spread));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -572,7 +620,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code Math::vec4 getMaxHeightMean() const} */
     public Vec4f getMaxHeightMean() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F43, (SegmentAllocator) s, self()), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F47, (SegmentAllocator) s, self()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -583,7 +631,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code Math::vec4 getMaxHeightSpread() const} */
     public Vec4f getMaxHeightSpread() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F44, (SegmentAllocator) s, self()), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F48, (SegmentAllocator) s, self()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -594,7 +642,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setAspect(const Math::vec4 & mean, const Math::vec4 & spread)} */
     public void setAspect(Vec4f mean, Vec4f spread) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AAA.H.invokeExact(F45, self(), s.in(Vec4f.CODEC, mean), s.in(Vec4f.CODEC, spread));
+            Shapes.V_AAA.H.invokeExact(F49, self(), s.in(Vec4f.CODEC, mean), s.in(Vec4f.CODEC, spread));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -605,7 +653,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code Math::vec4 getAspectMean() const} */
     public Vec4f getAspectMean() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F46, (SegmentAllocator) s, self()), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F50, (SegmentAllocator) s, self()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -616,7 +664,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code Math::vec4 getAspectSpread() const} */
     public Vec4f getAspectSpread() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F47, (SegmentAllocator) s, self()), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F51, (SegmentAllocator) s, self()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -627,7 +675,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setOffset(const Math::vec4 & mean, const Math::vec4 & spread)} */
     public void setOffset(Vec4f mean, Vec4f spread) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AAA.H.invokeExact(F48, self(), s.in(Vec4f.CODEC, mean), s.in(Vec4f.CODEC, spread));
+            Shapes.V_AAA.H.invokeExact(F52, self(), s.in(Vec4f.CODEC, mean), s.in(Vec4f.CODEC, spread));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -638,7 +686,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code Math::vec4 getOffsetMean() const} */
     public Vec4f getOffsetMean() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F49, (SegmentAllocator) s, self()), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F53, (SegmentAllocator) s, self()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -649,7 +697,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code Math::vec4 getOffsetSpread() const} */
     public Vec4f getOffsetSpread() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F50, (SegmentAllocator) s, self()), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F54, (SegmentAllocator) s, self()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -660,7 +708,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setRotation(const Math::vec4 & mean, const Math::vec4 & spread)} */
     public void setRotation(Vec4f mean, Vec4f spread) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AAA.H.invokeExact(F51, self(), s.in(Vec4f.CODEC, mean), s.in(Vec4f.CODEC, spread));
+            Shapes.V_AAA.H.invokeExact(F55, self(), s.in(Vec4f.CODEC, mean), s.in(Vec4f.CODEC, spread));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -671,7 +719,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code Math::vec4 getRotationMean() const} */
     public Vec4f getRotationMean() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F52, (SegmentAllocator) s, self()), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F56, (SegmentAllocator) s, self()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -682,7 +730,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code Math::vec4 getRotationSpread() const} */
     public Vec4f getRotationSpread() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F53, (SegmentAllocator) s, self()), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F57, (SegmentAllocator) s, self()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -693,7 +741,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code int setMaskImage(const Ptr<Image> & image, int invalidate)} */
     public int setMaskImage(Image image, int invalidate) {
         try (Scratch s = Scratch.push()) {
-            return (int) Shapes.I_AAI.H.invokeExact(F54, self(), s.cell(image), invalidate);
+            return (int) Shapes.I_AAI.H.invokeExact(F58, self(), s.cell(image), invalidate);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -704,7 +752,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code int getMaskImage(const Ptr<Image> & image) const} */
     public int getMaskImage(Image image) {
         try (Scratch s = Scratch.push()) {
-            return (int) Shapes.I_AA.H.invokeExact(F55, self(), s.cell(image));
+            return (int) Shapes.I_AA.H.invokeExact(F59, self(), s.cell(image));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -715,7 +763,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setMaskImageName(const char * image_name, int invalidate)} */
     public void setMaskImageName(String image_name, int invalidate) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AAI.H.invokeExact(F56, self(), s.utf8(image_name), invalidate);
+            Shapes.V_AAI.H.invokeExact(F60, self(), s.utf8(image_name), invalidate);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -726,7 +774,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code const char * getMaskImageName() const} */
     public String getMaskImageName() {
         try {
-            return Native.string((MemorySegment) Shapes.A_A.H.invokeExact(F57, self()));
+            return Native.string((MemorySegment) Shapes.A_A.H.invokeExact(F61, self()));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -737,7 +785,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setMaskFlipX(int maskflipx)} */
     public void setMaskFlipX(int maskflipx) {
         try {
-            Shapes.V_AI.H.invokeExact(F58, self(), maskflipx);
+            Shapes.V_AI.H.invokeExact(F62, self(), maskflipx);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -748,7 +796,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code int getMaskFlipX() const} */
     public int getMaskFlipX() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F59, self());
+            return (int) Shapes.I_A.H.invokeExact(F63, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -759,7 +807,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setMaskFlipY(int maskflipy)} */
     public void setMaskFlipY(int maskflipy) {
         try {
-            Shapes.V_AI.H.invokeExact(F60, self(), maskflipy);
+            Shapes.V_AI.H.invokeExact(F64, self(), maskflipy);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -770,7 +818,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code int getMaskFlipY() const} */
     public int getMaskFlipY() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F61, self());
+            return (int) Shapes.I_A.H.invokeExact(F65, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -781,7 +829,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setMaskMinValue(int value)} */
     public void setMaskMinValue(int value) {
         try {
-            Shapes.V_AI.H.invokeExact(F62, self(), value);
+            Shapes.V_AI.H.invokeExact(F66, self(), value);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -792,7 +840,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code int getMaskMinValue() const} */
     public int getMaskMinValue() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F63, self());
+            return (int) Shapes.I_A.H.invokeExact(F67, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -803,7 +851,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setMaskMaxValue(int value)} */
     public void setMaskMaxValue(int value) {
         try {
-            Shapes.V_AI.H.invokeExact(F64, self(), value);
+            Shapes.V_AI.H.invokeExact(F68, self(), value);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -814,7 +862,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code int getMaskMaxValue() const} */
     public int getMaskMaxValue() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F65, self());
+            return (int) Shapes.I_A.H.invokeExact(F69, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -825,7 +873,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code int setMaskMesh(const Ptr<ConstMesh> & mesh, int invalidate)} */
     public int setMaskMesh(Mesh mesh, int invalidate) {
         try (Scratch s = Scratch.push()) {
-            return (int) Shapes.I_AAI.H.invokeExact(F66, self(), s.cell(mesh), invalidate);
+            return (int) Shapes.I_AAI.H.invokeExact(F70, self(), s.cell(mesh), invalidate);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -836,7 +884,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code int getMaskMesh(const Ptr<Mesh> & mesh) const} */
     public int getMaskMesh(Mesh mesh) {
         try (Scratch s = Scratch.push()) {
-            return (int) Shapes.I_AA.H.invokeExact(F67, self(), s.cell(mesh));
+            return (int) Shapes.I_AA.H.invokeExact(F71, self(), s.cell(mesh));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -847,7 +895,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setMaskMeshName(const char * mesh_name, int invalidate)} */
     public void setMaskMeshName(String mesh_name, int invalidate) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AAI.H.invokeExact(F68, self(), s.utf8(mesh_name), invalidate);
+            Shapes.V_AAI.H.invokeExact(F72, self(), s.utf8(mesh_name), invalidate);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -858,7 +906,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code const char * getMaskMeshName() const} */
     public String getMaskMeshName() {
         try {
-            return Native.string((MemorySegment) Shapes.A_A.H.invokeExact(F69, self()));
+            return Native.string((MemorySegment) Shapes.A_A.H.invokeExact(F73, self()));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -869,7 +917,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setTerrainMasks(const Math::ivec4 & masks)} */
     public void setTerrainMasks(Vec4i masks) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AA.H.invokeExact(F70, self(), s.in(Vec4i.CODEC, masks));
+            Shapes.V_AA.H.invokeExact(F74, self(), s.in(Vec4i.CODEC, masks));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -880,7 +928,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code Math::ivec4 getTerrainMasks() const} */
     public Vec4i getTerrainMasks() {
         try (Scratch s = Scratch.push()) {
-            return Vec4i.CODEC.read((MemorySegment) Shapes.i4_A.H.invokeExact(F71, (SegmentAllocator) s, self()), 0);
+            return Vec4i.CODEC.read((MemorySegment) Shapes.i4_A.H.invokeExact(F75, (SegmentAllocator) s, self()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -891,7 +939,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setMaskInverse(bool inverse)} */
     public void setMaskInverse(boolean inverse) {
         try {
-            Shapes.V_AZ.H.invokeExact(F72, self(), inverse);
+            Shapes.V_AZ.H.invokeExact(F76, self(), inverse);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -902,7 +950,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code bool getMaskInverse() const} */
     public boolean getMaskInverse() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F73, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F77, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -913,7 +961,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setCutoutIntersectionMask(int mask)} */
     public void setCutoutIntersectionMask(int mask) {
         try {
-            Shapes.V_AI.H.invokeExact(F74, self(), mask);
+            Shapes.V_AI.H.invokeExact(F78, self(), mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -924,7 +972,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code int getCutoutIntersectionMask() const} */
     public int getCutoutIntersectionMask() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F75, self());
+            return (int) Shapes.I_A.H.invokeExact(F79, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -935,7 +983,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void setCutoutInverse(bool inverse)} */
     public void setCutoutInverse(boolean inverse) {
         try {
-            Shapes.V_AZ.H.invokeExact(F76, self(), inverse);
+            Shapes.V_AZ.H.invokeExact(F80, self(), inverse);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -946,7 +994,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code bool getCutoutInverse() const} */
     public boolean getCutoutInverse() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F77, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F81, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -957,7 +1005,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void invalidate()} */
     public void invalidate() {
         try {
-            Shapes.V_A.H.invokeExact(F78, self());
+            Shapes.V_A.H.invokeExact(F82, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -968,7 +1016,7 @@ public class ObjectGrass extends SceneObject {
     /** {@code void invalidate(const Math::WorldBoundBox & bounds)} */
     public void invalidate(BoundBoxd bounds) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AA.H.invokeExact(F79, self(), s.in(BoundBoxd.CODEC, bounds));
+            Shapes.V_AA.H.invokeExact(F83, self(), s.in(BoundBoxd.CODEC, bounds));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {

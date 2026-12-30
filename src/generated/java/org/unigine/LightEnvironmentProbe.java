@@ -46,118 +46,126 @@ public class LightEnvironmentProbe extends Light {
     private static final MemorySegment F32 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe10getBoxSizeEv");
     private static final MemorySegment F33 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe27setSphereReflectionParallaxEf");
     private static final MemorySegment F34 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe27getSphereReflectionParallaxEv");
-    private static final MemorySegment F35 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe31setRaymarchingNoiseFramesNumberEi");
-    private static final MemorySegment F36 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe31getRaymarchingNoiseFramesNumberEv");
-    private static final MemorySegment F37 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe43setRaymarchingSecondaryBounceProjectionModeENS0_32SECONDARY_BOUNCE_PROJECTION_MODEE");
-    private static final MemorySegment F38 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe43getRaymarchingSecondaryBounceProjectionModeEv");
-    private static final MemorySegment F39 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe26setRaymarchingLastStepModeENS0_14LAST_STEP_MODEE");
-    private static final MemorySegment F40 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe26getRaymarchingLastStepModeEv");
-    private static final MemorySegment F41 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe39setRaymarchingAmbientOcclusionIntensityEf");
-    private static final MemorySegment F42 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe39getRaymarchingAmbientOcclusionIntensityEv");
-    private static final MemorySegment F43 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe36setRaymarchingAmbientOcclusionRadiusEf");
-    private static final MemorySegment F44 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe36getRaymarchingAmbientOcclusionRadiusEv");
-    private static final MemorySegment F45 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe29setRaymarchingDiffuseStepSizeEf");
-    private static final MemorySegment F46 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe29getRaymarchingDiffuseStepSizeEv");
-    private static final MemorySegment F47 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe28setRaymarchingDiffuseNumRaysEi");
-    private static final MemorySegment F48 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe28getRaymarchingDiffuseNumRaysEv");
-    private static final MemorySegment F49 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe29setRaymarchingDiffuseNumStepsEi");
-    private static final MemorySegment F50 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe29getRaymarchingDiffuseNumStepsEv");
-    private static final MemorySegment F51 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe30setRaymarchingDiffuseThresholdEf");
-    private static final MemorySegment F52 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe30getRaymarchingDiffuseThresholdEv");
-    private static final MemorySegment F53 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe42setRaymarchingDiffuseThresholdBinarySearchEf");
-    private static final MemorySegment F54 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe42getRaymarchingDiffuseThresholdBinarySearchEv");
-    private static final MemorySegment F55 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe39setRaymarchingDiffuseThresholdOcclusionEf");
-    private static final MemorySegment F56 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe39getRaymarchingDiffuseThresholdOcclusionEv");
-    private static final MemorySegment F57 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe30setRaymarchingDiffuseMipOffsetEf");
-    private static final MemorySegment F58 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe30getRaymarchingDiffuseMipOffsetEv");
-    private static final MemorySegment F59 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe50setRaymarchingDiffuseInformationLostRaysMultiplierEf");
-    private static final MemorySegment F60 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe50getRaymarchingDiffuseInformationLostRaysMultiplierEv");
-    private static final MemorySegment F61 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe42setRaymarchingDiffuseReconstructionSamplesEi");
-    private static final MemorySegment F62 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe42getRaymarchingDiffuseReconstructionSamplesEv");
-    private static final MemorySegment F63 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe44setRaymarchingDiffusePerspectiveCompensationEf");
-    private static final MemorySegment F64 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe44getRaymarchingDiffusePerspectiveCompensationEv");
-    private static final MemorySegment F65 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe38setRaymarchingDiffuseNonLinearStepSizeEf");
-    private static final MemorySegment F66 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe38getRaymarchingDiffuseNonLinearStepSizeEv");
-    private static final MemorySegment F67 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe43setRaymarchingDiffuseTranslucenceAnisotropyEf");
-    private static final MemorySegment F68 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe43getRaymarchingDiffuseTranslucenceAnisotropyEv");
-    private static final MemorySegment F69 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe30setRaymarchingSpecularStepSizeEf");
-    private static final MemorySegment F70 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe30getRaymarchingSpecularStepSizeEv");
-    private static final MemorySegment F71 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe29setRaymarchingSpecularNumRaysEi");
-    private static final MemorySegment F72 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe29getRaymarchingSpecularNumRaysEv");
-    private static final MemorySegment F73 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe30setRaymarchingSpecularNumStepsEi");
-    private static final MemorySegment F74 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe30getRaymarchingSpecularNumStepsEv");
-    private static final MemorySegment F75 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe48setRaymarchingSpecularNumStepsRoughnessThresholdEf");
-    private static final MemorySegment F76 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe48getRaymarchingSpecularNumStepsRoughnessThresholdEv");
-    private static final MemorySegment F77 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe31setRaymarchingSpecularThresholdEf");
-    private static final MemorySegment F78 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe31getRaymarchingSpecularThresholdEv");
-    private static final MemorySegment F79 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe43setRaymarchingSpecularThresholdBinarySearchEf");
-    private static final MemorySegment F80 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe43getRaymarchingSpecularThresholdBinarySearchEv");
-    private static final MemorySegment F81 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe40setRaymarchingSpecularThresholdOcclusionEf");
-    private static final MemorySegment F82 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe40getRaymarchingSpecularThresholdOcclusionEv");
-    private static final MemorySegment F83 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe31setRaymarchingSpecularMipOffsetEf");
-    private static final MemorySegment F84 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe31getRaymarchingSpecularMipOffsetEv");
-    private static final MemorySegment F85 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe51setRaymarchingSpecularInformationLostRaysMultiplierEf");
-    private static final MemorySegment F86 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe51getRaymarchingSpecularInformationLostRaysMultiplierEv");
-    private static final MemorySegment F87 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe58setRaymarchingSpecularReplaceWithDiffuseRoughnessThresholdEf");
-    private static final MemorySegment F88 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe58getRaymarchingSpecularReplaceWithDiffuseRoughnessThresholdEv");
-    private static final MemorySegment F89 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe43setRaymarchingSpecularReconstructionSamplesEi");
-    private static final MemorySegment F90 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe43getRaymarchingSpecularReconstructionSamplesEv");
-    private static final MemorySegment F91 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe45setRaymarchingSpecularPerspectiveCompensationEf");
-    private static final MemorySegment F92 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe45getRaymarchingSpecularPerspectiveCompensationEv");
-    private static final MemorySegment F93 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe39setRaymarchingSpecularNonLinearStepSizeEf");
-    private static final MemorySegment F94 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe39getRaymarchingSpecularNonLinearStepSizeEv");
-    private static final MemorySegment F95 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe26setRaymarchingSpecularBRDFENS0_18SPECULAR_BRDF_MODEE");
-    private static final MemorySegment F96 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe26getRaymarchingSpecularBRDFEv");
-    private static final MemorySegment F97 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe11setGrabModeENS0_9GRAB_MODEE");
-    private static final MemorySegment F98 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe11getGrabModeEv");
-    private static final MemorySegment F99 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe24setGrabGGXMipmapsQualityENS_6Render19GGX_MIPMAPS_QUALITYE");
-    private static final MemorySegment F100 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe24getGrabGGXMipmapsQualityEv");
-    private static final MemorySegment F101 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe17setGrabResolutionENS0_15GRAB_RESOLUTIONE");
-    private static final MemorySegment F102 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe17getGrabResolutionEv");
-    private static final MemorySegment F103 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe20setGrabSupersamplingENS0_18GRAB_SUPERSAMPLINGE");
-    private static final MemorySegment F104 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe20getGrabSupersamplingEv");
-    private static final MemorySegment F105 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe20setGrabDistanceScaleEf");
-    private static final MemorySegment F106 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe20getGrabDistanceScaleEv");
-    private static final MemorySegment F107 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe34setGrabEnvironmentAmbientIntensityEf");
-    private static final MemorySegment F108 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe34getGrabEnvironmentAmbientIntensityEv");
-    private static final MemorySegment F109 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe37setGrabEnvironmentReflectionIntensityEf");
-    private static final MemorySegment F110 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe37getGrabEnvironmentReflectionIntensityEv");
-    private static final MemorySegment F111 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe12setGrabZNearEf");
-    private static final MemorySegment F112 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe12getGrabZNearEv");
-    private static final MemorySegment F113 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe11setGrabZFarEf");
-    private static final MemorySegment F114 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe11getGrabZFarEv");
-    private static final MemorySegment F115 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe19setGrabViewportMaskEi");
-    private static final MemorySegment F116 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe19getGrabViewportMaskEv");
-    private static final MemorySegment F117 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe21setGrabByBakeLightingEb");
-    private static final MemorySegment F118 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe20isGrabByBakeLightingEv");
-    private static final MemorySegment F119 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe27setGrabDynamicFacesPerFrameENS0_28GRAB_DYNAMIC_FACES_PER_FRAMEE");
-    private static final MemorySegment F120 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe27getGrabDynamicFacesPerFrameEv");
-    private static final MemorySegment F121 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe26setGrabDynamicReprojectionENS0_25GRAB_DYNAMIC_REPROJECTIONE");
-    private static final MemorySegment F122 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe26getGrabDynamicReprojectionEv");
-    private static final MemorySegment F123 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe25setGrabDynamicInterleavedENS0_24GRAB_DYNAMIC_INTERLEAVEDE");
-    private static final MemorySegment F124 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe25getGrabDynamicInterleavedEv");
-    private static final MemorySegment F125 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe38setGrabDynamicInterleavedColorClampingENS0_39GRAB_DYNAMIC_INTERLEAVED_COLOR_CLAMPINGE");
-    private static final MemorySegment F126 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe38getGrabDynamicInterleavedColorClampingEv");
-    private static final MemorySegment F127 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe29setGrabBakeVisibilityEmissionEb");
-    private static final MemorySegment F128 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe28isGrabBakeVisibilityEmissionEv");
-    private static final MemorySegment F129 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe24setGrabBakeVisibilitySkyEb");
-    private static final MemorySegment F130 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe23isGrabBakeVisibilitySkyEv");
-    private static final MemorySegment F131 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe31setGrabBakeVisibilityLightWorldEb");
-    private static final MemorySegment F132 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe30isGrabBakeVisibilityLightWorldEv");
-    private static final MemorySegment F133 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe30setGrabBakeVisibilityLightOmniEb");
-    private static final MemorySegment F134 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe29isGrabBakeVisibilityLightOmniEv");
-    private static final MemorySegment F135 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe30setGrabBakeVisibilityLightProjEb");
-    private static final MemorySegment F136 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe29isGrabBakeVisibilityLightProjEv");
-    private static final MemorySegment F137 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe31setGrabBakeVisibilityVoxelProbeEb");
-    private static final MemorySegment F138 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe30isGrabBakeVisibilityVoxelProbeEv");
-    private static final MemorySegment F139 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe37setGrabBakeVisibilityEnvironmentProbeEb");
-    private static final MemorySegment F140 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe36isGrabBakeVisibilityEnvironmentProbeEv");
-    private static final MemorySegment F141 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe29setGrabBakeVisibilityLightmapEb");
-    private static final MemorySegment F142 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe28isGrabBakeVisibilityLightmapEv");
-    private static final MemorySegment F143 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe27setGrabBakeVisibilityCloudsEb");
-    private static final MemorySegment F144 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe26isGrabBakeVisibilityCloudsEv");
-    private static final MemorySegment F145 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe25setGrabBakeVisibilityHazeEb");
-    private static final MemorySegment F146 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe24isGrabBakeVisibilityHazeEv");
+    private static final MemorySegment F35 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe17setSlopeFadeAngleEf");
+    private static final MemorySegment F36 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe17getSlopeFadeAngleEv");
+    private static final MemorySegment F37 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe25setSlopeFadeAngleSoftnessEf");
+    private static final MemorySegment F38 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe25getSlopeFadeAngleSoftnessEv");
+    private static final MemorySegment F39 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe20setSlopeFadeDistanceEf");
+    private static final MemorySegment F40 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe20getSlopeFadeDistanceEv");
+    private static final MemorySegment F41 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe28setSlopeFadeDistanceSoftnessEf");
+    private static final MemorySegment F42 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe28getSlopeFadeDistanceSoftnessEv");
+    private static final MemorySegment F43 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe31setRaymarchingNoiseFramesNumberEi");
+    private static final MemorySegment F44 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe31getRaymarchingNoiseFramesNumberEv");
+    private static final MemorySegment F45 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe43setRaymarchingSecondaryBounceProjectionModeENS0_32SECONDARY_BOUNCE_PROJECTION_MODEE");
+    private static final MemorySegment F46 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe43getRaymarchingSecondaryBounceProjectionModeEv");
+    private static final MemorySegment F47 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe26setRaymarchingLastStepModeENS0_14LAST_STEP_MODEE");
+    private static final MemorySegment F48 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe26getRaymarchingLastStepModeEv");
+    private static final MemorySegment F49 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe39setRaymarchingAmbientOcclusionIntensityEf");
+    private static final MemorySegment F50 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe39getRaymarchingAmbientOcclusionIntensityEv");
+    private static final MemorySegment F51 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe36setRaymarchingAmbientOcclusionRadiusEf");
+    private static final MemorySegment F52 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe36getRaymarchingAmbientOcclusionRadiusEv");
+    private static final MemorySegment F53 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe29setRaymarchingDiffuseStepSizeEf");
+    private static final MemorySegment F54 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe29getRaymarchingDiffuseStepSizeEv");
+    private static final MemorySegment F55 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe28setRaymarchingDiffuseNumRaysEi");
+    private static final MemorySegment F56 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe28getRaymarchingDiffuseNumRaysEv");
+    private static final MemorySegment F57 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe29setRaymarchingDiffuseNumStepsEi");
+    private static final MemorySegment F58 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe29getRaymarchingDiffuseNumStepsEv");
+    private static final MemorySegment F59 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe30setRaymarchingDiffuseThresholdEf");
+    private static final MemorySegment F60 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe30getRaymarchingDiffuseThresholdEv");
+    private static final MemorySegment F61 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe42setRaymarchingDiffuseThresholdBinarySearchEf");
+    private static final MemorySegment F62 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe42getRaymarchingDiffuseThresholdBinarySearchEv");
+    private static final MemorySegment F63 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe39setRaymarchingDiffuseThresholdOcclusionEf");
+    private static final MemorySegment F64 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe39getRaymarchingDiffuseThresholdOcclusionEv");
+    private static final MemorySegment F65 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe30setRaymarchingDiffuseMipOffsetEf");
+    private static final MemorySegment F66 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe30getRaymarchingDiffuseMipOffsetEv");
+    private static final MemorySegment F67 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe50setRaymarchingDiffuseInformationLostRaysMultiplierEf");
+    private static final MemorySegment F68 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe50getRaymarchingDiffuseInformationLostRaysMultiplierEv");
+    private static final MemorySegment F69 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe42setRaymarchingDiffuseReconstructionSamplesEi");
+    private static final MemorySegment F70 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe42getRaymarchingDiffuseReconstructionSamplesEv");
+    private static final MemorySegment F71 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe44setRaymarchingDiffusePerspectiveCompensationEf");
+    private static final MemorySegment F72 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe44getRaymarchingDiffusePerspectiveCompensationEv");
+    private static final MemorySegment F73 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe38setRaymarchingDiffuseNonLinearStepSizeEf");
+    private static final MemorySegment F74 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe38getRaymarchingDiffuseNonLinearStepSizeEv");
+    private static final MemorySegment F75 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe43setRaymarchingDiffuseTranslucenceAnisotropyEf");
+    private static final MemorySegment F76 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe43getRaymarchingDiffuseTranslucenceAnisotropyEv");
+    private static final MemorySegment F77 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe30setRaymarchingSpecularStepSizeEf");
+    private static final MemorySegment F78 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe30getRaymarchingSpecularStepSizeEv");
+    private static final MemorySegment F79 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe29setRaymarchingSpecularNumRaysEi");
+    private static final MemorySegment F80 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe29getRaymarchingSpecularNumRaysEv");
+    private static final MemorySegment F81 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe30setRaymarchingSpecularNumStepsEi");
+    private static final MemorySegment F82 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe30getRaymarchingSpecularNumStepsEv");
+    private static final MemorySegment F83 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe48setRaymarchingSpecularNumStepsRoughnessThresholdEf");
+    private static final MemorySegment F84 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe48getRaymarchingSpecularNumStepsRoughnessThresholdEv");
+    private static final MemorySegment F85 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe31setRaymarchingSpecularThresholdEf");
+    private static final MemorySegment F86 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe31getRaymarchingSpecularThresholdEv");
+    private static final MemorySegment F87 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe43setRaymarchingSpecularThresholdBinarySearchEf");
+    private static final MemorySegment F88 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe43getRaymarchingSpecularThresholdBinarySearchEv");
+    private static final MemorySegment F89 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe40setRaymarchingSpecularThresholdOcclusionEf");
+    private static final MemorySegment F90 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe40getRaymarchingSpecularThresholdOcclusionEv");
+    private static final MemorySegment F91 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe31setRaymarchingSpecularMipOffsetEf");
+    private static final MemorySegment F92 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe31getRaymarchingSpecularMipOffsetEv");
+    private static final MemorySegment F93 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe51setRaymarchingSpecularInformationLostRaysMultiplierEf");
+    private static final MemorySegment F94 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe51getRaymarchingSpecularInformationLostRaysMultiplierEv");
+    private static final MemorySegment F95 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe58setRaymarchingSpecularReplaceWithDiffuseRoughnessThresholdEf");
+    private static final MemorySegment F96 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe58getRaymarchingSpecularReplaceWithDiffuseRoughnessThresholdEv");
+    private static final MemorySegment F97 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe43setRaymarchingSpecularReconstructionSamplesEi");
+    private static final MemorySegment F98 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe43getRaymarchingSpecularReconstructionSamplesEv");
+    private static final MemorySegment F99 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe45setRaymarchingSpecularPerspectiveCompensationEf");
+    private static final MemorySegment F100 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe45getRaymarchingSpecularPerspectiveCompensationEv");
+    private static final MemorySegment F101 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe39setRaymarchingSpecularNonLinearStepSizeEf");
+    private static final MemorySegment F102 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe39getRaymarchingSpecularNonLinearStepSizeEv");
+    private static final MemorySegment F103 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe26setRaymarchingSpecularBRDFENS0_18SPECULAR_BRDF_MODEE");
+    private static final MemorySegment F104 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe26getRaymarchingSpecularBRDFEv");
+    private static final MemorySegment F105 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe11setGrabModeENS0_9GRAB_MODEE");
+    private static final MemorySegment F106 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe11getGrabModeEv");
+    private static final MemorySegment F107 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe24setGrabGGXMipmapsQualityENS_6Render19GGX_MIPMAPS_QUALITYE");
+    private static final MemorySegment F108 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe24getGrabGGXMipmapsQualityEv");
+    private static final MemorySegment F109 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe17setGrabResolutionENS0_15GRAB_RESOLUTIONE");
+    private static final MemorySegment F110 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe17getGrabResolutionEv");
+    private static final MemorySegment F111 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe20setGrabSupersamplingENS0_18GRAB_SUPERSAMPLINGE");
+    private static final MemorySegment F112 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe20getGrabSupersamplingEv");
+    private static final MemorySegment F113 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe20setGrabDistanceScaleEf");
+    private static final MemorySegment F114 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe20getGrabDistanceScaleEv");
+    private static final MemorySegment F115 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe34setGrabEnvironmentAmbientIntensityEf");
+    private static final MemorySegment F116 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe34getGrabEnvironmentAmbientIntensityEv");
+    private static final MemorySegment F117 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe37setGrabEnvironmentReflectionIntensityEf");
+    private static final MemorySegment F118 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe37getGrabEnvironmentReflectionIntensityEv");
+    private static final MemorySegment F119 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe12setGrabZNearEf");
+    private static final MemorySegment F120 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe12getGrabZNearEv");
+    private static final MemorySegment F121 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe11setGrabZFarEf");
+    private static final MemorySegment F122 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe11getGrabZFarEv");
+    private static final MemorySegment F123 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe19setGrabViewportMaskEi");
+    private static final MemorySegment F124 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe19getGrabViewportMaskEv");
+    private static final MemorySegment F125 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe21setGrabByBakeLightingEb");
+    private static final MemorySegment F126 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe20isGrabByBakeLightingEv");
+    private static final MemorySegment F127 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe27setGrabDynamicFacesPerFrameENS0_28GRAB_DYNAMIC_FACES_PER_FRAMEE");
+    private static final MemorySegment F128 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe27getGrabDynamicFacesPerFrameEv");
+    private static final MemorySegment F129 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe26setGrabDynamicReprojectionENS0_25GRAB_DYNAMIC_REPROJECTIONE");
+    private static final MemorySegment F130 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe26getGrabDynamicReprojectionEv");
+    private static final MemorySegment F131 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe25setGrabDynamicInterleavedENS0_24GRAB_DYNAMIC_INTERLEAVEDE");
+    private static final MemorySegment F132 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe25getGrabDynamicInterleavedEv");
+    private static final MemorySegment F133 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe38setGrabDynamicInterleavedColorClampingENS0_39GRAB_DYNAMIC_INTERLEAVED_COLOR_CLAMPINGE");
+    private static final MemorySegment F134 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe38getGrabDynamicInterleavedColorClampingEv");
+    private static final MemorySegment F135 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe29setGrabBakeVisibilityEmissionEb");
+    private static final MemorySegment F136 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe28isGrabBakeVisibilityEmissionEv");
+    private static final MemorySegment F137 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe24setGrabBakeVisibilitySkyEb");
+    private static final MemorySegment F138 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe23isGrabBakeVisibilitySkyEv");
+    private static final MemorySegment F139 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe31setGrabBakeVisibilityLightWorldEb");
+    private static final MemorySegment F140 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe30isGrabBakeVisibilityLightWorldEv");
+    private static final MemorySegment F141 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe30setGrabBakeVisibilityLightOmniEb");
+    private static final MemorySegment F142 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe29isGrabBakeVisibilityLightOmniEv");
+    private static final MemorySegment F143 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe30setGrabBakeVisibilityLightProjEb");
+    private static final MemorySegment F144 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe29isGrabBakeVisibilityLightProjEv");
+    private static final MemorySegment F145 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe31setGrabBakeVisibilityVoxelProbeEb");
+    private static final MemorySegment F146 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe30isGrabBakeVisibilityVoxelProbeEv");
+    private static final MemorySegment F147 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe37setGrabBakeVisibilityEnvironmentProbeEb");
+    private static final MemorySegment F148 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe36isGrabBakeVisibilityEnvironmentProbeEv");
+    private static final MemorySegment F149 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe29setGrabBakeVisibilityLightmapEb");
+    private static final MemorySegment F150 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe28isGrabBakeVisibilityLightmapEv");
+    private static final MemorySegment F151 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe27setGrabBakeVisibilityCloudsEb");
+    private static final MemorySegment F152 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe26isGrabBakeVisibilityCloudsEv");
+    private static final MemorySegment F153 = Native.symbol("_ZN7Unigine21LightEnvironmentProbe25setGrabBakeVisibilityHazeEb");
+    private static final MemorySegment F154 = Native.symbol("_ZNK7Unigine21LightEnvironmentProbe24isGrabBakeVisibilityHazeEv");
 
     protected LightEnvironmentProbe(long address) { super(address); }
 
@@ -744,10 +752,98 @@ public class LightEnvironmentProbe extends Light {
         }
     }
 
+    /** {@code void setSlopeFadeAngle(float angle)} */
+    public void setSlopeFadeAngle(float angle) {
+        try {
+            Shapes.V_AF.H.invokeExact(F35, self(), angle);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
+    /** {@code float getSlopeFadeAngle() const} */
+    public float getSlopeFadeAngle() {
+        try {
+            return (float) Shapes.F_A.H.invokeExact(F36, self());
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
+    /** {@code void setSlopeFadeAngleSoftness(float softness)} */
+    public void setSlopeFadeAngleSoftness(float softness) {
+        try {
+            Shapes.V_AF.H.invokeExact(F37, self(), softness);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
+    /** {@code float getSlopeFadeAngleSoftness() const} */
+    public float getSlopeFadeAngleSoftness() {
+        try {
+            return (float) Shapes.F_A.H.invokeExact(F38, self());
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
+    /** {@code void setSlopeFadeDistance(float distance)} */
+    public void setSlopeFadeDistance(float distance) {
+        try {
+            Shapes.V_AF.H.invokeExact(F39, self(), distance);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
+    /** {@code float getSlopeFadeDistance() const} */
+    public float getSlopeFadeDistance() {
+        try {
+            return (float) Shapes.F_A.H.invokeExact(F40, self());
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
+    /** {@code void setSlopeFadeDistanceSoftness(float softness)} */
+    public void setSlopeFadeDistanceSoftness(float softness) {
+        try {
+            Shapes.V_AF.H.invokeExact(F41, self(), softness);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
+    /** {@code float getSlopeFadeDistanceSoftness() const} */
+    public float getSlopeFadeDistanceSoftness() {
+        try {
+            return (float) Shapes.F_A.H.invokeExact(F42, self());
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
     /** {@code void setRaymarchingNoiseFramesNumber(int number)} */
     public void setRaymarchingNoiseFramesNumber(int number) {
         try {
-            Shapes.V_AI.H.invokeExact(F35, self(), number);
+            Shapes.V_AI.H.invokeExact(F43, self(), number);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -758,7 +854,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code int getRaymarchingNoiseFramesNumber() const} */
     public int getRaymarchingNoiseFramesNumber() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F36, self());
+            return (int) Shapes.I_A.H.invokeExact(F44, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -769,7 +865,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingSecondaryBounceProjectionMode(LightEnvironmentProbe::SECONDARY_BOUNCE_PROJECTION_MODE mode)} */
     public void setRaymarchingSecondaryBounceProjectionMode(LightEnvironmentProbe.SECONDARY_BOUNCE_PROJECTION_MODE mode) {
         try {
-            Shapes.V_AI.H.invokeExact(F37, self(), mode.value());
+            Shapes.V_AI.H.invokeExact(F45, self(), mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -780,7 +876,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code LightEnvironmentProbe::SECONDARY_BOUNCE_PROJECTION_MODE getRaymarchingSecondaryBounceProjectionMode() const} */
     public LightEnvironmentProbe.SECONDARY_BOUNCE_PROJECTION_MODE getRaymarchingSecondaryBounceProjectionMode() {
         try {
-            return LightEnvironmentProbe.SECONDARY_BOUNCE_PROJECTION_MODE.of((int) Shapes.I_A.H.invokeExact(F38, self()));
+            return LightEnvironmentProbe.SECONDARY_BOUNCE_PROJECTION_MODE.of((int) Shapes.I_A.H.invokeExact(F46, self()));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -791,7 +887,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingLastStepMode(LightEnvironmentProbe::LAST_STEP_MODE mode)} */
     public void setRaymarchingLastStepMode(LightEnvironmentProbe.LAST_STEP_MODE mode) {
         try {
-            Shapes.V_AI.H.invokeExact(F39, self(), mode.value());
+            Shapes.V_AI.H.invokeExact(F47, self(), mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -802,7 +898,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code LightEnvironmentProbe::LAST_STEP_MODE getRaymarchingLastStepMode() const} */
     public LightEnvironmentProbe.LAST_STEP_MODE getRaymarchingLastStepMode() {
         try {
-            return LightEnvironmentProbe.LAST_STEP_MODE.of((int) Shapes.I_A.H.invokeExact(F40, self()));
+            return LightEnvironmentProbe.LAST_STEP_MODE.of((int) Shapes.I_A.H.invokeExact(F48, self()));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -813,7 +909,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingAmbientOcclusionIntensity(float intensity)} */
     public void setRaymarchingAmbientOcclusionIntensity(float intensity) {
         try {
-            Shapes.V_AF.H.invokeExact(F41, self(), intensity);
+            Shapes.V_AF.H.invokeExact(F49, self(), intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -824,7 +920,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingAmbientOcclusionIntensity() const} */
     public float getRaymarchingAmbientOcclusionIntensity() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F42, self());
+            return (float) Shapes.F_A.H.invokeExact(F50, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -835,7 +931,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingAmbientOcclusionRadius(float radius)} */
     public void setRaymarchingAmbientOcclusionRadius(float radius) {
         try {
-            Shapes.V_AF.H.invokeExact(F43, self(), radius);
+            Shapes.V_AF.H.invokeExact(F51, self(), radius);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -846,7 +942,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingAmbientOcclusionRadius() const} */
     public float getRaymarchingAmbientOcclusionRadius() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F44, self());
+            return (float) Shapes.F_A.H.invokeExact(F52, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -857,7 +953,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingDiffuseStepSize(float size)} */
     public void setRaymarchingDiffuseStepSize(float size) {
         try {
-            Shapes.V_AF.H.invokeExact(F45, self(), size);
+            Shapes.V_AF.H.invokeExact(F53, self(), size);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -868,7 +964,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingDiffuseStepSize() const} */
     public float getRaymarchingDiffuseStepSize() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F46, self());
+            return (float) Shapes.F_A.H.invokeExact(F54, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -879,7 +975,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingDiffuseNumRays(int rays)} */
     public void setRaymarchingDiffuseNumRays(int rays) {
         try {
-            Shapes.V_AI.H.invokeExact(F47, self(), rays);
+            Shapes.V_AI.H.invokeExact(F55, self(), rays);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -890,7 +986,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code int getRaymarchingDiffuseNumRays() const} */
     public int getRaymarchingDiffuseNumRays() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F48, self());
+            return (int) Shapes.I_A.H.invokeExact(F56, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -901,7 +997,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingDiffuseNumSteps(int steps)} */
     public void setRaymarchingDiffuseNumSteps(int steps) {
         try {
-            Shapes.V_AI.H.invokeExact(F49, self(), steps);
+            Shapes.V_AI.H.invokeExact(F57, self(), steps);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -912,7 +1008,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code int getRaymarchingDiffuseNumSteps() const} */
     public int getRaymarchingDiffuseNumSteps() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F50, self());
+            return (int) Shapes.I_A.H.invokeExact(F58, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -923,7 +1019,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingDiffuseThreshold(float threshold)} */
     public void setRaymarchingDiffuseThreshold(float threshold) {
         try {
-            Shapes.V_AF.H.invokeExact(F51, self(), threshold);
+            Shapes.V_AF.H.invokeExact(F59, self(), threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -934,7 +1030,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingDiffuseThreshold() const} */
     public float getRaymarchingDiffuseThreshold() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F52, self());
+            return (float) Shapes.F_A.H.invokeExact(F60, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -945,7 +1041,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingDiffuseThresholdBinarySearch(float search)} */
     public void setRaymarchingDiffuseThresholdBinarySearch(float search) {
         try {
-            Shapes.V_AF.H.invokeExact(F53, self(), search);
+            Shapes.V_AF.H.invokeExact(F61, self(), search);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -956,7 +1052,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingDiffuseThresholdBinarySearch() const} */
     public float getRaymarchingDiffuseThresholdBinarySearch() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F54, self());
+            return (float) Shapes.F_A.H.invokeExact(F62, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -967,7 +1063,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingDiffuseThresholdOcclusion(float occlusion)} */
     public void setRaymarchingDiffuseThresholdOcclusion(float occlusion) {
         try {
-            Shapes.V_AF.H.invokeExact(F55, self(), occlusion);
+            Shapes.V_AF.H.invokeExact(F63, self(), occlusion);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -978,7 +1074,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingDiffuseThresholdOcclusion() const} */
     public float getRaymarchingDiffuseThresholdOcclusion() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F56, self());
+            return (float) Shapes.F_A.H.invokeExact(F64, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -989,7 +1085,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingDiffuseMipOffset(float offset)} */
     public void setRaymarchingDiffuseMipOffset(float offset) {
         try {
-            Shapes.V_AF.H.invokeExact(F57, self(), offset);
+            Shapes.V_AF.H.invokeExact(F65, self(), offset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1000,7 +1096,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingDiffuseMipOffset() const} */
     public float getRaymarchingDiffuseMipOffset() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F58, self());
+            return (float) Shapes.F_A.H.invokeExact(F66, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1011,7 +1107,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingDiffuseInformationLostRaysMultiplier(float multiplier)} */
     public void setRaymarchingDiffuseInformationLostRaysMultiplier(float multiplier) {
         try {
-            Shapes.V_AF.H.invokeExact(F59, self(), multiplier);
+            Shapes.V_AF.H.invokeExact(F67, self(), multiplier);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1022,7 +1118,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingDiffuseInformationLostRaysMultiplier() const} */
     public float getRaymarchingDiffuseInformationLostRaysMultiplier() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F60, self());
+            return (float) Shapes.F_A.H.invokeExact(F68, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1033,7 +1129,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingDiffuseReconstructionSamples(int samples)} */
     public void setRaymarchingDiffuseReconstructionSamples(int samples) {
         try {
-            Shapes.V_AI.H.invokeExact(F61, self(), samples);
+            Shapes.V_AI.H.invokeExact(F69, self(), samples);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1044,7 +1140,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code int getRaymarchingDiffuseReconstructionSamples() const} */
     public int getRaymarchingDiffuseReconstructionSamples() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F62, self());
+            return (int) Shapes.I_A.H.invokeExact(F70, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1055,7 +1151,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingDiffusePerspectiveCompensation(float compensation)} */
     public void setRaymarchingDiffusePerspectiveCompensation(float compensation) {
         try {
-            Shapes.V_AF.H.invokeExact(F63, self(), compensation);
+            Shapes.V_AF.H.invokeExact(F71, self(), compensation);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1066,7 +1162,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingDiffusePerspectiveCompensation() const} */
     public float getRaymarchingDiffusePerspectiveCompensation() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F64, self());
+            return (float) Shapes.F_A.H.invokeExact(F72, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1077,7 +1173,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingDiffuseNonLinearStepSize(float size)} */
     public void setRaymarchingDiffuseNonLinearStepSize(float size) {
         try {
-            Shapes.V_AF.H.invokeExact(F65, self(), size);
+            Shapes.V_AF.H.invokeExact(F73, self(), size);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1088,7 +1184,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingDiffuseNonLinearStepSize() const} */
     public float getRaymarchingDiffuseNonLinearStepSize() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F66, self());
+            return (float) Shapes.F_A.H.invokeExact(F74, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1099,7 +1195,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingDiffuseTranslucenceAnisotropy(float anisotropy)} */
     public void setRaymarchingDiffuseTranslucenceAnisotropy(float anisotropy) {
         try {
-            Shapes.V_AF.H.invokeExact(F67, self(), anisotropy);
+            Shapes.V_AF.H.invokeExact(F75, self(), anisotropy);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1110,7 +1206,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingDiffuseTranslucenceAnisotropy() const} */
     public float getRaymarchingDiffuseTranslucenceAnisotropy() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F68, self());
+            return (float) Shapes.F_A.H.invokeExact(F76, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1121,7 +1217,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingSpecularStepSize(float size)} */
     public void setRaymarchingSpecularStepSize(float size) {
         try {
-            Shapes.V_AF.H.invokeExact(F69, self(), size);
+            Shapes.V_AF.H.invokeExact(F77, self(), size);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1132,7 +1228,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingSpecularStepSize() const} */
     public float getRaymarchingSpecularStepSize() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F70, self());
+            return (float) Shapes.F_A.H.invokeExact(F78, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1143,7 +1239,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingSpecularNumRays(int rays)} */
     public void setRaymarchingSpecularNumRays(int rays) {
         try {
-            Shapes.V_AI.H.invokeExact(F71, self(), rays);
+            Shapes.V_AI.H.invokeExact(F79, self(), rays);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1154,7 +1250,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code int getRaymarchingSpecularNumRays() const} */
     public int getRaymarchingSpecularNumRays() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F72, self());
+            return (int) Shapes.I_A.H.invokeExact(F80, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1165,7 +1261,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingSpecularNumSteps(int steps)} */
     public void setRaymarchingSpecularNumSteps(int steps) {
         try {
-            Shapes.V_AI.H.invokeExact(F73, self(), steps);
+            Shapes.V_AI.H.invokeExact(F81, self(), steps);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1176,7 +1272,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code int getRaymarchingSpecularNumSteps() const} */
     public int getRaymarchingSpecularNumSteps() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F74, self());
+            return (int) Shapes.I_A.H.invokeExact(F82, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1187,7 +1283,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingSpecularNumStepsRoughnessThreshold(float threshold)} */
     public void setRaymarchingSpecularNumStepsRoughnessThreshold(float threshold) {
         try {
-            Shapes.V_AF.H.invokeExact(F75, self(), threshold);
+            Shapes.V_AF.H.invokeExact(F83, self(), threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1198,7 +1294,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingSpecularNumStepsRoughnessThreshold() const} */
     public float getRaymarchingSpecularNumStepsRoughnessThreshold() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F76, self());
+            return (float) Shapes.F_A.H.invokeExact(F84, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1209,7 +1305,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingSpecularThreshold(float threshold)} */
     public void setRaymarchingSpecularThreshold(float threshold) {
         try {
-            Shapes.V_AF.H.invokeExact(F77, self(), threshold);
+            Shapes.V_AF.H.invokeExact(F85, self(), threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1220,7 +1316,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingSpecularThreshold() const} */
     public float getRaymarchingSpecularThreshold() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F78, self());
+            return (float) Shapes.F_A.H.invokeExact(F86, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1231,7 +1327,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingSpecularThresholdBinarySearch(float search)} */
     public void setRaymarchingSpecularThresholdBinarySearch(float search) {
         try {
-            Shapes.V_AF.H.invokeExact(F79, self(), search);
+            Shapes.V_AF.H.invokeExact(F87, self(), search);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1242,7 +1338,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingSpecularThresholdBinarySearch() const} */
     public float getRaymarchingSpecularThresholdBinarySearch() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F80, self());
+            return (float) Shapes.F_A.H.invokeExact(F88, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1253,7 +1349,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingSpecularThresholdOcclusion(float occlusion)} */
     public void setRaymarchingSpecularThresholdOcclusion(float occlusion) {
         try {
-            Shapes.V_AF.H.invokeExact(F81, self(), occlusion);
+            Shapes.V_AF.H.invokeExact(F89, self(), occlusion);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1264,7 +1360,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingSpecularThresholdOcclusion() const} */
     public float getRaymarchingSpecularThresholdOcclusion() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F82, self());
+            return (float) Shapes.F_A.H.invokeExact(F90, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1275,7 +1371,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingSpecularMipOffset(float offset)} */
     public void setRaymarchingSpecularMipOffset(float offset) {
         try {
-            Shapes.V_AF.H.invokeExact(F83, self(), offset);
+            Shapes.V_AF.H.invokeExact(F91, self(), offset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1286,7 +1382,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingSpecularMipOffset() const} */
     public float getRaymarchingSpecularMipOffset() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F84, self());
+            return (float) Shapes.F_A.H.invokeExact(F92, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1297,7 +1393,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingSpecularInformationLostRaysMultiplier(float multiplier)} */
     public void setRaymarchingSpecularInformationLostRaysMultiplier(float multiplier) {
         try {
-            Shapes.V_AF.H.invokeExact(F85, self(), multiplier);
+            Shapes.V_AF.H.invokeExact(F93, self(), multiplier);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1308,7 +1404,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingSpecularInformationLostRaysMultiplier() const} */
     public float getRaymarchingSpecularInformationLostRaysMultiplier() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F86, self());
+            return (float) Shapes.F_A.H.invokeExact(F94, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1319,7 +1415,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingSpecularReplaceWithDiffuseRoughnessThreshold(float threshold)} */
     public void setRaymarchingSpecularReplaceWithDiffuseRoughnessThreshold(float threshold) {
         try {
-            Shapes.V_AF.H.invokeExact(F87, self(), threshold);
+            Shapes.V_AF.H.invokeExact(F95, self(), threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1330,7 +1426,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingSpecularReplaceWithDiffuseRoughnessThreshold() const} */
     public float getRaymarchingSpecularReplaceWithDiffuseRoughnessThreshold() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F88, self());
+            return (float) Shapes.F_A.H.invokeExact(F96, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1341,7 +1437,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingSpecularReconstructionSamples(int samples)} */
     public void setRaymarchingSpecularReconstructionSamples(int samples) {
         try {
-            Shapes.V_AI.H.invokeExact(F89, self(), samples);
+            Shapes.V_AI.H.invokeExact(F97, self(), samples);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1352,7 +1448,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code int getRaymarchingSpecularReconstructionSamples() const} */
     public int getRaymarchingSpecularReconstructionSamples() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F90, self());
+            return (int) Shapes.I_A.H.invokeExact(F98, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1363,7 +1459,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingSpecularPerspectiveCompensation(float compensation)} */
     public void setRaymarchingSpecularPerspectiveCompensation(float compensation) {
         try {
-            Shapes.V_AF.H.invokeExact(F91, self(), compensation);
+            Shapes.V_AF.H.invokeExact(F99, self(), compensation);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1374,7 +1470,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingSpecularPerspectiveCompensation() const} */
     public float getRaymarchingSpecularPerspectiveCompensation() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F92, self());
+            return (float) Shapes.F_A.H.invokeExact(F100, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1385,7 +1481,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingSpecularNonLinearStepSize(float size)} */
     public void setRaymarchingSpecularNonLinearStepSize(float size) {
         try {
-            Shapes.V_AF.H.invokeExact(F93, self(), size);
+            Shapes.V_AF.H.invokeExact(F101, self(), size);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1396,7 +1492,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getRaymarchingSpecularNonLinearStepSize() const} */
     public float getRaymarchingSpecularNonLinearStepSize() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F94, self());
+            return (float) Shapes.F_A.H.invokeExact(F102, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1407,7 +1503,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setRaymarchingSpecularBRDF(LightEnvironmentProbe::SPECULAR_BRDF_MODE raymarchingspecularbrdf)} */
     public void setRaymarchingSpecularBRDF(LightEnvironmentProbe.SPECULAR_BRDF_MODE raymarchingspecularbrdf) {
         try {
-            Shapes.V_AI.H.invokeExact(F95, self(), raymarchingspecularbrdf.value());
+            Shapes.V_AI.H.invokeExact(F103, self(), raymarchingspecularbrdf.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1418,7 +1514,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code LightEnvironmentProbe::SPECULAR_BRDF_MODE getRaymarchingSpecularBRDF() const} */
     public LightEnvironmentProbe.SPECULAR_BRDF_MODE getRaymarchingSpecularBRDF() {
         try {
-            return LightEnvironmentProbe.SPECULAR_BRDF_MODE.of((int) Shapes.I_A.H.invokeExact(F96, self()));
+            return LightEnvironmentProbe.SPECULAR_BRDF_MODE.of((int) Shapes.I_A.H.invokeExact(F104, self()));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1429,7 +1525,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabMode(LightEnvironmentProbe::GRAB_MODE mode)} */
     public void setGrabMode(LightEnvironmentProbe.GRAB_MODE mode) {
         try {
-            Shapes.V_AI.H.invokeExact(F97, self(), mode.value());
+            Shapes.V_AI.H.invokeExact(F105, self(), mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1440,7 +1536,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code LightEnvironmentProbe::GRAB_MODE getGrabMode() const} */
     public LightEnvironmentProbe.GRAB_MODE getGrabMode() {
         try {
-            return LightEnvironmentProbe.GRAB_MODE.of((int) Shapes.I_A.H.invokeExact(F98, self()));
+            return LightEnvironmentProbe.GRAB_MODE.of((int) Shapes.I_A.H.invokeExact(F106, self()));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1451,7 +1547,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabGGXMipmapsQuality(Render::GGX_MIPMAPS_QUALITY quality)} */
     public void setGrabGGXMipmapsQuality(Render.GGX_MIPMAPS_QUALITY quality) {
         try {
-            Shapes.V_AI.H.invokeExact(F99, self(), quality.value());
+            Shapes.V_AI.H.invokeExact(F107, self(), quality.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1462,7 +1558,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code Render::GGX_MIPMAPS_QUALITY getGrabGGXMipmapsQuality() const} */
     public Render.GGX_MIPMAPS_QUALITY getGrabGGXMipmapsQuality() {
         try {
-            return Render.GGX_MIPMAPS_QUALITY.of((int) Shapes.I_A.H.invokeExact(F100, self()));
+            return Render.GGX_MIPMAPS_QUALITY.of((int) Shapes.I_A.H.invokeExact(F108, self()));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1473,7 +1569,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabResolution(LightEnvironmentProbe::GRAB_RESOLUTION resolution)} */
     public void setGrabResolution(LightEnvironmentProbe.GRAB_RESOLUTION resolution) {
         try {
-            Shapes.V_AI.H.invokeExact(F101, self(), resolution.value());
+            Shapes.V_AI.H.invokeExact(F109, self(), resolution.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1484,7 +1580,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code LightEnvironmentProbe::GRAB_RESOLUTION getGrabResolution() const} */
     public LightEnvironmentProbe.GRAB_RESOLUTION getGrabResolution() {
         try {
-            return LightEnvironmentProbe.GRAB_RESOLUTION.of((int) Shapes.I_A.H.invokeExact(F102, self()));
+            return LightEnvironmentProbe.GRAB_RESOLUTION.of((int) Shapes.I_A.H.invokeExact(F110, self()));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1495,7 +1591,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabSupersampling(LightEnvironmentProbe::GRAB_SUPERSAMPLING supersampling)} */
     public void setGrabSupersampling(LightEnvironmentProbe.GRAB_SUPERSAMPLING supersampling) {
         try {
-            Shapes.V_AI.H.invokeExact(F103, self(), supersampling.value());
+            Shapes.V_AI.H.invokeExact(F111, self(), supersampling.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1506,7 +1602,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code LightEnvironmentProbe::GRAB_SUPERSAMPLING getGrabSupersampling() const} */
     public LightEnvironmentProbe.GRAB_SUPERSAMPLING getGrabSupersampling() {
         try {
-            return LightEnvironmentProbe.GRAB_SUPERSAMPLING.of((int) Shapes.I_A.H.invokeExact(F104, self()));
+            return LightEnvironmentProbe.GRAB_SUPERSAMPLING.of((int) Shapes.I_A.H.invokeExact(F112, self()));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1517,7 +1613,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabDistanceScale(float scale)} */
     public void setGrabDistanceScale(float scale) {
         try {
-            Shapes.V_AF.H.invokeExact(F105, self(), scale);
+            Shapes.V_AF.H.invokeExact(F113, self(), scale);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1528,7 +1624,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getGrabDistanceScale() const} */
     public float getGrabDistanceScale() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F106, self());
+            return (float) Shapes.F_A.H.invokeExact(F114, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1539,7 +1635,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabEnvironmentAmbientIntensity(float intensity)} */
     public void setGrabEnvironmentAmbientIntensity(float intensity) {
         try {
-            Shapes.V_AF.H.invokeExact(F107, self(), intensity);
+            Shapes.V_AF.H.invokeExact(F115, self(), intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1550,7 +1646,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getGrabEnvironmentAmbientIntensity() const} */
     public float getGrabEnvironmentAmbientIntensity() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F108, self());
+            return (float) Shapes.F_A.H.invokeExact(F116, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1561,7 +1657,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabEnvironmentReflectionIntensity(float intensity)} */
     public void setGrabEnvironmentReflectionIntensity(float intensity) {
         try {
-            Shapes.V_AF.H.invokeExact(F109, self(), intensity);
+            Shapes.V_AF.H.invokeExact(F117, self(), intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1572,7 +1668,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getGrabEnvironmentReflectionIntensity() const} */
     public float getGrabEnvironmentReflectionIntensity() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F110, self());
+            return (float) Shapes.F_A.H.invokeExact(F118, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1583,7 +1679,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabZNear(float znear)} */
     public void setGrabZNear(float znear) {
         try {
-            Shapes.V_AF.H.invokeExact(F111, self(), znear);
+            Shapes.V_AF.H.invokeExact(F119, self(), znear);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1594,7 +1690,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getGrabZNear() const} */
     public float getGrabZNear() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F112, self());
+            return (float) Shapes.F_A.H.invokeExact(F120, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1605,7 +1701,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabZFar(float zfar)} */
     public void setGrabZFar(float zfar) {
         try {
-            Shapes.V_AF.H.invokeExact(F113, self(), zfar);
+            Shapes.V_AF.H.invokeExact(F121, self(), zfar);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1616,7 +1712,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code float getGrabZFar() const} */
     public float getGrabZFar() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F114, self());
+            return (float) Shapes.F_A.H.invokeExact(F122, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1627,7 +1723,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabViewportMask(int mask)} */
     public void setGrabViewportMask(int mask) {
         try {
-            Shapes.V_AI.H.invokeExact(F115, self(), mask);
+            Shapes.V_AI.H.invokeExact(F123, self(), mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1638,7 +1734,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code int getGrabViewportMask() const} */
     public int getGrabViewportMask() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F116, self());
+            return (int) Shapes.I_A.H.invokeExact(F124, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1649,7 +1745,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabByBakeLighting(bool lighting)} */
     public void setGrabByBakeLighting(boolean lighting) {
         try {
-            Shapes.V_AZ.H.invokeExact(F117, self(), lighting);
+            Shapes.V_AZ.H.invokeExact(F125, self(), lighting);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1660,7 +1756,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code bool isGrabByBakeLighting() const} */
     public boolean isGrabByBakeLighting() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F118, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F126, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1671,7 +1767,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabDynamicFacesPerFrame(LightEnvironmentProbe::GRAB_DYNAMIC_FACES_PER_FRAME frame)} */
     public void setGrabDynamicFacesPerFrame(LightEnvironmentProbe.GRAB_DYNAMIC_FACES_PER_FRAME frame) {
         try {
-            Shapes.V_AI.H.invokeExact(F119, self(), frame.value());
+            Shapes.V_AI.H.invokeExact(F127, self(), frame.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1682,7 +1778,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code LightEnvironmentProbe::GRAB_DYNAMIC_FACES_PER_FRAME getGrabDynamicFacesPerFrame() const} */
     public LightEnvironmentProbe.GRAB_DYNAMIC_FACES_PER_FRAME getGrabDynamicFacesPerFrame() {
         try {
-            return LightEnvironmentProbe.GRAB_DYNAMIC_FACES_PER_FRAME.of((int) Shapes.I_A.H.invokeExact(F120, self()));
+            return LightEnvironmentProbe.GRAB_DYNAMIC_FACES_PER_FRAME.of((int) Shapes.I_A.H.invokeExact(F128, self()));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1693,7 +1789,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabDynamicReprojection(LightEnvironmentProbe::GRAB_DYNAMIC_REPROJECTION reprojection)} */
     public void setGrabDynamicReprojection(LightEnvironmentProbe.GRAB_DYNAMIC_REPROJECTION reprojection) {
         try {
-            Shapes.V_AI.H.invokeExact(F121, self(), reprojection.value());
+            Shapes.V_AI.H.invokeExact(F129, self(), reprojection.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1704,7 +1800,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code LightEnvironmentProbe::GRAB_DYNAMIC_REPROJECTION getGrabDynamicReprojection() const} */
     public LightEnvironmentProbe.GRAB_DYNAMIC_REPROJECTION getGrabDynamicReprojection() {
         try {
-            return LightEnvironmentProbe.GRAB_DYNAMIC_REPROJECTION.of((int) Shapes.I_A.H.invokeExact(F122, self()));
+            return LightEnvironmentProbe.GRAB_DYNAMIC_REPROJECTION.of((int) Shapes.I_A.H.invokeExact(F130, self()));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1715,7 +1811,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabDynamicInterleaved(LightEnvironmentProbe::GRAB_DYNAMIC_INTERLEAVED interleaved)} */
     public void setGrabDynamicInterleaved(LightEnvironmentProbe.GRAB_DYNAMIC_INTERLEAVED interleaved) {
         try {
-            Shapes.V_AI.H.invokeExact(F123, self(), interleaved.value());
+            Shapes.V_AI.H.invokeExact(F131, self(), interleaved.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1726,7 +1822,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code LightEnvironmentProbe::GRAB_DYNAMIC_INTERLEAVED getGrabDynamicInterleaved() const} */
     public LightEnvironmentProbe.GRAB_DYNAMIC_INTERLEAVED getGrabDynamicInterleaved() {
         try {
-            return LightEnvironmentProbe.GRAB_DYNAMIC_INTERLEAVED.of((int) Shapes.I_A.H.invokeExact(F124, self()));
+            return LightEnvironmentProbe.GRAB_DYNAMIC_INTERLEAVED.of((int) Shapes.I_A.H.invokeExact(F132, self()));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1737,7 +1833,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabDynamicInterleavedColorClamping(LightEnvironmentProbe::GRAB_DYNAMIC_INTERLEAVED_COLOR_CLAMPING clamping)} */
     public void setGrabDynamicInterleavedColorClamping(LightEnvironmentProbe.GRAB_DYNAMIC_INTERLEAVED_COLOR_CLAMPING clamping) {
         try {
-            Shapes.V_AI.H.invokeExact(F125, self(), clamping.value());
+            Shapes.V_AI.H.invokeExact(F133, self(), clamping.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1748,7 +1844,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code LightEnvironmentProbe::GRAB_DYNAMIC_INTERLEAVED_COLOR_CLAMPING getGrabDynamicInterleavedColorClamping() const} */
     public LightEnvironmentProbe.GRAB_DYNAMIC_INTERLEAVED_COLOR_CLAMPING getGrabDynamicInterleavedColorClamping() {
         try {
-            return LightEnvironmentProbe.GRAB_DYNAMIC_INTERLEAVED_COLOR_CLAMPING.of((int) Shapes.I_A.H.invokeExact(F126, self()));
+            return LightEnvironmentProbe.GRAB_DYNAMIC_INTERLEAVED_COLOR_CLAMPING.of((int) Shapes.I_A.H.invokeExact(F134, self()));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1759,7 +1855,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabBakeVisibilityEmission(bool emission)} */
     public void setGrabBakeVisibilityEmission(boolean emission) {
         try {
-            Shapes.V_AZ.H.invokeExact(F127, self(), emission);
+            Shapes.V_AZ.H.invokeExact(F135, self(), emission);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1770,7 +1866,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code bool isGrabBakeVisibilityEmission() const} */
     public boolean isGrabBakeVisibilityEmission() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F128, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F136, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1781,7 +1877,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabBakeVisibilitySky(bool sky)} */
     public void setGrabBakeVisibilitySky(boolean sky) {
         try {
-            Shapes.V_AZ.H.invokeExact(F129, self(), sky);
+            Shapes.V_AZ.H.invokeExact(F137, self(), sky);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1792,7 +1888,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code bool isGrabBakeVisibilitySky() const} */
     public boolean isGrabBakeVisibilitySky() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F130, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F138, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1803,7 +1899,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabBakeVisibilityLightWorld(bool world)} */
     public void setGrabBakeVisibilityLightWorld(boolean world) {
         try {
-            Shapes.V_AZ.H.invokeExact(F131, self(), world);
+            Shapes.V_AZ.H.invokeExact(F139, self(), world);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1814,7 +1910,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code bool isGrabBakeVisibilityLightWorld() const} */
     public boolean isGrabBakeVisibilityLightWorld() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F132, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F140, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1825,7 +1921,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabBakeVisibilityLightOmni(bool omni)} */
     public void setGrabBakeVisibilityLightOmni(boolean omni) {
         try {
-            Shapes.V_AZ.H.invokeExact(F133, self(), omni);
+            Shapes.V_AZ.H.invokeExact(F141, self(), omni);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1836,7 +1932,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code bool isGrabBakeVisibilityLightOmni() const} */
     public boolean isGrabBakeVisibilityLightOmni() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F134, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F142, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1847,7 +1943,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabBakeVisibilityLightProj(bool proj)} */
     public void setGrabBakeVisibilityLightProj(boolean proj) {
         try {
-            Shapes.V_AZ.H.invokeExact(F135, self(), proj);
+            Shapes.V_AZ.H.invokeExact(F143, self(), proj);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1858,7 +1954,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code bool isGrabBakeVisibilityLightProj() const} */
     public boolean isGrabBakeVisibilityLightProj() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F136, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F144, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1869,7 +1965,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabBakeVisibilityVoxelProbe(bool probe)} */
     public void setGrabBakeVisibilityVoxelProbe(boolean probe) {
         try {
-            Shapes.V_AZ.H.invokeExact(F137, self(), probe);
+            Shapes.V_AZ.H.invokeExact(F145, self(), probe);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1880,7 +1976,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code bool isGrabBakeVisibilityVoxelProbe() const} */
     public boolean isGrabBakeVisibilityVoxelProbe() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F138, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F146, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1891,7 +1987,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabBakeVisibilityEnvironmentProbe(bool probe)} */
     public void setGrabBakeVisibilityEnvironmentProbe(boolean probe) {
         try {
-            Shapes.V_AZ.H.invokeExact(F139, self(), probe);
+            Shapes.V_AZ.H.invokeExact(F147, self(), probe);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1902,7 +1998,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code bool isGrabBakeVisibilityEnvironmentProbe() const} */
     public boolean isGrabBakeVisibilityEnvironmentProbe() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F140, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F148, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1913,7 +2009,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabBakeVisibilityLightmap(bool lightmap)} */
     public void setGrabBakeVisibilityLightmap(boolean lightmap) {
         try {
-            Shapes.V_AZ.H.invokeExact(F141, self(), lightmap);
+            Shapes.V_AZ.H.invokeExact(F149, self(), lightmap);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1924,7 +2020,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code bool isGrabBakeVisibilityLightmap() const} */
     public boolean isGrabBakeVisibilityLightmap() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F142, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F150, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1935,7 +2031,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabBakeVisibilityClouds(bool clouds)} */
     public void setGrabBakeVisibilityClouds(boolean clouds) {
         try {
-            Shapes.V_AZ.H.invokeExact(F143, self(), clouds);
+            Shapes.V_AZ.H.invokeExact(F151, self(), clouds);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1946,7 +2042,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code bool isGrabBakeVisibilityClouds() const} */
     public boolean isGrabBakeVisibilityClouds() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F144, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F152, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1957,7 +2053,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code void setGrabBakeVisibilityHaze(bool haze)} */
     public void setGrabBakeVisibilityHaze(boolean haze) {
         try {
-            Shapes.V_AZ.H.invokeExact(F145, self(), haze);
+            Shapes.V_AZ.H.invokeExact(F153, self(), haze);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -1968,7 +2064,7 @@ public class LightEnvironmentProbe extends Light {
     /** {@code bool isGrabBakeVisibilityHaze() const} */
     public boolean isGrabBakeVisibilityHaze() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F146, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F154, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {

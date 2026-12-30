@@ -26,64 +26,68 @@ public class WorldClutter extends Node {
     private static final MemorySegment F12 = Native.symbol("_ZNK7Unigine12WorldClutter15getIntersectionEv");
     private static final MemorySegment F13 = Native.symbol("_ZN7Unigine12WorldClutter19setIntersectionMaskEi");
     private static final MemorySegment F14 = Native.symbol("_ZNK7Unigine12WorldClutter19getIntersectionMaskEv");
-    private static final MemorySegment F15 = Native.symbol("_ZN7Unigine12WorldClutter18setVisibleDistanceEf");
-    private static final MemorySegment F16 = Native.symbol("_ZNK7Unigine12WorldClutter18getVisibleDistanceEv");
-    private static final MemorySegment F17 = Native.symbol("_ZN7Unigine12WorldClutter15setFadeDistanceEf");
-    private static final MemorySegment F18 = Native.symbol("_ZNK7Unigine12WorldClutter15getFadeDistanceEv");
-    private static final MemorySegment F19 = Native.symbol("_ZN7Unigine12WorldClutter12setSpawnRateEi");
-    private static final MemorySegment F20 = Native.symbol("_ZNK7Unigine12WorldClutter12getSpawnRateEv");
-    private static final MemorySegment F21 = Native.symbol("_ZN7Unigine12WorldClutter7setSeedEi");
-    private static final MemorySegment F22 = Native.symbol("_ZNK7Unigine12WorldClutter7getSeedEv");
-    private static final MemorySegment F23 = Native.symbol("_ZN7Unigine12WorldClutter8setSizeXEf");
-    private static final MemorySegment F24 = Native.symbol("_ZNK7Unigine12WorldClutter8getSizeXEv");
-    private static final MemorySegment F25 = Native.symbol("_ZN7Unigine12WorldClutter8setSizeYEf");
-    private static final MemorySegment F26 = Native.symbol("_ZNK7Unigine12WorldClutter8getSizeYEv");
-    private static final MemorySegment F27 = Native.symbol("_ZN7Unigine12WorldClutter7setStepEf");
-    private static final MemorySegment F28 = Native.symbol("_ZNK7Unigine12WorldClutter7getStepEv");
-    private static final MemorySegment F29 = Native.symbol("_ZN7Unigine12WorldClutter10setDensityEf");
-    private static final MemorySegment F30 = Native.symbol("_ZNK7Unigine12WorldClutter10getDensityEv");
-    private static final MemorySegment F31 = Native.symbol("_ZN7Unigine12WorldClutter12setThresholdEf");
-    private static final MemorySegment F32 = Native.symbol("_ZNK7Unigine12WorldClutter12getThresholdEv");
-    private static final MemorySegment F33 = Native.symbol("_ZN7Unigine12WorldClutter8setAngleEf");
-    private static final MemorySegment F34 = Native.symbol("_ZNK7Unigine12WorldClutter8getAngleEv");
-    private static final MemorySegment F35 = Native.symbol("_ZN7Unigine12WorldClutter11setMinScaleEff");
-    private static final MemorySegment F36 = Native.symbol("_ZNK7Unigine12WorldClutter15getMinScaleMeanEv");
-    private static final MemorySegment F37 = Native.symbol("_ZNK7Unigine12WorldClutter17getMinScaleSpreadEv");
-    private static final MemorySegment F38 = Native.symbol("_ZN7Unigine12WorldClutter11setMaxScaleEff");
-    private static final MemorySegment F39 = Native.symbol("_ZNK7Unigine12WorldClutter15getMaxScaleMeanEv");
-    private static final MemorySegment F40 = Native.symbol("_ZNK7Unigine12WorldClutter17getMaxScaleSpreadEv");
-    private static final MemorySegment F41 = Native.symbol("_ZN7Unigine12WorldClutter9setOffsetEff");
-    private static final MemorySegment F42 = Native.symbol("_ZNK7Unigine12WorldClutter13getOffsetMeanEv");
-    private static final MemorySegment F43 = Native.symbol("_ZNK7Unigine12WorldClutter15getOffsetSpreadEv");
-    private static final MemorySegment F44 = Native.symbol("_ZN7Unigine12WorldClutter16setNodesRotationERKNS_4Math4vec3ES4_");
-    private static final MemorySegment F45 = Native.symbol("_ZNK7Unigine12WorldClutter20getNodesRotationMeanEv");
-    private static final MemorySegment F46 = Native.symbol("_ZNK7Unigine12WorldClutter22getNodesRotationSpreadEv");
-    private static final MemorySegment F47 = Native.symbol("_ZN7Unigine12WorldClutter12setMaskImageERKNS_3PtrINS_5ImageEEEb");
-    private static final MemorySegment F48 = Native.symbol("_ZNK7Unigine12WorldClutter12getMaskImageERKNS_3PtrINS_5ImageEEE");
-    private static final MemorySegment F49 = Native.symbol("_ZN7Unigine12WorldClutter16setMaskImageNameEPKcb");
-    private static final MemorySegment F50 = Native.symbol("_ZNK7Unigine12WorldClutter16getMaskImageNameEv");
-    private static final MemorySegment F51 = Native.symbol("_ZN7Unigine12WorldClutter12setMaskFlipXEi");
-    private static final MemorySegment F52 = Native.symbol("_ZNK7Unigine12WorldClutter12getMaskFlipXEv");
-    private static final MemorySegment F53 = Native.symbol("_ZN7Unigine12WorldClutter12setMaskFlipYEi");
-    private static final MemorySegment F54 = Native.symbol("_ZNK7Unigine12WorldClutter12getMaskFlipYEv");
-    private static final MemorySegment F55 = Native.symbol("_ZN7Unigine12WorldClutter15setMaskMinValueEi");
-    private static final MemorySegment F56 = Native.symbol("_ZNK7Unigine12WorldClutter15getMaskMinValueEv");
-    private static final MemorySegment F57 = Native.symbol("_ZN7Unigine12WorldClutter15setMaskMaxValueEi");
-    private static final MemorySegment F58 = Native.symbol("_ZNK7Unigine12WorldClutter15getMaskMaxValueEv");
-    private static final MemorySegment F59 = Native.symbol("_ZN7Unigine12WorldClutter11setMaskMeshERKNS_3PtrIKNS_4MeshEEEb");
-    private static final MemorySegment F60 = Native.symbol("_ZNK7Unigine12WorldClutter11getMaskMeshERKNS_3PtrINS_4MeshEEE");
-    private static final MemorySegment F61 = Native.symbol("_ZN7Unigine12WorldClutter15setMaskMeshNameEPKcb");
-    private static final MemorySegment F62 = Native.symbol("_ZNK7Unigine12WorldClutter15getMaskMeshNameEv");
-    private static final MemorySegment F63 = Native.symbol("_ZN7Unigine12WorldClutter14setMaskInverseEi");
-    private static final MemorySegment F64 = Native.symbol("_ZNK7Unigine12WorldClutter14getMaskInverseEv");
-    private static final MemorySegment F65 = Native.symbol("_ZN7Unigine12WorldClutter25setCutoutIntersectionMaskEi");
-    private static final MemorySegment F66 = Native.symbol("_ZNK7Unigine12WorldClutter25getCutoutIntersectionMaskEv");
-    private static final MemorySegment F67 = Native.symbol("_ZN7Unigine12WorldClutter16setCutoutInverseEi");
-    private static final MemorySegment F68 = Native.symbol("_ZNK7Unigine12WorldClutter16getCutoutInverseEv");
-    private static final MemorySegment F69 = Native.symbol("_ZN7Unigine12WorldClutter10invalidateEv");
-    private static final MemorySegment F70 = Native.symbol("_ZN7Unigine12WorldClutter10invalidateERKNS_4Math13WorldBoundBoxE");
-    private static final MemorySegment F71 = Native.symbol("_ZNK7Unigine12WorldClutter19saveStateReferencesERKNS_3PtrINS_6StreamEEE");
-    private static final MemorySegment F72 = Native.symbol("_ZN7Unigine12WorldClutter22restoreStateReferencesERKNS_3PtrINS_6StreamEEE");
+    private static final MemorySegment F15 = Native.symbol("_ZN7Unigine12WorldClutter26setIntersectionDistanceMinEf");
+    private static final MemorySegment F16 = Native.symbol("_ZNK7Unigine12WorldClutter26getIntersectionDistanceMinEv");
+    private static final MemorySegment F17 = Native.symbol("_ZN7Unigine12WorldClutter26setIntersectionDistanceMaxEf");
+    private static final MemorySegment F18 = Native.symbol("_ZNK7Unigine12WorldClutter26getIntersectionDistanceMaxEv");
+    private static final MemorySegment F19 = Native.symbol("_ZN7Unigine12WorldClutter18setVisibleDistanceEf");
+    private static final MemorySegment F20 = Native.symbol("_ZNK7Unigine12WorldClutter18getVisibleDistanceEv");
+    private static final MemorySegment F21 = Native.symbol("_ZN7Unigine12WorldClutter15setFadeDistanceEf");
+    private static final MemorySegment F22 = Native.symbol("_ZNK7Unigine12WorldClutter15getFadeDistanceEv");
+    private static final MemorySegment F23 = Native.symbol("_ZN7Unigine12WorldClutter12setSpawnRateEi");
+    private static final MemorySegment F24 = Native.symbol("_ZNK7Unigine12WorldClutter12getSpawnRateEv");
+    private static final MemorySegment F25 = Native.symbol("_ZN7Unigine12WorldClutter7setSeedEi");
+    private static final MemorySegment F26 = Native.symbol("_ZNK7Unigine12WorldClutter7getSeedEv");
+    private static final MemorySegment F27 = Native.symbol("_ZN7Unigine12WorldClutter8setSizeXEf");
+    private static final MemorySegment F28 = Native.symbol("_ZNK7Unigine12WorldClutter8getSizeXEv");
+    private static final MemorySegment F29 = Native.symbol("_ZN7Unigine12WorldClutter8setSizeYEf");
+    private static final MemorySegment F30 = Native.symbol("_ZNK7Unigine12WorldClutter8getSizeYEv");
+    private static final MemorySegment F31 = Native.symbol("_ZN7Unigine12WorldClutter7setStepEf");
+    private static final MemorySegment F32 = Native.symbol("_ZNK7Unigine12WorldClutter7getStepEv");
+    private static final MemorySegment F33 = Native.symbol("_ZN7Unigine12WorldClutter10setDensityEf");
+    private static final MemorySegment F34 = Native.symbol("_ZNK7Unigine12WorldClutter10getDensityEv");
+    private static final MemorySegment F35 = Native.symbol("_ZN7Unigine12WorldClutter12setThresholdEf");
+    private static final MemorySegment F36 = Native.symbol("_ZNK7Unigine12WorldClutter12getThresholdEv");
+    private static final MemorySegment F37 = Native.symbol("_ZN7Unigine12WorldClutter8setAngleEf");
+    private static final MemorySegment F38 = Native.symbol("_ZNK7Unigine12WorldClutter8getAngleEv");
+    private static final MemorySegment F39 = Native.symbol("_ZN7Unigine12WorldClutter11setMinScaleEff");
+    private static final MemorySegment F40 = Native.symbol("_ZNK7Unigine12WorldClutter15getMinScaleMeanEv");
+    private static final MemorySegment F41 = Native.symbol("_ZNK7Unigine12WorldClutter17getMinScaleSpreadEv");
+    private static final MemorySegment F42 = Native.symbol("_ZN7Unigine12WorldClutter11setMaxScaleEff");
+    private static final MemorySegment F43 = Native.symbol("_ZNK7Unigine12WorldClutter15getMaxScaleMeanEv");
+    private static final MemorySegment F44 = Native.symbol("_ZNK7Unigine12WorldClutter17getMaxScaleSpreadEv");
+    private static final MemorySegment F45 = Native.symbol("_ZN7Unigine12WorldClutter9setOffsetEff");
+    private static final MemorySegment F46 = Native.symbol("_ZNK7Unigine12WorldClutter13getOffsetMeanEv");
+    private static final MemorySegment F47 = Native.symbol("_ZNK7Unigine12WorldClutter15getOffsetSpreadEv");
+    private static final MemorySegment F48 = Native.symbol("_ZN7Unigine12WorldClutter16setNodesRotationERKNS_4Math4vec3ES4_");
+    private static final MemorySegment F49 = Native.symbol("_ZNK7Unigine12WorldClutter20getNodesRotationMeanEv");
+    private static final MemorySegment F50 = Native.symbol("_ZNK7Unigine12WorldClutter22getNodesRotationSpreadEv");
+    private static final MemorySegment F51 = Native.symbol("_ZN7Unigine12WorldClutter12setMaskImageERKNS_3PtrINS_5ImageEEEb");
+    private static final MemorySegment F52 = Native.symbol("_ZNK7Unigine12WorldClutter12getMaskImageERKNS_3PtrINS_5ImageEEE");
+    private static final MemorySegment F53 = Native.symbol("_ZN7Unigine12WorldClutter16setMaskImageNameEPKcb");
+    private static final MemorySegment F54 = Native.symbol("_ZNK7Unigine12WorldClutter16getMaskImageNameEv");
+    private static final MemorySegment F55 = Native.symbol("_ZN7Unigine12WorldClutter12setMaskFlipXEi");
+    private static final MemorySegment F56 = Native.symbol("_ZNK7Unigine12WorldClutter12getMaskFlipXEv");
+    private static final MemorySegment F57 = Native.symbol("_ZN7Unigine12WorldClutter12setMaskFlipYEi");
+    private static final MemorySegment F58 = Native.symbol("_ZNK7Unigine12WorldClutter12getMaskFlipYEv");
+    private static final MemorySegment F59 = Native.symbol("_ZN7Unigine12WorldClutter15setMaskMinValueEi");
+    private static final MemorySegment F60 = Native.symbol("_ZNK7Unigine12WorldClutter15getMaskMinValueEv");
+    private static final MemorySegment F61 = Native.symbol("_ZN7Unigine12WorldClutter15setMaskMaxValueEi");
+    private static final MemorySegment F62 = Native.symbol("_ZNK7Unigine12WorldClutter15getMaskMaxValueEv");
+    private static final MemorySegment F63 = Native.symbol("_ZN7Unigine12WorldClutter11setMaskMeshERKNS_3PtrIKNS_4MeshEEEb");
+    private static final MemorySegment F64 = Native.symbol("_ZNK7Unigine12WorldClutter11getMaskMeshERKNS_3PtrINS_4MeshEEE");
+    private static final MemorySegment F65 = Native.symbol("_ZN7Unigine12WorldClutter15setMaskMeshNameEPKcb");
+    private static final MemorySegment F66 = Native.symbol("_ZNK7Unigine12WorldClutter15getMaskMeshNameEv");
+    private static final MemorySegment F67 = Native.symbol("_ZN7Unigine12WorldClutter14setMaskInverseEi");
+    private static final MemorySegment F68 = Native.symbol("_ZNK7Unigine12WorldClutter14getMaskInverseEv");
+    private static final MemorySegment F69 = Native.symbol("_ZN7Unigine12WorldClutter25setCutoutIntersectionMaskEi");
+    private static final MemorySegment F70 = Native.symbol("_ZNK7Unigine12WorldClutter25getCutoutIntersectionMaskEv");
+    private static final MemorySegment F71 = Native.symbol("_ZN7Unigine12WorldClutter16setCutoutInverseEi");
+    private static final MemorySegment F72 = Native.symbol("_ZNK7Unigine12WorldClutter16getCutoutInverseEv");
+    private static final MemorySegment F73 = Native.symbol("_ZN7Unigine12WorldClutter10invalidateEv");
+    private static final MemorySegment F74 = Native.symbol("_ZN7Unigine12WorldClutter10invalidateERKNS_4Math13WorldBoundBoxE");
+    private static final MemorySegment F75 = Native.symbol("_ZNK7Unigine12WorldClutter19saveStateReferencesERKNS_3PtrINS_6StreamEEE");
+    private static final MemorySegment F76 = Native.symbol("_ZN7Unigine12WorldClutter22restoreStateReferencesERKNS_3PtrINS_6StreamEEE");
 
     protected WorldClutter(long address) { super(address); }
 
@@ -254,10 +258,54 @@ public class WorldClutter extends Node {
         }
     }
 
+    /** {@code void setIntersectionDistanceMin(float val)} */
+    public void setIntersectionDistanceMin(float val) {
+        try {
+            Shapes.V_AF.H.invokeExact(F15, self(), val);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
+    /** {@code float getIntersectionDistanceMin() const} */
+    public float getIntersectionDistanceMin() {
+        try {
+            return (float) Shapes.F_A.H.invokeExact(F16, self());
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
+    /** {@code void setIntersectionDistanceMax(float val)} */
+    public void setIntersectionDistanceMax(float val) {
+        try {
+            Shapes.V_AF.H.invokeExact(F17, self(), val);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
+    /** {@code float getIntersectionDistanceMax() const} */
+    public float getIntersectionDistanceMax() {
+        try {
+            return (float) Shapes.F_A.H.invokeExact(F18, self());
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
     /** {@code void setVisibleDistance(float distance)} */
     public void setVisibleDistance(float distance) {
         try {
-            Shapes.V_AF.H.invokeExact(F15, self(), distance);
+            Shapes.V_AF.H.invokeExact(F19, self(), distance);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -268,7 +316,7 @@ public class WorldClutter extends Node {
     /** {@code float getVisibleDistance() const} */
     public float getVisibleDistance() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F16, self());
+            return (float) Shapes.F_A.H.invokeExact(F20, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -279,7 +327,7 @@ public class WorldClutter extends Node {
     /** {@code void setFadeDistance(float distance)} */
     public void setFadeDistance(float distance) {
         try {
-            Shapes.V_AF.H.invokeExact(F17, self(), distance);
+            Shapes.V_AF.H.invokeExact(F21, self(), distance);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -290,7 +338,7 @@ public class WorldClutter extends Node {
     /** {@code float getFadeDistance() const} */
     public float getFadeDistance() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F18, self());
+            return (float) Shapes.F_A.H.invokeExact(F22, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -301,7 +349,7 @@ public class WorldClutter extends Node {
     /** {@code void setSpawnRate(int rate)} */
     public void setSpawnRate(int rate) {
         try {
-            Shapes.V_AI.H.invokeExact(F19, self(), rate);
+            Shapes.V_AI.H.invokeExact(F23, self(), rate);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -312,7 +360,7 @@ public class WorldClutter extends Node {
     /** {@code int getSpawnRate() const} */
     public int getSpawnRate() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F20, self());
+            return (int) Shapes.I_A.H.invokeExact(F24, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -323,7 +371,7 @@ public class WorldClutter extends Node {
     /** {@code void setSeed(int seed)} */
     public void setSeed(int seed) {
         try {
-            Shapes.V_AI.H.invokeExact(F21, self(), seed);
+            Shapes.V_AI.H.invokeExact(F25, self(), seed);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -334,7 +382,7 @@ public class WorldClutter extends Node {
     /** {@code int getSeed() const} */
     public int getSeed() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F22, self());
+            return (int) Shapes.I_A.H.invokeExact(F26, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -345,7 +393,7 @@ public class WorldClutter extends Node {
     /** {@code void setSizeX(float sizex)} */
     public void setSizeX(float sizex) {
         try {
-            Shapes.V_AF.H.invokeExact(F23, self(), sizex);
+            Shapes.V_AF.H.invokeExact(F27, self(), sizex);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -356,7 +404,7 @@ public class WorldClutter extends Node {
     /** {@code float getSizeX() const} */
     public float getSizeX() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F24, self());
+            return (float) Shapes.F_A.H.invokeExact(F28, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -367,7 +415,7 @@ public class WorldClutter extends Node {
     /** {@code void setSizeY(float sizey)} */
     public void setSizeY(float sizey) {
         try {
-            Shapes.V_AF.H.invokeExact(F25, self(), sizey);
+            Shapes.V_AF.H.invokeExact(F29, self(), sizey);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -378,7 +426,7 @@ public class WorldClutter extends Node {
     /** {@code float getSizeY() const} */
     public float getSizeY() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F26, self());
+            return (float) Shapes.F_A.H.invokeExact(F30, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -389,7 +437,7 @@ public class WorldClutter extends Node {
     /** {@code void setStep(float step)} */
     public void setStep(float step) {
         try {
-            Shapes.V_AF.H.invokeExact(F27, self(), step);
+            Shapes.V_AF.H.invokeExact(F31, self(), step);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -400,7 +448,7 @@ public class WorldClutter extends Node {
     /** {@code float getStep() const} */
     public float getStep() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F28, self());
+            return (float) Shapes.F_A.H.invokeExact(F32, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -411,7 +459,7 @@ public class WorldClutter extends Node {
     /** {@code void setDensity(float density)} */
     public void setDensity(float density) {
         try {
-            Shapes.V_AF.H.invokeExact(F29, self(), density);
+            Shapes.V_AF.H.invokeExact(F33, self(), density);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -422,7 +470,7 @@ public class WorldClutter extends Node {
     /** {@code float getDensity() const} */
     public float getDensity() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F30, self());
+            return (float) Shapes.F_A.H.invokeExact(F34, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -433,7 +481,7 @@ public class WorldClutter extends Node {
     /** {@code void setThreshold(float threshold)} */
     public void setThreshold(float threshold) {
         try {
-            Shapes.V_AF.H.invokeExact(F31, self(), threshold);
+            Shapes.V_AF.H.invokeExact(F35, self(), threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -444,7 +492,7 @@ public class WorldClutter extends Node {
     /** {@code float getThreshold() const} */
     public float getThreshold() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F32, self());
+            return (float) Shapes.F_A.H.invokeExact(F36, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -455,7 +503,7 @@ public class WorldClutter extends Node {
     /** {@code void setAngle(float angle)} */
     public void setAngle(float angle) {
         try {
-            Shapes.V_AF.H.invokeExact(F33, self(), angle);
+            Shapes.V_AF.H.invokeExact(F37, self(), angle);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -466,7 +514,7 @@ public class WorldClutter extends Node {
     /** {@code float getAngle() const} */
     public float getAngle() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F34, self());
+            return (float) Shapes.F_A.H.invokeExact(F38, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -477,7 +525,7 @@ public class WorldClutter extends Node {
     /** {@code void setMinScale(float mean, float spread)} */
     public void setMinScale(float mean, float spread) {
         try {
-            Shapes.V_AFF.H.invokeExact(F35, self(), mean, spread);
+            Shapes.V_AFF.H.invokeExact(F39, self(), mean, spread);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -488,7 +536,7 @@ public class WorldClutter extends Node {
     /** {@code float getMinScaleMean() const} */
     public float getMinScaleMean() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F36, self());
+            return (float) Shapes.F_A.H.invokeExact(F40, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -499,7 +547,7 @@ public class WorldClutter extends Node {
     /** {@code float getMinScaleSpread() const} */
     public float getMinScaleSpread() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F37, self());
+            return (float) Shapes.F_A.H.invokeExact(F41, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -510,7 +558,7 @@ public class WorldClutter extends Node {
     /** {@code void setMaxScale(float mean, float spread)} */
     public void setMaxScale(float mean, float spread) {
         try {
-            Shapes.V_AFF.H.invokeExact(F38, self(), mean, spread);
+            Shapes.V_AFF.H.invokeExact(F42, self(), mean, spread);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -521,7 +569,7 @@ public class WorldClutter extends Node {
     /** {@code float getMaxScaleMean() const} */
     public float getMaxScaleMean() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F39, self());
+            return (float) Shapes.F_A.H.invokeExact(F43, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -532,7 +580,7 @@ public class WorldClutter extends Node {
     /** {@code float getMaxScaleSpread() const} */
     public float getMaxScaleSpread() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F40, self());
+            return (float) Shapes.F_A.H.invokeExact(F44, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -543,7 +591,7 @@ public class WorldClutter extends Node {
     /** {@code void setOffset(float mean, float spread)} */
     public void setOffset(float mean, float spread) {
         try {
-            Shapes.V_AFF.H.invokeExact(F41, self(), mean, spread);
+            Shapes.V_AFF.H.invokeExact(F45, self(), mean, spread);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -554,7 +602,7 @@ public class WorldClutter extends Node {
     /** {@code float getOffsetMean() const} */
     public float getOffsetMean() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F42, self());
+            return (float) Shapes.F_A.H.invokeExact(F46, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -565,7 +613,7 @@ public class WorldClutter extends Node {
     /** {@code float getOffsetSpread() const} */
     public float getOffsetSpread() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F43, self());
+            return (float) Shapes.F_A.H.invokeExact(F47, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -576,7 +624,7 @@ public class WorldClutter extends Node {
     /** {@code void setNodesRotation(const Math::vec3 & mean, const Math::vec3 & spread)} */
     public void setNodesRotation(Vec3f mean, Vec3f spread) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AAA.H.invokeExact(F44, self(), s.in(Vec3f.CODEC, mean), s.in(Vec3f.CODEC, spread));
+            Shapes.V_AAA.H.invokeExact(F48, self(), s.in(Vec3f.CODEC, mean), s.in(Vec3f.CODEC, spread));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -587,7 +635,7 @@ public class WorldClutter extends Node {
     /** {@code Math::vec3 getNodesRotationMean() const} */
     public Vec3f getNodesRotationMean() {
         try (Scratch s = Scratch.push()) {
-            return Vec3f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F45, (SegmentAllocator) s, self()), 0);
+            return Vec3f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F49, (SegmentAllocator) s, self()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -598,7 +646,7 @@ public class WorldClutter extends Node {
     /** {@code Math::vec3 getNodesRotationSpread() const} */
     public Vec3f getNodesRotationSpread() {
         try (Scratch s = Scratch.push()) {
-            return Vec3f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F46, (SegmentAllocator) s, self()), 0);
+            return Vec3f.CODEC.read((MemorySegment) Shapes.f4_A.H.invokeExact(F50, (SegmentAllocator) s, self()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -609,7 +657,7 @@ public class WorldClutter extends Node {
     /** {@code int setMaskImage(const Ptr<Image> & image, bool invalidate)} */
     public int setMaskImage(Image image, boolean invalidate) {
         try (Scratch s = Scratch.push()) {
-            return (int) Shapes.I_AAZ.H.invokeExact(F47, self(), s.cell(image), invalidate);
+            return (int) Shapes.I_AAZ.H.invokeExact(F51, self(), s.cell(image), invalidate);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -620,7 +668,7 @@ public class WorldClutter extends Node {
     /** {@code int getMaskImage(const Ptr<Image> & image) const} */
     public int getMaskImage(Image image) {
         try (Scratch s = Scratch.push()) {
-            return (int) Shapes.I_AA.H.invokeExact(F48, self(), s.cell(image));
+            return (int) Shapes.I_AA.H.invokeExact(F52, self(), s.cell(image));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -631,7 +679,7 @@ public class WorldClutter extends Node {
     /** {@code void setMaskImageName(const char * image_name, bool invalidate)} */
     public void setMaskImageName(String image_name, boolean invalidate) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AAZ.H.invokeExact(F49, self(), s.utf8(image_name), invalidate);
+            Shapes.V_AAZ.H.invokeExact(F53, self(), s.utf8(image_name), invalidate);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -642,7 +690,7 @@ public class WorldClutter extends Node {
     /** {@code const char * getMaskImageName() const} */
     public String getMaskImageName() {
         try {
-            return Native.string((MemorySegment) Shapes.A_A.H.invokeExact(F50, self()));
+            return Native.string((MemorySegment) Shapes.A_A.H.invokeExact(F54, self()));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -653,7 +701,7 @@ public class WorldClutter extends Node {
     /** {@code void setMaskFlipX(int maskflipx)} */
     public void setMaskFlipX(int maskflipx) {
         try {
-            Shapes.V_AI.H.invokeExact(F51, self(), maskflipx);
+            Shapes.V_AI.H.invokeExact(F55, self(), maskflipx);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -664,7 +712,7 @@ public class WorldClutter extends Node {
     /** {@code int getMaskFlipX() const} */
     public int getMaskFlipX() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F52, self());
+            return (int) Shapes.I_A.H.invokeExact(F56, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -675,7 +723,7 @@ public class WorldClutter extends Node {
     /** {@code void setMaskFlipY(int maskflipy)} */
     public void setMaskFlipY(int maskflipy) {
         try {
-            Shapes.V_AI.H.invokeExact(F53, self(), maskflipy);
+            Shapes.V_AI.H.invokeExact(F57, self(), maskflipy);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -686,7 +734,7 @@ public class WorldClutter extends Node {
     /** {@code int getMaskFlipY() const} */
     public int getMaskFlipY() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F54, self());
+            return (int) Shapes.I_A.H.invokeExact(F58, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -697,7 +745,7 @@ public class WorldClutter extends Node {
     /** {@code void setMaskMinValue(int value)} */
     public void setMaskMinValue(int value) {
         try {
-            Shapes.V_AI.H.invokeExact(F55, self(), value);
+            Shapes.V_AI.H.invokeExact(F59, self(), value);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -708,7 +756,7 @@ public class WorldClutter extends Node {
     /** {@code int getMaskMinValue() const} */
     public int getMaskMinValue() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F56, self());
+            return (int) Shapes.I_A.H.invokeExact(F60, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -719,7 +767,7 @@ public class WorldClutter extends Node {
     /** {@code void setMaskMaxValue(int value)} */
     public void setMaskMaxValue(int value) {
         try {
-            Shapes.V_AI.H.invokeExact(F57, self(), value);
+            Shapes.V_AI.H.invokeExact(F61, self(), value);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -730,7 +778,7 @@ public class WorldClutter extends Node {
     /** {@code int getMaskMaxValue() const} */
     public int getMaskMaxValue() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F58, self());
+            return (int) Shapes.I_A.H.invokeExact(F62, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -741,7 +789,7 @@ public class WorldClutter extends Node {
     /** {@code int setMaskMesh(const Ptr<ConstMesh> & mesh, bool invalidate)} */
     public int setMaskMesh(Mesh mesh, boolean invalidate) {
         try (Scratch s = Scratch.push()) {
-            return (int) Shapes.I_AAZ.H.invokeExact(F59, self(), s.cell(mesh), invalidate);
+            return (int) Shapes.I_AAZ.H.invokeExact(F63, self(), s.cell(mesh), invalidate);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -752,7 +800,7 @@ public class WorldClutter extends Node {
     /** {@code int getMaskMesh(const Ptr<Mesh> & mesh) const} */
     public int getMaskMesh(Mesh mesh) {
         try (Scratch s = Scratch.push()) {
-            return (int) Shapes.I_AA.H.invokeExact(F60, self(), s.cell(mesh));
+            return (int) Shapes.I_AA.H.invokeExact(F64, self(), s.cell(mesh));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -763,7 +811,7 @@ public class WorldClutter extends Node {
     /** {@code void setMaskMeshName(const char * mesh_name, bool invalidate)} */
     public void setMaskMeshName(String mesh_name, boolean invalidate) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AAZ.H.invokeExact(F61, self(), s.utf8(mesh_name), invalidate);
+            Shapes.V_AAZ.H.invokeExact(F65, self(), s.utf8(mesh_name), invalidate);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -774,7 +822,7 @@ public class WorldClutter extends Node {
     /** {@code const char * getMaskMeshName() const} */
     public String getMaskMeshName() {
         try {
-            return Native.string((MemorySegment) Shapes.A_A.H.invokeExact(F62, self()));
+            return Native.string((MemorySegment) Shapes.A_A.H.invokeExact(F66, self()));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -785,7 +833,7 @@ public class WorldClutter extends Node {
     /** {@code void setMaskInverse(int inverse)} */
     public void setMaskInverse(int inverse) {
         try {
-            Shapes.V_AI.H.invokeExact(F63, self(), inverse);
+            Shapes.V_AI.H.invokeExact(F67, self(), inverse);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -796,7 +844,7 @@ public class WorldClutter extends Node {
     /** {@code int getMaskInverse() const} */
     public int getMaskInverse() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F64, self());
+            return (int) Shapes.I_A.H.invokeExact(F68, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -807,7 +855,7 @@ public class WorldClutter extends Node {
     /** {@code void setCutoutIntersectionMask(int mask)} */
     public void setCutoutIntersectionMask(int mask) {
         try {
-            Shapes.V_AI.H.invokeExact(F65, self(), mask);
+            Shapes.V_AI.H.invokeExact(F69, self(), mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -818,7 +866,7 @@ public class WorldClutter extends Node {
     /** {@code int getCutoutIntersectionMask() const} */
     public int getCutoutIntersectionMask() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F66, self());
+            return (int) Shapes.I_A.H.invokeExact(F70, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -829,7 +877,7 @@ public class WorldClutter extends Node {
     /** {@code void setCutoutInverse(int inverse)} */
     public void setCutoutInverse(int inverse) {
         try {
-            Shapes.V_AI.H.invokeExact(F67, self(), inverse);
+            Shapes.V_AI.H.invokeExact(F71, self(), inverse);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -840,7 +888,7 @@ public class WorldClutter extends Node {
     /** {@code int getCutoutInverse() const} */
     public int getCutoutInverse() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F68, self());
+            return (int) Shapes.I_A.H.invokeExact(F72, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -851,7 +899,7 @@ public class WorldClutter extends Node {
     /** {@code void invalidate()} */
     public void invalidate() {
         try {
-            Shapes.V_A.H.invokeExact(F69, self());
+            Shapes.V_A.H.invokeExact(F73, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -862,7 +910,7 @@ public class WorldClutter extends Node {
     /** {@code void invalidate(const Math::WorldBoundBox & bounds)} */
     public void invalidate(BoundBoxd bounds) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AA.H.invokeExact(F70, self(), s.in(BoundBoxd.CODEC, bounds));
+            Shapes.V_AA.H.invokeExact(F74, self(), s.in(BoundBoxd.CODEC, bounds));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -873,7 +921,7 @@ public class WorldClutter extends Node {
     /** {@code bool saveStateReferences(const Ptr<Stream> & stream) const} */
     public boolean saveStateReferences(Stream stream) {
         try (Scratch s = Scratch.push()) {
-            return (boolean) Shapes.Z_AA.H.invokeExact(F71, self(), s.cell(stream));
+            return (boolean) Shapes.Z_AA.H.invokeExact(F75, self(), s.cell(stream));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -884,7 +932,7 @@ public class WorldClutter extends Node {
     /** {@code bool restoreStateReferences(const Ptr<Stream> & stream)} */
     public boolean restoreStateReferences(Stream stream) {
         try (Scratch s = Scratch.push()) {
-            return (boolean) Shapes.Z_AA.H.invokeExact(F72, self(), s.cell(stream));
+            return (boolean) Shapes.Z_AA.H.invokeExact(F76, self(), s.cell(stream));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {

@@ -18,68 +18,69 @@ public class AnimationSequencePlayer extends NativeObject {
     private static final MemorySegment F4 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer5pauseEv");
     private static final MemorySegment F5 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer4stopEv");
     private static final MemorySegment F6 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer9isPlayingEv");
-    private static final MemorySegment F7 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer7setTimeEf");
-    private static final MemorySegment F8 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer7getTimeEv");
-    private static final MemorySegment F9 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer13setTimeRegionEff");
-    private static final MemorySegment F10 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer11setTimeFromEf");
-    private static final MemorySegment F11 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer11getTimeFromEv");
-    private static final MemorySegment F12 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer9setTimeToEf");
-    private static final MemorySegment F13 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer9getTimeToEv");
-    private static final MemorySegment F14 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer8setSpeedEf");
-    private static final MemorySegment F15 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer8getSpeedEv");
-    private static final MemorySegment F16 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer10resetSpeedEv");
-    private static final MemorySegment F17 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer13isSpeedCustomEv");
-    private static final MemorySegment F18 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer7setLoopEb");
-    private static final MemorySegment F19 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer6isLoopEv");
-    private static final MemorySegment F20 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer9resetLoopEv");
-    private static final MemorySegment F21 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer12isLoopCustomEv");
-    private static final MemorySegment F22 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer11getDurationEv");
-    private static final MemorySegment F23 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer9setWeightEf");
-    private static final MemorySegment F24 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer9getWeightEv");
-    private static final MemorySegment F25 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer17applyCurrentFrameEv");
-    private static final MemorySegment F26 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer11setAutoTickEb");
-    private static final MemorySegment F27 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer10isAutoTickEv");
-    private static final MemorySegment F28 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer6updateEf");
-    private static final MemorySegment F29 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer23setOriginalsRestoreModeENS_17AnimationSequence22ORIGINALS_RESTORE_MODEE");
-    private static final MemorySegment F30 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer23getOriginalsRestoreModeEv");
-    private static final MemorySegment F31 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer25resetOriginalsRestoreModeEv");
-    private static final MemorySegment F32 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer11hasSnapshotEv");
-    private static final MemorySegment F33 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer16captureOriginalsEv");
-    private static final MemorySegment F34 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer16restoreOriginalsEv");
-    private static final MemorySegment F35 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer13clearSnapshotEv");
-    private static final MemorySegment F36 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer17setProceduralModeEb");
-    private static final MemorySegment F37 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer16isProceduralModeEv");
-    private static final MemorySegment F38 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer23applySequenceProceduralERKNS_3PtrINS_17AnimationSequenceEEE");
-    private static final MemorySegment F39 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer11hasSequenceEv");
-    private static final MemorySegment F40 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer12getBindCountEv");
-    private static final MemorySegment F41 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer16getBindChannelIDEi");
-    private static final MemorySegment F42 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer17getBindSequenceIDEi");
-    private static final MemorySegment F43 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer18getBindChannelNameEi");
-    private static final MemorySegment F44 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer20getBindPlacementPathEi");
-    private static final MemorySegment F45 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer11getBindTypeEi");
-    private static final MemorySegment F46 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer8findBindEPKcS2_");
-    private static final MemorySegment F47 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer14findBindByNameEPKc");
-    private static final MemorySegment F48 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer19findBindByChannelIDEyi");
-    private static final MemorySegment F49 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer15invalidateBindsEv");
-    private static final MemorySegment F50 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer23getSequenceBindRevisionEv");
-    private static final MemorySegment F51 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer7setBindEiRKNS_3PtrINS_13AnimationBindEEE");
-    private static final MemorySegment F52 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer9resetBindEi");
-    private static final MemorySegment F53 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer10clearBindsEv");
-    private static final MemorySegment F54 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer16setBindComponentEiRKNS_3PtrINS_4NodeEEERKNS1_INS_8PropertyEEE");
-    private static final MemorySegment F55 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer13getActiveBindEi");
-    private static final MemorySegment F56 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer14getDefaultBindEi");
-    private static final MemorySegment F57 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer12setBindByKeyEyiRKNS_3PtrINS_13AnimationBindEEE");
-    private static final MemorySegment F58 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer14resetBindByKeyEyi");
-    private static final MemorySegment F59 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer18getActiveBindByKeyEyi");
-    private static final MemorySegment F60 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer19getDefaultBindByKeyEyi");
-    private static final MemorySegment F61 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer17getEventTriggeredEv");
-    private static final MemorySegment F62 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer16getEventFinishedEv");
-    private static final MemorySegment F63 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer25queryActiveEventIntervalsEf");
-    private static final MemorySegment F64 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer26getActiveEventIntervalNameEi");
-    private static final MemorySegment F65 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer29getActiveEventIntervalPayloadEi");
-    private static final MemorySegment F66 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer31getActiveEventIntervalPlacementEi");
-    private static final MemorySegment F67 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer27getActiveEventIntervalStartEi");
-    private static final MemorySegment F68 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer25getActiveEventIntervalEndEi");
+    private static final MemorySegment F7 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer9isStoppedEv");
+    private static final MemorySegment F8 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer7setTimeEf");
+    private static final MemorySegment F9 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer7getTimeEv");
+    private static final MemorySegment F10 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer13setTimeRegionEff");
+    private static final MemorySegment F11 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer11setTimeFromEf");
+    private static final MemorySegment F12 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer11getTimeFromEv");
+    private static final MemorySegment F13 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer9setTimeToEf");
+    private static final MemorySegment F14 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer9getTimeToEv");
+    private static final MemorySegment F15 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer8setSpeedEf");
+    private static final MemorySegment F16 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer8getSpeedEv");
+    private static final MemorySegment F17 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer10resetSpeedEv");
+    private static final MemorySegment F18 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer13isSpeedCustomEv");
+    private static final MemorySegment F19 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer7setLoopEb");
+    private static final MemorySegment F20 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer6isLoopEv");
+    private static final MemorySegment F21 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer9resetLoopEv");
+    private static final MemorySegment F22 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer12isLoopCustomEv");
+    private static final MemorySegment F23 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer11getDurationEv");
+    private static final MemorySegment F24 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer9setWeightEf");
+    private static final MemorySegment F25 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer9getWeightEv");
+    private static final MemorySegment F26 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer17applyCurrentFrameEv");
+    private static final MemorySegment F27 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer11setAutoTickEb");
+    private static final MemorySegment F28 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer10isAutoTickEv");
+    private static final MemorySegment F29 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer6updateEf");
+    private static final MemorySegment F30 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer23setOriginalsRestoreModeENS_17AnimationSequence22ORIGINALS_RESTORE_MODEE");
+    private static final MemorySegment F31 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer23getOriginalsRestoreModeEv");
+    private static final MemorySegment F32 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer25resetOriginalsRestoreModeEv");
+    private static final MemorySegment F33 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer11hasSnapshotEv");
+    private static final MemorySegment F34 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer16captureOriginalsEv");
+    private static final MemorySegment F35 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer16restoreOriginalsEv");
+    private static final MemorySegment F36 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer13clearSnapshotEv");
+    private static final MemorySegment F37 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer17setProceduralModeEb");
+    private static final MemorySegment F38 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer16isProceduralModeEv");
+    private static final MemorySegment F39 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer23applySequenceProceduralERKNS_3PtrINS_17AnimationSequenceEEE");
+    private static final MemorySegment F40 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer11hasSequenceEv");
+    private static final MemorySegment F41 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer12getBindCountEv");
+    private static final MemorySegment F42 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer16getBindChannelIDEi");
+    private static final MemorySegment F43 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer17getBindSequenceIDEi");
+    private static final MemorySegment F44 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer18getBindChannelNameEi");
+    private static final MemorySegment F45 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer20getBindPlacementPathEi");
+    private static final MemorySegment F46 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer11getBindTypeEi");
+    private static final MemorySegment F47 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer8findBindEPKcS2_");
+    private static final MemorySegment F48 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer14findBindByNameEPKc");
+    private static final MemorySegment F49 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer19findBindByChannelIDEyi");
+    private static final MemorySegment F50 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer15invalidateBindsEv");
+    private static final MemorySegment F51 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer23getSequenceBindRevisionEv");
+    private static final MemorySegment F52 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer7setBindEiRKNS_3PtrINS_13AnimationBindEEE");
+    private static final MemorySegment F53 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer9resetBindEi");
+    private static final MemorySegment F54 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer10clearBindsEv");
+    private static final MemorySegment F55 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer16setBindComponentEiRKNS_3PtrINS_4NodeEEERKNS1_INS_8PropertyEEE");
+    private static final MemorySegment F56 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer13getActiveBindEi");
+    private static final MemorySegment F57 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer14getDefaultBindEi");
+    private static final MemorySegment F58 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer12setBindByKeyEyiRKNS_3PtrINS_13AnimationBindEEE");
+    private static final MemorySegment F59 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer14resetBindByKeyEyi");
+    private static final MemorySegment F60 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer18getActiveBindByKeyEyi");
+    private static final MemorySegment F61 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer19getDefaultBindByKeyEyi");
+    private static final MemorySegment F62 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer17getEventTriggeredEv");
+    private static final MemorySegment F63 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer16getEventFinishedEv");
+    private static final MemorySegment F64 = Native.symbol("_ZN7Unigine23AnimationSequencePlayer25queryActiveEventIntervalsEf");
+    private static final MemorySegment F65 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer26getActiveEventIntervalNameEi");
+    private static final MemorySegment F66 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer29getActiveEventIntervalPayloadEi");
+    private static final MemorySegment F67 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer31getActiveEventIntervalPlacementEi");
+    private static final MemorySegment F68 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer27getActiveEventIntervalStartEi");
+    private static final MemorySegment F69 = Native.symbol("_ZNK7Unigine23AnimationSequencePlayer25getActiveEventIntervalEndEi");
 
     protected AnimationSequencePlayer(long address) { super(address); }
 
@@ -162,10 +163,21 @@ public class AnimationSequencePlayer extends NativeObject {
         }
     }
 
+    /** {@code bool isStopped() const} */
+    public boolean isStopped() {
+        try {
+            return (boolean) Shapes.Z_A.H.invokeExact(F7, self());
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
     /** {@code void setTime(float time)} */
     public void setTime(float time) {
         try {
-            Shapes.V_AF.H.invokeExact(F7, self(), time);
+            Shapes.V_AF.H.invokeExact(F8, self(), time);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -176,7 +188,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code float getTime() const} */
     public float getTime() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F8, self());
+            return (float) Shapes.F_A.H.invokeExact(F9, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -187,7 +199,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void setTimeRegion(float from, float to)} */
     public void setTimeRegion(float from, float to) {
         try {
-            Shapes.V_AFF.H.invokeExact(F9, self(), from, to);
+            Shapes.V_AFF.H.invokeExact(F10, self(), from, to);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -198,7 +210,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void setTimeFrom(float from)} */
     public void setTimeFrom(float from) {
         try {
-            Shapes.V_AF.H.invokeExact(F10, self(), from);
+            Shapes.V_AF.H.invokeExact(F11, self(), from);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -209,7 +221,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code float getTimeFrom() const} */
     public float getTimeFrom() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F11, self());
+            return (float) Shapes.F_A.H.invokeExact(F12, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -220,7 +232,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void setTimeTo(float to)} */
     public void setTimeTo(float to) {
         try {
-            Shapes.V_AF.H.invokeExact(F12, self(), to);
+            Shapes.V_AF.H.invokeExact(F13, self(), to);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -231,7 +243,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code float getTimeTo() const} */
     public float getTimeTo() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F13, self());
+            return (float) Shapes.F_A.H.invokeExact(F14, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -242,7 +254,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void setSpeed(float speed)} */
     public void setSpeed(float speed) {
         try {
-            Shapes.V_AF.H.invokeExact(F14, self(), speed);
+            Shapes.V_AF.H.invokeExact(F15, self(), speed);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -253,7 +265,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code float getSpeed() const} */
     public float getSpeed() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F15, self());
+            return (float) Shapes.F_A.H.invokeExact(F16, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -264,7 +276,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void resetSpeed()} */
     public void resetSpeed() {
         try {
-            Shapes.V_A.H.invokeExact(F16, self());
+            Shapes.V_A.H.invokeExact(F17, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -275,7 +287,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code bool isSpeedCustom() const} */
     public boolean isSpeedCustom() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F17, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F18, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -286,7 +298,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void setLoop(bool loop)} */
     public void setLoop(boolean loop) {
         try {
-            Shapes.V_AZ.H.invokeExact(F18, self(), loop);
+            Shapes.V_AZ.H.invokeExact(F19, self(), loop);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -297,7 +309,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code bool isLoop() const} */
     public boolean isLoop() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F19, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F20, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -308,7 +320,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void resetLoop()} */
     public void resetLoop() {
         try {
-            Shapes.V_A.H.invokeExact(F20, self());
+            Shapes.V_A.H.invokeExact(F21, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -319,7 +331,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code bool isLoopCustom() const} */
     public boolean isLoopCustom() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F21, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F22, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -330,7 +342,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code float getDuration() const} */
     public float getDuration() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F22, self());
+            return (float) Shapes.F_A.H.invokeExact(F23, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -341,7 +353,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void setWeight(float weight)} */
     public void setWeight(float weight) {
         try {
-            Shapes.V_AF.H.invokeExact(F23, self(), weight);
+            Shapes.V_AF.H.invokeExact(F24, self(), weight);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -352,7 +364,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code float getWeight() const} */
     public float getWeight() {
         try {
-            return (float) Shapes.F_A.H.invokeExact(F24, self());
+            return (float) Shapes.F_A.H.invokeExact(F25, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -363,7 +375,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void applyCurrentFrame()} */
     public void applyCurrentFrame() {
         try {
-            Shapes.V_A.H.invokeExact(F25, self());
+            Shapes.V_A.H.invokeExact(F26, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -374,7 +386,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void setAutoTick(bool tick)} */
     public void setAutoTick(boolean tick) {
         try {
-            Shapes.V_AZ.H.invokeExact(F26, self(), tick);
+            Shapes.V_AZ.H.invokeExact(F27, self(), tick);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -385,7 +397,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code bool isAutoTick() const} */
     public boolean isAutoTick() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F27, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F28, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -396,7 +408,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void update(float dt)} */
     public void update(float dt) {
         try {
-            Shapes.V_AF.H.invokeExact(F28, self(), dt);
+            Shapes.V_AF.H.invokeExact(F29, self(), dt);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -407,7 +419,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void setOriginalsRestoreMode(AnimationSequence::ORIGINALS_RESTORE_MODE mode)} */
     public void setOriginalsRestoreMode(AnimationSequence.ORIGINALS_RESTORE_MODE mode) {
         try {
-            Shapes.V_AI.H.invokeExact(F29, self(), mode.value());
+            Shapes.V_AI.H.invokeExact(F30, self(), mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -418,7 +430,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code AnimationSequence::ORIGINALS_RESTORE_MODE getOriginalsRestoreMode() const} */
     public AnimationSequence.ORIGINALS_RESTORE_MODE getOriginalsRestoreMode() {
         try {
-            return AnimationSequence.ORIGINALS_RESTORE_MODE.of((int) Shapes.I_A.H.invokeExact(F30, self()));
+            return AnimationSequence.ORIGINALS_RESTORE_MODE.of((int) Shapes.I_A.H.invokeExact(F31, self()));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -429,7 +441,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void resetOriginalsRestoreMode()} */
     public void resetOriginalsRestoreMode() {
         try {
-            Shapes.V_A.H.invokeExact(F31, self());
+            Shapes.V_A.H.invokeExact(F32, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -440,7 +452,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code bool hasSnapshot() const} */
     public boolean hasSnapshot() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F32, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F33, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -451,7 +463,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void captureOriginals()} */
     public void captureOriginals() {
         try {
-            Shapes.V_A.H.invokeExact(F33, self());
+            Shapes.V_A.H.invokeExact(F34, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -462,7 +474,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void restoreOriginals()} */
     public void restoreOriginals() {
         try {
-            Shapes.V_A.H.invokeExact(F34, self());
+            Shapes.V_A.H.invokeExact(F35, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -473,7 +485,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void clearSnapshot()} */
     public void clearSnapshot() {
         try {
-            Shapes.V_A.H.invokeExact(F35, self());
+            Shapes.V_A.H.invokeExact(F36, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -484,7 +496,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void setProceduralMode(bool mode)} */
     public void setProceduralMode(boolean mode) {
         try {
-            Shapes.V_AZ.H.invokeExact(F36, self(), mode);
+            Shapes.V_AZ.H.invokeExact(F37, self(), mode);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -495,7 +507,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code bool isProceduralMode() const} */
     public boolean isProceduralMode() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F37, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F38, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -506,7 +518,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void applySequenceProcedural(const Ptr<AnimationSequence> & seq)} */
     public void applySequenceProcedural(AnimationSequence seq) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_AA.H.invokeExact(F38, self(), s.cell(seq));
+            Shapes.V_AA.H.invokeExact(F39, self(), s.cell(seq));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -517,7 +529,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code bool hasSequence() const} */
     public boolean hasSequence() {
         try {
-            return (boolean) Shapes.Z_A.H.invokeExact(F39, self());
+            return (boolean) Shapes.Z_A.H.invokeExact(F40, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -528,7 +540,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code int getBindCount() const} */
     public int getBindCount() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F40, self());
+            return (int) Shapes.I_A.H.invokeExact(F41, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -539,7 +551,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code int getBindChannelID(int index) const} */
     public int getBindChannelID(int index) {
         try {
-            return (int) Shapes.I_AI.H.invokeExact(F41, self(), index);
+            return (int) Shapes.I_AI.H.invokeExact(F42, self(), index);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -550,7 +562,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code unsigned long long getBindSequenceID(int index) const} */
     public long getBindSequenceID(int index) {
         try {
-            return (long) Shapes.J_AI.H.invokeExact(F42, self(), index);
+            return (long) Shapes.J_AI.H.invokeExact(F43, self(), index);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -561,7 +573,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code const char * getBindChannelName(int index) const} */
     public String getBindChannelName(int index) {
         try {
-            return Native.string((MemorySegment) Shapes.A_AI.H.invokeExact(F43, self(), index));
+            return Native.string((MemorySegment) Shapes.A_AI.H.invokeExact(F44, self(), index));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -572,7 +584,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code const char * getBindPlacementPath(int index) const} */
     public String getBindPlacementPath(int index) {
         try {
-            return Native.string((MemorySegment) Shapes.A_AI.H.invokeExact(F44, self(), index));
+            return Native.string((MemorySegment) Shapes.A_AI.H.invokeExact(F45, self(), index));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -583,7 +595,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code AnimationBind::TYPE getBindType(int index) const} */
     public AnimationBind.TYPE getBindType(int index) {
         try {
-            return AnimationBind.TYPE.of((int) Shapes.I_AI.H.invokeExact(F45, self(), index));
+            return AnimationBind.TYPE.of((int) Shapes.I_AI.H.invokeExact(F46, self(), index));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -594,7 +606,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code int findBind(const char * placement_path, const char * name) const} */
     public int findBind(String placement_path, String name) {
         try (Scratch s = Scratch.push()) {
-            return (int) Shapes.I_AAA.H.invokeExact(F46, self(), s.utf8(placement_path), s.utf8(name));
+            return (int) Shapes.I_AAA.H.invokeExact(F47, self(), s.utf8(placement_path), s.utf8(name));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -605,7 +617,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code int findBindByName(const char * name) const} */
     public int findBindByName(String name) {
         try (Scratch s = Scratch.push()) {
-            return (int) Shapes.I_AA.H.invokeExact(F47, self(), s.utf8(name));
+            return (int) Shapes.I_AA.H.invokeExact(F48, self(), s.utf8(name));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -616,7 +628,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code int findBindByChannelID(unsigned long long seq_id, int channel_id) const} */
     public int findBindByChannelID(long seq_id, int channel_id) {
         try {
-            return (int) Shapes.I_AJI.H.invokeExact(F48, self(), seq_id, channel_id);
+            return (int) Shapes.I_AJI.H.invokeExact(F49, self(), seq_id, channel_id);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -627,7 +639,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void invalidateBinds()} */
     public void invalidateBinds() {
         try {
-            Shapes.V_A.H.invokeExact(F49, self());
+            Shapes.V_A.H.invokeExact(F50, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -638,7 +650,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code unsigned int getSequenceBindRevision() const} */
     public int getSequenceBindRevision() {
         try {
-            return (int) Shapes.I_A.H.invokeExact(F50, self());
+            return (int) Shapes.I_A.H.invokeExact(F51, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -649,7 +661,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code bool setBind(int index, const Ptr<AnimationBind> & bind)} */
     public boolean setBind(int index, AnimationBind bind) {
         try (Scratch s = Scratch.push()) {
-            return (boolean) Shapes.Z_AIA.H.invokeExact(F51, self(), index, s.cell(bind));
+            return (boolean) Shapes.Z_AIA.H.invokeExact(F52, self(), index, s.cell(bind));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -660,7 +672,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void resetBind(int index)} */
     public void resetBind(int index) {
         try {
-            Shapes.V_AI.H.invokeExact(F52, self(), index);
+            Shapes.V_AI.H.invokeExact(F53, self(), index);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -671,7 +683,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void clearBinds()} */
     public void clearBinds() {
         try {
-            Shapes.V_A.H.invokeExact(F53, self());
+            Shapes.V_A.H.invokeExact(F54, self());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -682,7 +694,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code bool setBindComponent(int index, const Ptr<Node> & node, const Ptr<Property> & property)} */
     public boolean setBindComponent(int index, Node node, Property property) {
         try (Scratch s = Scratch.push()) {
-            return (boolean) Shapes.Z_AIAA.H.invokeExact(F54, self(), index, s.cell(node), s.cell(property));
+            return (boolean) Shapes.Z_AIAA.H.invokeExact(F55, self(), index, s.cell(node), s.cell(property));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -694,7 +706,7 @@ public class AnimationSequencePlayer extends NativeObject {
     public AnimationBind getActiveBind(int index) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AAI.H.invokeExact(F55, r, self(), index);
+            MemorySegment ignored = (MemorySegment) Shapes.A_AAI.H.invokeExact(F56, r, self(), index);
             return (AnimationBind) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -707,7 +719,7 @@ public class AnimationSequencePlayer extends NativeObject {
     public AnimationBind getDefaultBind(int index) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AAI.H.invokeExact(F56, r, self(), index);
+            MemorySegment ignored = (MemorySegment) Shapes.A_AAI.H.invokeExact(F57, r, self(), index);
             return (AnimationBind) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -719,7 +731,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code bool setBindByKey(unsigned long long seq_id, int channel_id, const Ptr<AnimationBind> & bind)} */
     public boolean setBindByKey(long seq_id, int channel_id, AnimationBind bind) {
         try (Scratch s = Scratch.push()) {
-            return (boolean) Shapes.Z_AJIA.H.invokeExact(F57, self(), seq_id, channel_id, s.cell(bind));
+            return (boolean) Shapes.Z_AJIA.H.invokeExact(F58, self(), seq_id, channel_id, s.cell(bind));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -730,7 +742,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code void resetBindByKey(unsigned long long seq_id, int channel_id)} */
     public void resetBindByKey(long seq_id, int channel_id) {
         try {
-            Shapes.V_AJI.H.invokeExact(F58, self(), seq_id, channel_id);
+            Shapes.V_AJI.H.invokeExact(F59, self(), seq_id, channel_id);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -742,7 +754,7 @@ public class AnimationSequencePlayer extends NativeObject {
     public AnimationBind getActiveBindByKey(long seq_id, int channel_id) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AAJI.H.invokeExact(F59, r, self(), seq_id, channel_id);
+            MemorySegment ignored = (MemorySegment) Shapes.A_AAJI.H.invokeExact(F60, r, self(), seq_id, channel_id);
             return (AnimationBind) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -755,7 +767,7 @@ public class AnimationSequencePlayer extends NativeObject {
     public AnimationBind getDefaultBindByKey(long seq_id, int channel_id) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AAJI.H.invokeExact(F60, r, self(), seq_id, channel_id);
+            MemorySegment ignored = (MemorySegment) Shapes.A_AAJI.H.invokeExact(F61, r, self(), seq_id, channel_id);
             return (AnimationBind) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -767,7 +779,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code Event<const char *, int, int, const char *> & getEventTriggered()} */
     public Event4<String, Integer, Integer, String> getEventTriggered() {
         try {
-            return new Event4<>((MemorySegment) Shapes.A_A.H.invokeExact(F61, self()), this, EventArg.byValue(Codec.CSTRING), EventArg.byValue(Codec.INT), EventArg.byValue(Codec.INT), EventArg.byValue(Codec.CSTRING));
+            return new Event4<>((MemorySegment) Shapes.A_A.H.invokeExact(F62, self()), this, EventArg.byValue(Codec.CSTRING), EventArg.byValue(Codec.INT), EventArg.byValue(Codec.INT), EventArg.byValue(Codec.CSTRING));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -778,7 +790,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code Event<> & getEventFinished()} */
     public Event0 getEventFinished() {
         try {
-            return new Event0((MemorySegment) Shapes.A_A.H.invokeExact(F62, self()), this);
+            return new Event0((MemorySegment) Shapes.A_A.H.invokeExact(F63, self()), this);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -789,7 +801,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code int queryActiveEventIntervals(float time)} */
     public int queryActiveEventIntervals(float time) {
         try {
-            return (int) Shapes.I_AF.H.invokeExact(F63, self(), time);
+            return (int) Shapes.I_AF.H.invokeExact(F64, self(), time);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -800,7 +812,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code const char * getActiveEventIntervalName(int i) const} */
     public String getActiveEventIntervalName(int i) {
         try {
-            return Native.string((MemorySegment) Shapes.A_AI.H.invokeExact(F64, self(), i));
+            return Native.string((MemorySegment) Shapes.A_AI.H.invokeExact(F65, self(), i));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -811,7 +823,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code int getActiveEventIntervalPayload(int i) const} */
     public int getActiveEventIntervalPayload(int i) {
         try {
-            return (int) Shapes.I_AI.H.invokeExact(F65, self(), i);
+            return (int) Shapes.I_AI.H.invokeExact(F66, self(), i);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -822,7 +834,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code const char * getActiveEventIntervalPlacement(int i) const} */
     public String getActiveEventIntervalPlacement(int i) {
         try {
-            return Native.string((MemorySegment) Shapes.A_AI.H.invokeExact(F66, self(), i));
+            return Native.string((MemorySegment) Shapes.A_AI.H.invokeExact(F67, self(), i));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -833,7 +845,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code float getActiveEventIntervalStart(int i) const} */
     public float getActiveEventIntervalStart(int i) {
         try {
-            return (float) Shapes.F_AI.H.invokeExact(F67, self(), i);
+            return (float) Shapes.F_AI.H.invokeExact(F68, self(), i);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {
@@ -844,7 +856,7 @@ public class AnimationSequencePlayer extends NativeObject {
     /** {@code float getActiveEventIntervalEnd(int i) const} */
     public float getActiveEventIntervalEnd(int i) {
         try {
-            return (float) Shapes.F_AI.H.invokeExact(F68, self(), i);
+            return (float) Shapes.F_AI.H.invokeExact(F69, self(), i);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         } finally {

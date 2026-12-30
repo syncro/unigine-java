@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'io.github.syncro'
-version = '0.1.0'
+version = '2.22.0.2'    // the UNIGINE SDK release; fixes of the bindings alone add -1, -2, ...
 
 repositories { mavenCentral() }
 
@@ -41,7 +41,8 @@ tasks.register('generate', Exec) {
     description = 'Regenerates src/generated/java from the SDK headers (needs g++ and Python with libclang).'
     doFirst needsSdk
     commandLine providers.gradleProperty('python').getOrElse('python3'), 'generator/generate.py',
-            '--sdk', sdk, '--out', 'src/generated/java', '--report', 'generator/report.txt'
+            '--sdk', sdk, '--out', 'src/generated/java', '--report', 'generator/report.txt',
+            '--release', providers.gradleProperty('unigineRelease').getOrElse(version.toString())
 }
 
 test {

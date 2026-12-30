@@ -519,1306 +519,1316 @@ public final class Render {
     private static final MemorySegment F494 = Native.symbol("_ZN7Unigine6Render15getUpscaleOrderEv");
     private static final MemorySegment F495 = Native.symbol("_ZN7Unigine6Render20setUpscaleFixFlickerEb");
     private static final MemorySegment F496 = Native.symbol("_ZN7Unigine6Render19isUpscaleFixFlickerEv");
-    private static final MemorySegment F497 = Native.symbol("_ZN7Unigine6Render11setDLSSModeENS0_16RENDER_DLSS_MODEE");
-    private static final MemorySegment F498 = Native.symbol("_ZN7Unigine6Render11getDLSSModeEv");
-    private static final MemorySegment F499 = Native.symbol("_ZN7Unigine6Render13setDLSSPresetENS0_18RENDER_DLSS_PRESETE");
-    private static final MemorySegment F500 = Native.symbol("_ZN7Unigine6Render13getDLSSPresetEv");
-    private static final MemorySegment F501 = Native.symbol("_ZN7Unigine6Render27setDLSSResolutionScaleValueEf");
-    private static final MemorySegment F502 = Native.symbol("_ZN7Unigine6Render27getDLSSResolutionScaleValueEv");
-    private static final MemorySegment F503 = Native.symbol("_ZN7Unigine6Render29setDLSSResolutionScaleEnabledEb");
-    private static final MemorySegment F504 = Native.symbol("_ZN7Unigine6Render28isDLSSResolutionScaleEnabledEv");
-    private static final MemorySegment F505 = Native.symbol("_ZN7Unigine6Render10setFSRModeENS0_15RENDER_FSR_MODEE");
-    private static final MemorySegment F506 = Native.symbol("_ZN7Unigine6Render10getFSRModeEv");
-    private static final MemorySegment F507 = Native.symbol("_ZN7Unigine6Render11setPSSRModeENS0_16RENDER_PSSR_MODEE");
-    private static final MemorySegment F508 = Native.symbol("_ZN7Unigine6Render11getPSSRModeEv");
-    private static final MemorySegment F509 = Native.symbol("_ZN7Unigine6Render21setFSREnableSharpnessEb");
-    private static final MemorySegment F510 = Native.symbol("_ZN7Unigine6Render20isFSREnableSharpnessEv");
-    private static final MemorySegment F511 = Native.symbol("_ZN7Unigine6Render15setFSRSharpnessEf");
-    private static final MemorySegment F512 = Native.symbol("_ZN7Unigine6Render15getFSRSharpnessEv");
-    private static final MemorySegment F513 = Native.symbol("_ZN7Unigine6Render17setFSRPreExposureEf");
-    private static final MemorySegment F514 = Native.symbol("_ZN7Unigine6Render17getFSRPreExposureEv");
-    private static final MemorySegment F515 = Native.symbol("_ZN7Unigine6Render27setFSRCustomResolutionScaleEf");
-    private static final MemorySegment F516 = Native.symbol("_ZN7Unigine6Render27getFSRCustomResolutionScaleEv");
-    private static final MemorySegment F517 = Native.symbol("_ZN7Unigine6Render19setFSRShowDebugViewEb");
-    private static final MemorySegment F518 = Native.symbol("_ZN7Unigine6Render18isFSRShowDebugViewEv");
-    private static final MemorySegment F519 = Native.symbol("_ZN7Unigine6Render27setDynamicResolutionEnabledEb");
-    private static final MemorySegment F520 = Native.symbol("_ZN7Unigine6Render26isDynamicResolutionEnabledEv");
-    private static final MemorySegment F521 = Native.symbol("_ZN7Unigine6Render28setDynamicResolutionScaleMinEf");
-    private static final MemorySegment F522 = Native.symbol("_ZN7Unigine6Render28getDynamicResolutionScaleMinEv");
-    private static final MemorySegment F523 = Native.symbol("_ZN7Unigine6Render28setDynamicResolutionScaleMaxEf");
-    private static final MemorySegment F524 = Native.symbol("_ZN7Unigine6Render28getDynamicResolutionScaleMaxEv");
-    private static final MemorySegment F525 = Native.symbol("_ZN7Unigine6Render29setDynamicResolutionDimensionENS0_35RENDER_DYNAMIC_RESOLUTION_DIMENSIONE");
-    private static final MemorySegment F526 = Native.symbol("_ZN7Unigine6Render29getDynamicResolutionDimensionEv");
-    private static final MemorySegment F527 = Native.symbol("_ZN7Unigine6Render24setDynamicResolutionStepEf");
-    private static final MemorySegment F528 = Native.symbol("_ZN7Unigine6Render24getDynamicResolutionStepEv");
-    private static final MemorySegment F529 = Native.symbol("_ZN7Unigine6Render33setDynamicResolutionDownThresholdEf");
-    private static final MemorySegment F530 = Native.symbol("_ZN7Unigine6Render33getDynamicResolutionDownThresholdEv");
-    private static final MemorySegment F531 = Native.symbol("_ZN7Unigine6Render31setDynamicResolutionUpThresholdEf");
-    private static final MemorySegment F532 = Native.symbol("_ZN7Unigine6Render31getDynamicResolutionUpThresholdEv");
-    private static final MemorySegment F533 = Native.symbol("_ZN7Unigine6Render32setDynamicResolutionWarmupFramesEi");
-    private static final MemorySegment F534 = Native.symbol("_ZN7Unigine6Render32getDynamicResolutionWarmupFramesEv");
-    private static final MemorySegment F535 = Native.symbol("_ZN7Unigine6Render30setDynamicResolutionDownFramesEi");
-    private static final MemorySegment F536 = Native.symbol("_ZN7Unigine6Render30getDynamicResolutionDownFramesEv");
-    private static final MemorySegment F537 = Native.symbol("_ZN7Unigine6Render28setDynamicResolutionUpFramesEi");
-    private static final MemorySegment F538 = Native.symbol("_ZN7Unigine6Render28getDynamicResolutionUpFramesEv");
-    private static final MemorySegment F539 = Native.symbol("_ZN7Unigine6Render34setDynamicResolutionCooldownFramesEi");
-    private static final MemorySegment F540 = Native.symbol("_ZN7Unigine6Render34getDynamicResolutionCooldownFramesEv");
-    private static final MemorySegment F541 = Native.symbol("_ZN7Unigine6Render29setDynamicResolutionTargetFPSEi");
-    private static final MemorySegment F542 = Native.symbol("_ZN7Unigine6Render29getDynamicResolutionTargetFPSEv");
-    private static final MemorySegment F543 = Native.symbol("_ZN7Unigine6Render36setDynamicResolutionAlignmentEnabledEb");
-    private static final MemorySegment F544 = Native.symbol("_ZN7Unigine6Render35isDynamicResolutionAlignmentEnabledEv");
-    private static final MemorySegment F545 = Native.symbol("_ZN7Unigine6Render24setSurfaceIDMultilayeredEb");
-    private static final MemorySegment F546 = Native.symbol("_ZN7Unigine6Render23isSurfaceIDMultilayeredEv");
-    private static final MemorySegment F547 = Native.symbol("_ZN7Unigine6Render12setAlphaFadeEb");
-    private static final MemorySegment F548 = Native.symbol("_ZN7Unigine6Render11isAlphaFadeEv");
-    private static final MemorySegment F549 = Native.symbol("_ZN7Unigine6Render12setAuxiliaryEb");
-    private static final MemorySegment F550 = Native.symbol("_ZN7Unigine6Render11isAuxiliaryEv");
-    private static final MemorySegment F551 = Native.symbol("_ZN7Unigine6Render9setDecalsEb");
-    private static final MemorySegment F552 = Native.symbol("_ZN7Unigine6Render8isDecalsEv");
-    private static final MemorySegment F553 = Native.symbol("_ZN7Unigine6Render13setRefractionEb");
-    private static final MemorySegment F554 = Native.symbol("_ZN7Unigine6Render12isRefractionEv");
-    private static final MemorySegment F555 = Native.symbol("_ZN7Unigine6Render23setRefractionDispersionERKNS_4Math4vec3E");
-    private static final MemorySegment F556 = Native.symbol("_ZN7Unigine6Render23getRefractionDispersionEv");
-    private static final MemorySegment F557 = Native.symbol("_ZN7Unigine6Render46setRefractionWarpBackgroundTransparentSurfacesEi");
-    private static final MemorySegment F558 = Native.symbol("_ZN7Unigine6Render46getRefractionWarpBackgroundTransparentSurfacesEv");
-    private static final MemorySegment F559 = Native.symbol("_ZN7Unigine6Render18setTransparentBlurEb");
-    private static final MemorySegment F560 = Native.symbol("_ZN7Unigine6Render17isTransparentBlurEv");
-    private static final MemorySegment F561 = Native.symbol("_ZN7Unigine6Render20setReflectionDynamicEb");
-    private static final MemorySegment F562 = Native.symbol("_ZN7Unigine6Render19isReflectionDynamicEv");
-    private static final MemorySegment F563 = Native.symbol("_ZN7Unigine6Render17setReflectionLodsEb");
-    private static final MemorySegment F564 = Native.symbol("_ZN7Unigine6Render16isReflectionLodsEv");
-    private static final MemorySegment F565 = Native.symbol("_ZN7Unigine6Render35setReflectionDynamicRoughnessOffsetEb");
-    private static final MemorySegment F566 = Native.symbol("_ZN7Unigine6Render34isReflectionDynamicRoughnessOffsetEv");
-    private static final MemorySegment F567 = Native.symbol("_ZN7Unigine6Render29setReflectionDynamicAlphaFadeEb");
-    private static final MemorySegment F568 = Native.symbol("_ZN7Unigine6Render28isReflectionDynamicAlphaFadeEv");
-    private static final MemorySegment F569 = Native.symbol("_ZN7Unigine6Render15setSSRTGIPresetEi");
-    private static final MemorySegment F570 = Native.symbol("_ZN7Unigine6Render15getSSRTGIPresetEv");
-    private static final MemorySegment F571 = Native.symbol("_ZN7Unigine6Render23getSSRTGIPresetNumNamesEv");
-    private static final MemorySegment F572 = Native.symbol("_ZN7Unigine6Render19getSSRTGIPresetNameEi");
-    private static final MemorySegment F573 = Native.symbol("_ZN7Unigine6Render20setSSRTGIFastTracingEb");
-    private static final MemorySegment F574 = Native.symbol("_ZN7Unigine6Render19isSSRTGIFastTracingEv");
-    private static final MemorySegment F575 = Native.symbol("_ZN7Unigine6Render26setSSRTGIIncreasedAccuracyEb");
-    private static final MemorySegment F576 = Native.symbol("_ZN7Unigine6Render25isSSRTGIIncreasedAccuracyEv");
-    private static final MemorySegment F577 = Native.symbol("_ZN7Unigine6Render18setSSRTGIUpscalingEb");
-    private static final MemorySegment F578 = Native.symbol("_ZN7Unigine6Render17isSSRTGIUpscalingEv");
-    private static final MemorySegment F579 = Native.symbol("_ZN7Unigine6Render19setSSRTGIResolutionEi");
-    private static final MemorySegment F580 = Native.symbol("_ZN7Unigine6Render19getSSRTGIResolutionEv");
-    private static final MemorySegment F581 = Native.symbol("_ZN7Unigine6Render24setSSRTGIResolutionDepthEi");
-    private static final MemorySegment F582 = Native.symbol("_ZN7Unigine6Render24getSSRTGIResolutionDepthEv");
-    private static final MemorySegment F583 = Native.symbol("_ZN7Unigine6Render16setSSRTGINumRaysEi");
-    private static final MemorySegment F584 = Native.symbol("_ZN7Unigine6Render16getSSRTGINumRaysEv");
-    private static final MemorySegment F585 = Native.symbol("_ZN7Unigine6Render17setSSRTGINumStepsEi");
-    private static final MemorySegment F586 = Native.symbol("_ZN7Unigine6Render17getSSRTGINumStepsEv");
-    private static final MemorySegment F587 = Native.symbol("_ZN7Unigine6Render17setSSRTGIStepSizeEf");
-    private static final MemorySegment F588 = Native.symbol("_ZN7Unigine6Render17getSSRTGIStepSizeEv");
-    private static final MemorySegment F589 = Native.symbol("_ZN7Unigine6Render7setSSAOEb");
-    private static final MemorySegment F590 = Native.symbol("_ZN7Unigine6Render6isSSAOEv");
-    private static final MemorySegment F591 = Native.symbol("_ZN7Unigine6Render13setSSAOCavityEb");
-    private static final MemorySegment F592 = Native.symbol("_ZN7Unigine6Render12isSSAOCavityEv");
-    private static final MemorySegment F593 = Native.symbol("_ZN7Unigine6Render16setSSAOIntensityEf");
-    private static final MemorySegment F594 = Native.symbol("_ZN7Unigine6Render16getSSAOIntensityEv");
-    private static final MemorySegment F595 = Native.symbol("_ZN7Unigine6Render26setSSAOIntensityReflectionEf");
-    private static final MemorySegment F596 = Native.symbol("_ZN7Unigine6Render26getSSAOIntensityReflectionEv");
-    private static final MemorySegment F597 = Native.symbol("_ZN7Unigine6Render22setSSAOCavityIntensityEf");
-    private static final MemorySegment F598 = Native.symbol("_ZN7Unigine6Render22getSSAOCavityIntensityEv");
-    private static final MemorySegment F599 = Native.symbol("_ZN7Unigine6Render19setSSAOCavityRadiusEf");
-    private static final MemorySegment F600 = Native.symbol("_ZN7Unigine6Render19getSSAOCavityRadiusEv");
-    private static final MemorySegment F601 = Native.symbol("_ZN7Unigine6Render16setSSAOThresholdEf");
-    private static final MemorySegment F602 = Native.symbol("_ZN7Unigine6Render16getSSAOThresholdEv");
-    private static final MemorySegment F603 = Native.symbol("_ZN7Unigine6Render7setSSGIEb");
-    private static final MemorySegment F604 = Native.symbol("_ZN7Unigine6Render6isSSGIEv");
-    private static final MemorySegment F605 = Native.symbol("_ZN7Unigine6Render16setSSGIIntensityEf");
-    private static final MemorySegment F606 = Native.symbol("_ZN7Unigine6Render16getSSGIIntensityEv");
-    private static final MemorySegment F607 = Native.symbol("_ZN7Unigine6Render16setSSGIThresholdEf");
-    private static final MemorySegment F608 = Native.symbol("_ZN7Unigine6Render16getSSGIThresholdEv");
-    private static final MemorySegment F609 = Native.symbol("_ZN7Unigine6Render21setSSGIIntensityBoostEi");
-    private static final MemorySegment F610 = Native.symbol("_ZN7Unigine6Render21getSSGIIntensityBoostEv");
-    private static final MemorySegment F611 = Native.symbol("_ZN7Unigine6Render25setSSGIInformationLostFixEb");
-    private static final MemorySegment F612 = Native.symbol("_ZN7Unigine6Render24isSSGIInformationLostFixEv");
-    private static final MemorySegment F613 = Native.symbol("_ZN7Unigine6Render13setBentNormalEb");
-    private static final MemorySegment F614 = Native.symbol("_ZN7Unigine6Render12isBentNormalEv");
-    private static final MemorySegment F615 = Native.symbol("_ZN7Unigine6Render28setBentNormalFixOverlitAreasEb");
-    private static final MemorySegment F616 = Native.symbol("_ZN7Unigine6Render27isBentNormalFixOverlitAreasEv");
-    private static final MemorySegment F617 = Native.symbol("_ZN7Unigine6Render22setBentNormalThresholdEf");
-    private static final MemorySegment F618 = Native.symbol("_ZN7Unigine6Render22getBentNormalThresholdEv");
-    private static final MemorySegment F619 = Native.symbol("_ZN7Unigine6Render6setSSREb");
-    private static final MemorySegment F620 = Native.symbol("_ZN7Unigine6Render5isSSREv");
-    private static final MemorySegment F621 = Native.symbol("_ZN7Unigine6Render12setSSRPresetEi");
-    private static final MemorySegment F622 = Native.symbol("_ZN7Unigine6Render12getSSRPresetEv");
-    private static final MemorySegment F623 = Native.symbol("_ZN7Unigine6Render20getSSRPresetNumNamesEv");
-    private static final MemorySegment F624 = Native.symbol("_ZN7Unigine6Render16getSSRPresetNameEi");
-    private static final MemorySegment F625 = Native.symbol("_ZN7Unigine6Render23setSSRIncreasedAccuracyEb");
-    private static final MemorySegment F626 = Native.symbol("_ZN7Unigine6Render22isSSRIncreasedAccuracyEv");
-    private static final MemorySegment F627 = Native.symbol("_ZN7Unigine6Render16setSSRResolutionEi");
-    private static final MemorySegment F628 = Native.symbol("_ZN7Unigine6Render16getSSRResolutionEv");
-    private static final MemorySegment F629 = Native.symbol("_ZN7Unigine6Render21setSSRResolutionDepthEi");
-    private static final MemorySegment F630 = Native.symbol("_ZN7Unigine6Render21getSSRResolutionDepthEv");
-    private static final MemorySegment F631 = Native.symbol("_ZN7Unigine6Render21setSSRResolutionColorEi");
-    private static final MemorySegment F632 = Native.symbol("_ZN7Unigine6Render21getSSRResolutionColorEv");
-    private static final MemorySegment F633 = Native.symbol("_ZN7Unigine6Render27setSSRAlphaAccumulationModeEi");
-    private static final MemorySegment F634 = Native.symbol("_ZN7Unigine6Render27getSSRAlphaAccumulationModeEv");
-    private static final MemorySegment F635 = Native.symbol("_ZN7Unigine6Render24setSSRInformationLostFixEb");
-    private static final MemorySegment F636 = Native.symbol("_ZN7Unigine6Render23isSSRInformationLostFixEv");
-    private static final MemorySegment F637 = Native.symbol("_ZN7Unigine6Render13setSSRNumRaysEi");
-    private static final MemorySegment F638 = Native.symbol("_ZN7Unigine6Render13getSSRNumRaysEv");
-    private static final MemorySegment F639 = Native.symbol("_ZN7Unigine6Render14setSSRNumStepsEi");
-    private static final MemorySegment F640 = Native.symbol("_ZN7Unigine6Render14getSSRNumStepsEv");
-    private static final MemorySegment F641 = Native.symbol("_ZN7Unigine6Render23setSSRNonLinearStepSizeEf");
-    private static final MemorySegment F642 = Native.symbol("_ZN7Unigine6Render23getSSRNonLinearStepSizeEv");
-    private static final MemorySegment F643 = Native.symbol("_ZN7Unigine6Render29setSSRPerspectiveCompensationEf");
-    private static final MemorySegment F644 = Native.symbol("_ZN7Unigine6Render29getSSRPerspectiveCompensationEv");
-    private static final MemorySegment F645 = Native.symbol("_ZN7Unigine6Render14setSSRStepSizeEf");
-    private static final MemorySegment F646 = Native.symbol("_ZN7Unigine6Render14getSSRStepSizeEv");
-    private static final MemorySegment F647 = Native.symbol("_ZN7Unigine6Render28setSSRVisibilityRoughnessMinEf");
-    private static final MemorySegment F648 = Native.symbol("_ZN7Unigine6Render28getSSRVisibilityRoughnessMinEv");
-    private static final MemorySegment F649 = Native.symbol("_ZN7Unigine6Render28setSSRVisibilityRoughnessMaxEf");
-    private static final MemorySegment F650 = Native.symbol("_ZN7Unigine6Render28getSSRVisibilityRoughnessMaxEv");
-    private static final MemorySegment F651 = Native.symbol("_ZN7Unigine6Render24setSSRRoughnessMipOffsetEf");
-    private static final MemorySegment F652 = Native.symbol("_ZN7Unigine6Render24getSSRRoughnessMipOffsetEv");
-    private static final MemorySegment F653 = Native.symbol("_ZN7Unigine6Render15setSSRThresholdEf");
-    private static final MemorySegment F654 = Native.symbol("_ZN7Unigine6Render15getSSRThresholdEv");
-    private static final MemorySegment F655 = Native.symbol("_ZN7Unigine6Render24setSSRThresholdOcclusionEf");
-    private static final MemorySegment F656 = Native.symbol("_ZN7Unigine6Render24getSSRThresholdOcclusionEv");
-    private static final MemorySegment F657 = Native.symbol("_ZN7Unigine6Render16setSSRNormalBiasEf");
-    private static final MemorySegment F658 = Native.symbol("_ZN7Unigine6Render16getSSRNormalBiasEv");
-    private static final MemorySegment F659 = Native.symbol("_ZN7Unigine6Render14setSSRViewBiasEf");
-    private static final MemorySegment F660 = Native.symbol("_ZN7Unigine6Render14getSSRViewBiasEv");
-    private static final MemorySegment F661 = Native.symbol("_ZN7Unigine6Render22setSSRTonemappingGammaEf");
-    private static final MemorySegment F662 = Native.symbol("_ZN7Unigine6Render22getSSRTonemappingGammaEv");
-    private static final MemorySegment F663 = Native.symbol("_ZN7Unigine6Render42setIndirectDiffuseTemporalFilteringEnabledEb");
-    private static final MemorySegment F664 = Native.symbol("_ZN7Unigine6Render41isIndirectDiffuseTemporalFilteringEnabledEv");
-    private static final MemorySegment F665 = Native.symbol("_ZN7Unigine6Render45setIndirectDiffuseTemporalFilteringFrameCountEf");
-    private static final MemorySegment F666 = Native.symbol("_ZN7Unigine6Render45getIndirectDiffuseTemporalFilteringFrameCountEv");
-    private static final MemorySegment F667 = Native.symbol("_ZN7Unigine6Render48setIndirectDiffuseTemporalFilteringFrameCountMinEf");
-    private static final MemorySegment F668 = Native.symbol("_ZN7Unigine6Render48getIndirectDiffuseTemporalFilteringFrameCountMinEv");
-    private static final MemorySegment F669 = Native.symbol("_ZN7Unigine6Render57setIndirectDiffuseTemporalFilteringColorClampingIntensityEf");
-    private static final MemorySegment F670 = Native.symbol("_ZN7Unigine6Render57getIndirectDiffuseTemporalFilteringColorClampingIntensityEv");
-    private static final MemorySegment F671 = Native.symbol("_ZN7Unigine6Render59setIndirectDiffuseTemporalFilteringColorClampingIntensityAOEf");
-    private static final MemorySegment F672 = Native.symbol("_ZN7Unigine6Render59getIndirectDiffuseTemporalFilteringColorClampingIntensityAOEv");
-    private static final MemorySegment F673 = Native.symbol("_ZN7Unigine6Render65setIndirectDiffuseTemporalFilteringColorClampingVelocityThresholdEf");
-    private static final MemorySegment F674 = Native.symbol("_ZN7Unigine6Render65getIndirectDiffuseTemporalFilteringColorClampingVelocityThresholdEv");
-    private static final MemorySegment F675 = Native.symbol("_ZN7Unigine6Render66setIndirectDiffuseTemporalFilteringFramesClampingVelocityThresholdEf");
-    private static final MemorySegment F676 = Native.symbol("_ZN7Unigine6Render66getIndirectDiffuseTemporalFilteringFramesClampingVelocityThresholdEv");
-    private static final MemorySegment F677 = Native.symbol("_ZN7Unigine6Render32setIndirectDiffuseDenoiseEnabledEb");
-    private static final MemorySegment F678 = Native.symbol("_ZN7Unigine6Render31isIndirectDiffuseDenoiseEnabledEv");
-    private static final MemorySegment F679 = Native.symbol("_ZN7Unigine6Render36setIndirectDiffuseDenoiseMaskEnabledEb");
-    private static final MemorySegment F680 = Native.symbol("_ZN7Unigine6Render35isIndirectDiffuseDenoiseMaskEnabledEv");
-    private static final MemorySegment F681 = Native.symbol("_ZN7Unigine6Render34setIndirectDiffuseDenoiseThresholdEf");
-    private static final MemorySegment F682 = Native.symbol("_ZN7Unigine6Render34getIndirectDiffuseDenoiseThresholdEv");
-    private static final MemorySegment F683 = Native.symbol("_ZN7Unigine6Render36setIndirectDiffuseDenoiseThresholdAOEf");
-    private static final MemorySegment F684 = Native.symbol("_ZN7Unigine6Render36getIndirectDiffuseDenoiseThresholdAOEv");
-    private static final MemorySegment F685 = Native.symbol("_ZN7Unigine6Render43setIndirectSpecularTemporalFilteringEnabledEb");
-    private static final MemorySegment F686 = Native.symbol("_ZN7Unigine6Render42isIndirectSpecularTemporalFilteringEnabledEv");
-    private static final MemorySegment F687 = Native.symbol("_ZN7Unigine6Render46setIndirectSpecularTemporalFilteringFrameCountEf");
-    private static final MemorySegment F688 = Native.symbol("_ZN7Unigine6Render46getIndirectSpecularTemporalFilteringFrameCountEv");
-    private static final MemorySegment F689 = Native.symbol("_ZN7Unigine6Render49setIndirectSpecularTemporalFilteringFrameCountMinEf");
-    private static final MemorySegment F690 = Native.symbol("_ZN7Unigine6Render49getIndirectSpecularTemporalFilteringFrameCountMinEv");
-    private static final MemorySegment F691 = Native.symbol("_ZN7Unigine6Render58setIndirectSpecularTemporalFilteringColorClampingIntensityEf");
-    private static final MemorySegment F692 = Native.symbol("_ZN7Unigine6Render58getIndirectSpecularTemporalFilteringColorClampingIntensityEv");
-    private static final MemorySegment F693 = Native.symbol("_ZN7Unigine6Render60setIndirectSpecularTemporalFilteringColorClampingIntensityAOEf");
-    private static final MemorySegment F694 = Native.symbol("_ZN7Unigine6Render60getIndirectSpecularTemporalFilteringColorClampingIntensityAOEv");
-    private static final MemorySegment F695 = Native.symbol("_ZN7Unigine6Render66setIndirectSpecularTemporalFilteringColorClampingVelocityThresholdEf");
-    private static final MemorySegment F696 = Native.symbol("_ZN7Unigine6Render66getIndirectSpecularTemporalFilteringColorClampingVelocityThresholdEv");
-    private static final MemorySegment F697 = Native.symbol("_ZN7Unigine6Render67setIndirectSpecularTemporalFilteringFramesClampingVelocityThresholdEf");
-    private static final MemorySegment F698 = Native.symbol("_ZN7Unigine6Render67getIndirectSpecularTemporalFilteringFramesClampingVelocityThresholdEv");
-    private static final MemorySegment F699 = Native.symbol("_ZN7Unigine6Render51setIndirectSpecularTemporalFilteringAngleDependenceEb");
-    private static final MemorySegment F700 = Native.symbol("_ZN7Unigine6Render50isIndirectSpecularTemporalFilteringAngleDependenceEv");
-    private static final MemorySegment F701 = Native.symbol("_ZN7Unigine6Render56setIndirectSpecularTemporalFilteringColorClampingGrazingEf");
-    private static final MemorySegment F702 = Native.symbol("_ZN7Unigine6Render56getIndirectSpecularTemporalFilteringColorClampingGrazingEv");
-    private static final MemorySegment F703 = Native.symbol("_ZN7Unigine6Render53setIndirectSpecularTemporalFilteringFrameCountGrazingEf");
-    private static final MemorySegment F704 = Native.symbol("_ZN7Unigine6Render53getIndirectSpecularTemporalFilteringFrameCountGrazingEv");
-    private static final MemorySegment F705 = Native.symbol("_ZN7Unigine6Render33setIndirectSpecularDenoiseEnabledEb");
-    private static final MemorySegment F706 = Native.symbol("_ZN7Unigine6Render32isIndirectSpecularDenoiseEnabledEv");
-    private static final MemorySegment F707 = Native.symbol("_ZN7Unigine6Render37setIndirectSpecularDenoiseMaskEnabledEb");
-    private static final MemorySegment F708 = Native.symbol("_ZN7Unigine6Render36isIndirectSpecularDenoiseMaskEnabledEv");
-    private static final MemorySegment F709 = Native.symbol("_ZN7Unigine6Render35setIndirectSpecularDenoiseThresholdEf");
-    private static final MemorySegment F710 = Native.symbol("_ZN7Unigine6Render35getIndirectSpecularDenoiseThresholdEv");
-    private static final MemorySegment F711 = Native.symbol("_ZN7Unigine6Render37setIndirectSpecularDenoiseThresholdAOEf");
-    private static final MemorySegment F712 = Native.symbol("_ZN7Unigine6Render37getIndirectSpecularDenoiseThresholdAOEv");
-    private static final MemorySegment F713 = Native.symbol("_ZN7Unigine6Render16setDenoisePresetEi");
-    private static final MemorySegment F714 = Native.symbol("_ZN7Unigine6Render16getDenoisePresetEv");
-    private static final MemorySegment F715 = Native.symbol("_ZN7Unigine6Render24getDenoisePresetNumNamesEv");
-    private static final MemorySegment F716 = Native.symbol("_ZN7Unigine6Render20getDenoisePresetNameEi");
-    private static final MemorySegment F717 = Native.symbol("_ZN7Unigine6Render21setDenoiseInterleavedEb");
-    private static final MemorySegment F718 = Native.symbol("_ZN7Unigine6Render20isDenoiseInterleavedEv");
-    private static final MemorySegment F719 = Native.symbol("_ZN7Unigine6Render16setDenoiseRadiusEi");
-    private static final MemorySegment F720 = Native.symbol("_ZN7Unigine6Render16getDenoiseRadiusEv");
-    private static final MemorySegment F721 = Native.symbol("_ZN7Unigine6Render27setDenoiseNumBlurIterationsEi");
-    private static final MemorySegment F722 = Native.symbol("_ZN7Unigine6Render27getDenoiseNumBlurIterationsEv");
-    private static final MemorySegment F723 = Native.symbol("_ZN7Unigine6Render39setDenoiseInformationLostDepthThresholdEf");
-    private static final MemorySegment F724 = Native.symbol("_ZN7Unigine6Render39getDenoiseInformationLostDepthThresholdEv");
-    private static final MemorySegment F725 = Native.symbol("_ZN7Unigine6Render40setDenoiseWrongVelocityFixByDepthEnabledEb");
-    private static final MemorySegment F726 = Native.symbol("_ZN7Unigine6Render39isDenoiseWrongVelocityFixByDepthEnabledEv");
-    private static final MemorySegment F727 = Native.symbol("_ZN7Unigine6Render42setDenoiseWrongVelocityFixByDepthThresholdEf");
-    private static final MemorySegment F728 = Native.symbol("_ZN7Unigine6Render42getDenoiseWrongVelocityFixByDepthThresholdEv");
-    private static final MemorySegment F729 = Native.symbol("_ZN7Unigine6Render22setDenoiseAOMaskRadiusEf");
-    private static final MemorySegment F730 = Native.symbol("_ZN7Unigine6Render22getDenoiseAOMaskRadiusEv");
-    private static final MemorySegment F731 = Native.symbol("_ZN7Unigine6Render37setDenoiseColorClampingBlurResolutionEi");
-    private static final MemorySegment F732 = Native.symbol("_ZN7Unigine6Render37getDenoiseColorClampingBlurResolutionEv");
-    private static final MemorySegment F733 = Native.symbol("_ZN7Unigine6Render33setDenoiseColorClampingBlurRadiusEf");
-    private static final MemorySegment F734 = Native.symbol("_ZN7Unigine6Render33getDenoiseColorClampingBlurRadiusEv");
-    private static final MemorySegment F735 = Native.symbol("_ZN7Unigine6Render36setDenoiseColorClampingBlurIntensityEf");
-    private static final MemorySegment F736 = Native.symbol("_ZN7Unigine6Render36getDenoiseColorClampingBlurIntensityEv");
-    private static final MemorySegment F737 = Native.symbol("_ZN7Unigine6Render38setDenoiseColorClampingBlurIntensityAOEf");
-    private static final MemorySegment F738 = Native.symbol("_ZN7Unigine6Render38getDenoiseColorClampingBlurIntensityAOEv");
-    private static final MemorySegment F739 = Native.symbol("_ZN7Unigine6Render35setDenoiseInformationLostFixFlickerEf");
-    private static final MemorySegment F740 = Native.symbol("_ZN7Unigine6Render35getDenoiseInformationLostFixFlickerEv");
-    private static final MemorySegment F741 = Native.symbol("_ZN7Unigine6Render31setDenoiseHotPixelsFixIntensityEf");
-    private static final MemorySegment F742 = Native.symbol("_ZN7Unigine6Render31getDenoiseHotPixelsFixIntensityEv");
-    private static final MemorySegment F743 = Native.symbol("_ZN7Unigine6Render31setDenoiseDenoiseMaskFrameCountEf");
-    private static final MemorySegment F744 = Native.symbol("_ZN7Unigine6Render31getDenoiseDenoiseMaskFrameCountEv");
-    private static final MemorySegment F745 = Native.symbol("_ZN7Unigine6Render38setDenoiseDenoiseMaskVelocityThresholdEf");
-    private static final MemorySegment F746 = Native.symbol("_ZN7Unigine6Render38getDenoiseDenoiseMaskVelocityThresholdEv");
-    private static final MemorySegment F747 = Native.symbol("_ZN7Unigine6Render41setDenoiseDenoiseMaskInformationLostBoostEf");
-    private static final MemorySegment F748 = Native.symbol("_ZN7Unigine6Render41getDenoiseDenoiseMaskInformationLostBoostEv");
-    private static final MemorySegment F749 = Native.symbol("_ZN7Unigine6Render25setDenoiseDenoiseMaskBiasEf");
-    private static final MemorySegment F750 = Native.symbol("_ZN7Unigine6Render25getDenoiseDenoiseMaskBiasEv");
-    private static final MemorySegment F751 = Native.symbol("_ZN7Unigine6Render37setDenoiseDenoiseMaskDenoiseThresholdEf");
-    private static final MemorySegment F752 = Native.symbol("_ZN7Unigine6Render37getDenoiseDenoiseMaskDenoiseThresholdEv");
-    private static final MemorySegment F753 = Native.symbol("_ZN7Unigine6Render8setSSSSSEb");
-    private static final MemorySegment F754 = Native.symbol("_ZN7Unigine6Render7isSSSSSEv");
-    private static final MemorySegment F755 = Native.symbol("_ZN7Unigine6Render14setSSSSSPresetEi");
-    private static final MemorySegment F756 = Native.symbol("_ZN7Unigine6Render14getSSSSSPresetEv");
-    private static final MemorySegment F757 = Native.symbol("_ZN7Unigine6Render22getSSSSSPresetNumNamesEv");
-    private static final MemorySegment F758 = Native.symbol("_ZN7Unigine6Render18getSSSSSPresetNameEi");
-    private static final MemorySegment F759 = Native.symbol("_ZN7Unigine6Render15setSSSSSQualityEi");
-    private static final MemorySegment F760 = Native.symbol("_ZN7Unigine6Render15getSSSSSQualityEv");
-    private static final MemorySegment F761 = Native.symbol("_ZN7Unigine6Render18setSSSSSResolutionEi");
-    private static final MemorySegment F762 = Native.symbol("_ZN7Unigine6Render18getSSSSSResolutionEv");
-    private static final MemorySegment F763 = Native.symbol("_ZN7Unigine6Render14setSSSSSRadiusEf");
-    private static final MemorySegment F764 = Native.symbol("_ZN7Unigine6Render14getSSSSSRadiusEv");
-    private static final MemorySegment F765 = Native.symbol("_ZN7Unigine6Render13setSSSSSColorERKNS_4Math4vec4E");
-    private static final MemorySegment F766 = Native.symbol("_ZN7Unigine6Render13getSSSSSColorEv");
-    private static final MemorySegment F767 = Native.symbol("_ZN7Unigine6Render15setSSSSSDiffuseEb");
-    private static final MemorySegment F768 = Native.symbol("_ZN7Unigine6Render14isSSSSSDiffuseEv");
-    private static final MemorySegment F769 = Native.symbol("_ZN7Unigine6Render15setSSSSSAmbientEb");
-    private static final MemorySegment F770 = Native.symbol("_ZN7Unigine6Render14isSSSSSAmbientEv");
-    private static final MemorySegment F771 = Native.symbol("_ZN7Unigine6Render20setSSSSSMinThresholdEf");
-    private static final MemorySegment F772 = Native.symbol("_ZN7Unigine6Render20getSSSSSMinThresholdEv");
-    private static final MemorySegment F773 = Native.symbol("_ZN7Unigine6Render20setSSSSSMaxThresholdEf");
-    private static final MemorySegment F774 = Native.symbol("_ZN7Unigine6Render20getSSSSSMaxThresholdEv");
-    private static final MemorySegment F775 = Native.symbol("_ZN7Unigine6Render17setSSSSSNoiseStepEf");
-    private static final MemorySegment F776 = Native.symbol("_ZN7Unigine6Render17getSSSSSNoiseStepEv");
-    private static final MemorySegment F777 = Native.symbol("_ZN7Unigine6Render16setSSSSSNoiseRayEf");
-    private static final MemorySegment F778 = Native.symbol("_ZN7Unigine6Render16getSSSSSNoiseRayEv");
-    private static final MemorySegment F779 = Native.symbol("_ZN7Unigine6Render19setSSSSSInterleavedEb");
-    private static final MemorySegment F780 = Native.symbol("_ZN7Unigine6Render18isSSSSSInterleavedEv");
-    private static final MemorySegment F781 = Native.symbol("_ZN7Unigine6Render32setSSSSSInterleavedColorClampingEi");
-    private static final MemorySegment F782 = Native.symbol("_ZN7Unigine6Render32getSSSSSInterleavedColorClampingEv");
-    private static final MemorySegment F783 = Native.symbol("_ZN7Unigine6Render26setSSSSSInterleavedSamplesEi");
-    private static final MemorySegment F784 = Native.symbol("_ZN7Unigine6Render26getSSSSSInterleavedSamplesEv");
-    private static final MemorySegment F785 = Native.symbol("_ZN7Unigine6Render11setSSSSSTAAEb");
-    private static final MemorySegment F786 = Native.symbol("_ZN7Unigine6Render10isSSSSSTAAEv");
-    private static final MemorySegment F787 = Native.symbol("_ZN7Unigine6Render21setSSSSSTAAFixFlickerEb");
-    private static final MemorySegment F788 = Native.symbol("_ZN7Unigine6Render20isSSSSSTAAFixFlickerEv");
-    private static final MemorySegment F789 = Native.symbol("_ZN7Unigine6Render31setSSSSSTAAAntialiasingInMotionEb");
-    private static final MemorySegment F790 = Native.symbol("_ZN7Unigine6Render30isSSSSSTAAAntialiasingInMotionEv");
-    private static final MemorySegment F791 = Native.symbol("_ZN7Unigine6Render24setSSSSSTAAFramesByColorEb");
-    private static final MemorySegment F792 = Native.symbol("_ZN7Unigine6Render23isSSSSSTAAFramesByColorEv");
-    private static final MemorySegment F793 = Native.symbol("_ZN7Unigine6Render27setSSSSSTAAFramesByVelocityEb");
-    private static final MemorySegment F794 = Native.symbol("_ZN7Unigine6Render26isSSSSSTAAFramesByVelocityEv");
-    private static final MemorySegment F795 = Native.symbol("_ZN7Unigine6Render26setSSSSSTAAPreserveDetailsEf");
-    private static final MemorySegment F796 = Native.symbol("_ZN7Unigine6Render26getSSSSSTAAPreserveDetailsEv");
-    private static final MemorySegment F797 = Native.symbol("_ZN7Unigine6Render21setSSSSSTAAFrameCountEf");
-    private static final MemorySegment F798 = Native.symbol("_ZN7Unigine6Render21getSSSSSTAAFrameCountEv");
-    private static final MemorySegment F799 = Native.symbol("_ZN7Unigine6Render34setSSSSSTAAFramesVelocityThresholdEf");
-    private static final MemorySegment F800 = Native.symbol("_ZN7Unigine6Render34getSSSSSTAAFramesVelocityThresholdEv");
-    private static final MemorySegment F801 = Native.symbol("_ZN7Unigine6Render22setSSSSSTAAPixelOffsetEf");
-    private static final MemorySegment F802 = Native.symbol("_ZN7Unigine6Render22getSSSSSTAAPixelOffsetEv");
-    private static final MemorySegment F803 = Native.symbol("_ZN7Unigine6Render28setSSSSSTAACatmullResamplingEb");
-    private static final MemorySegment F804 = Native.symbol("_ZN7Unigine6Render27isSSSSSTAACatmullResamplingEv");
-    private static final MemorySegment F805 = Native.symbol("_ZN7Unigine6Render18setSSSSSTAASamplesEi");
-    private static final MemorySegment F806 = Native.symbol("_ZN7Unigine6Render18getSSSSSTAASamplesEv");
-    private static final MemorySegment F807 = Native.symbol("_ZN7Unigine6Render19setTranslucentColorERKNS_4Math4vec4E");
-    private static final MemorySegment F808 = Native.symbol("_ZN7Unigine6Render19getTranslucentColorEv");
-    private static final MemorySegment F809 = Native.symbol("_ZN7Unigine6Render25setCameraEffectsThresholdEf");
-    private static final MemorySegment F810 = Native.symbol("_ZN7Unigine6Render25getCameraEffectsThresholdEv");
-    private static final MemorySegment F811 = Native.symbol("_ZN7Unigine6Render33setCameraEffectsTemporalFilteringEb");
-    private static final MemorySegment F812 = Native.symbol("_ZN7Unigine6Render32isCameraEffectsTemporalFilteringEv");
-    private static final MemorySegment F813 = Native.symbol("_ZN7Unigine6Render55setCameraEffectsTemporalFilteringColorClampingIntensityEf");
-    private static final MemorySegment F814 = Native.symbol("_ZN7Unigine6Render55getCameraEffectsTemporalFilteringColorClampingIntensityEv");
-    private static final MemorySegment F815 = Native.symbol("_ZN7Unigine6Render52setCameraEffectsTemporalFilteringMinVelocityClampingEf");
-    private static final MemorySegment F816 = Native.symbol("_ZN7Unigine6Render52getCameraEffectsTemporalFilteringMinVelocityClampingEv");
-    private static final MemorySegment F817 = Native.symbol("_ZN7Unigine6Render52setCameraEffectsTemporalFilteringMaxVelocityClampingEf");
-    private static final MemorySegment F818 = Native.symbol("_ZN7Unigine6Render52getCameraEffectsTemporalFilteringMaxVelocityClampingEv");
-    private static final MemorySegment F819 = Native.symbol("_ZN7Unigine6Render12setDirtScaleEf");
-    private static final MemorySegment F820 = Native.symbol("_ZN7Unigine6Render12getDirtScaleEv");
-    private static final MemorySegment F821 = Native.symbol("_ZN7Unigine6Render18setDirtTextureNameEPKc");
-    private static final MemorySegment F822 = Native.symbol("_ZN7Unigine6Render18getDirtTextureNameEv");
-    private static final MemorySegment F823 = Native.symbol("_ZN7Unigine6Render22setMeteringMaskEnabledEb");
-    private static final MemorySegment F824 = Native.symbol("_ZN7Unigine6Render21isMeteringMaskEnabledEv");
-    private static final MemorySegment F825 = Native.symbol("_ZN7Unigine6Render26setMeteringMaskTexturePathEPKc");
-    private static final MemorySegment F826 = Native.symbol("_ZN7Unigine6Render26getMeteringMaskTexturePathEv");
-    private static final MemorySegment F827 = Native.symbol("_ZN7Unigine6Render22getMeteringMaskTextureEv");
-    private static final MemorySegment F828 = Native.symbol("_ZN7Unigine6Render13setCameraModeENS0_11CAMERA_MODEE");
-    private static final MemorySegment F829 = Native.symbol("_ZN7Unigine6Render13getCameraModeEv");
-    private static final MemorySegment F830 = Native.symbol("_ZN7Unigine6Render6setISOEf");
-    private static final MemorySegment F831 = Native.symbol("_ZN7Unigine6Render6getISOEv");
-    private static final MemorySegment F832 = Native.symbol("_ZN7Unigine6Render15setShutterSpeedEf");
-    private static final MemorySegment F833 = Native.symbol("_ZN7Unigine6Render15getShutterSpeedEv");
-    private static final MemorySegment F834 = Native.symbol("_ZN7Unigine6Render8setFStopEf");
-    private static final MemorySegment F835 = Native.symbol("_ZN7Unigine6Render8getFStopEv");
-    private static final MemorySegment F836 = Native.symbol("_ZN7Unigine6Render15setExposureModeENS0_13EXPOSURE_MODEE");
-    private static final MemorySegment F837 = Native.symbol("_ZN7Unigine6Render15getExposureModeEv");
-    private static final MemorySegment F838 = Native.symbol("_ZN7Unigine6Render11setExposureEf");
-    private static final MemorySegment F839 = Native.symbol("_ZN7Unigine6Render11getExposureEv");
-    private static final MemorySegment F840 = Native.symbol("_ZN7Unigine6Render21setExposureAdaptationEf");
-    private static final MemorySegment F841 = Native.symbol("_ZN7Unigine6Render21getExposureAdaptationEv");
-    private static final MemorySegment F842 = Native.symbol("_ZN7Unigine6Render23setExposureMinLuminanceEf");
-    private static final MemorySegment F843 = Native.symbol("_ZN7Unigine6Render23getExposureMinLuminanceEv");
-    private static final MemorySegment F844 = Native.symbol("_ZN7Unigine6Render23setExposureMaxLuminanceEf");
-    private static final MemorySegment F845 = Native.symbol("_ZN7Unigine6Render23getExposureMaxLuminanceEv");
-    private static final MemorySegment F846 = Native.symbol("_ZN7Unigine6Render19getAutoExposureRampEv");
-    private static final MemorySegment F847 = Native.symbol("_ZN7Unigine6Render21resetAutoExposureRampEv");
-    private static final MemorySegment F848 = Native.symbol("_ZN7Unigine6Render15setWhiteBalanceEb");
-    private static final MemorySegment F849 = Native.symbol("_ZN7Unigine6Render14isWhiteBalanceEv");
-    private static final MemorySegment F850 = Native.symbol("_ZN7Unigine6Render24setWhiteBalanceIntensityEf");
-    private static final MemorySegment F851 = Native.symbol("_ZN7Unigine6Render24getWhiteBalanceIntensityEv");
-    private static final MemorySegment F852 = Native.symbol("_ZN7Unigine6Render29setWhiteBalanceAdaptationTimeEf");
-    private static final MemorySegment F853 = Native.symbol("_ZN7Unigine6Render29getWhiteBalanceAdaptationTimeEv");
-    private static final MemorySegment F854 = Native.symbol("_ZN7Unigine6Render13setMotionBlurEb");
-    private static final MemorySegment F855 = Native.symbol("_ZN7Unigine6Render12isMotionBlurEv");
-    private static final MemorySegment F856 = Native.symbol("_ZN7Unigine6Render19setMotionBlurPresetEi");
-    private static final MemorySegment F857 = Native.symbol("_ZN7Unigine6Render19getMotionBlurPresetEv");
-    private static final MemorySegment F858 = Native.symbol("_ZN7Unigine6Render27getMotionBlurPresetNumNamesEv");
-    private static final MemorySegment F859 = Native.symbol("_ZN7Unigine6Render23getMotionBlurPresetNameEi");
-    private static final MemorySegment F860 = Native.symbol("_ZN7Unigine6Render27setMotionBlurCameraVelocityEb");
-    private static final MemorySegment F861 = Native.symbol("_ZN7Unigine6Render26isMotionBlurCameraVelocityEv");
-    private static final MemorySegment F862 = Native.symbol("_ZN7Unigine6Render26setMotionBlurVelocityScaleEf");
-    private static final MemorySegment F863 = Native.symbol("_ZN7Unigine6Render26getMotionBlurVelocityScaleEv");
-    private static final MemorySegment F864 = Native.symbol("_ZN7Unigine6Render24setMotionBlurMaxVelocityEf");
-    private static final MemorySegment F865 = Native.symbol("_ZN7Unigine6Render24getMotionBlurMaxVelocityEv");
-    private static final MemorySegment F866 = Native.symbol("_ZN7Unigine6Render27setMotionBlurNoiseIntensityEf");
-    private static final MemorySegment F867 = Native.symbol("_ZN7Unigine6Render27getMotionBlurNoiseIntensityEv");
-    private static final MemorySegment F868 = Native.symbol("_ZN7Unigine6Render21setMotionBlurNumStepsEi");
-    private static final MemorySegment F869 = Native.symbol("_ZN7Unigine6Render21getMotionBlurNumStepsEv");
-    private static final MemorySegment F870 = Native.symbol("_ZN7Unigine6Render32setMotionBlurVelocityBlurSamplesEi");
-    private static final MemorySegment F871 = Native.symbol("_ZN7Unigine6Render32getMotionBlurVelocityBlurSamplesEv");
-    private static final MemorySegment F872 = Native.symbol("_ZN7Unigine6Render31setMotionBlurVelocityBlurRadiusEf");
-    private static final MemorySegment F873 = Native.symbol("_ZN7Unigine6Render31getMotionBlurVelocityBlurRadiusEv");
-    private static final MemorySegment F874 = Native.symbol("_ZN7Unigine6Render31setMotionBlurDepthThresholdNearEf");
-    private static final MemorySegment F875 = Native.symbol("_ZN7Unigine6Render31getMotionBlurDepthThresholdNearEv");
-    private static final MemorySegment F876 = Native.symbol("_ZN7Unigine6Render30setMotionBlurDepthThresholdFarEf");
-    private static final MemorySegment F877 = Native.symbol("_ZN7Unigine6Render30getMotionBlurDepthThresholdFarEv");
-    private static final MemorySegment F878 = Native.symbol("_ZN7Unigine6Render6setDOFEb");
-    private static final MemorySegment F879 = Native.symbol("_ZN7Unigine6Render5isDOFEv");
-    private static final MemorySegment F880 = Native.symbol("_ZN7Unigine6Render12setDOFPresetEi");
-    private static final MemorySegment F881 = Native.symbol("_ZN7Unigine6Render12getDOFPresetEv");
-    private static final MemorySegment F882 = Native.symbol("_ZN7Unigine6Render20getDOFPresetNumNamesEv");
-    private static final MemorySegment F883 = Native.symbol("_ZN7Unigine6Render16getDOFPresetNameEi");
-    private static final MemorySegment F884 = Native.symbol("_ZN7Unigine6Render23setDOFIncreasedAccuracyEb");
-    private static final MemorySegment F885 = Native.symbol("_ZN7Unigine6Render22isDOFIncreasedAccuracyEv");
-    private static final MemorySegment F886 = Native.symbol("_ZN7Unigine6Render22setDOFFocusImprovementEb");
-    private static final MemorySegment F887 = Native.symbol("_ZN7Unigine6Render21isDOFFocusImprovementEv");
-    private static final MemorySegment F888 = Native.symbol("_ZN7Unigine6Render13setDOFQualityEi");
-    private static final MemorySegment F889 = Native.symbol("_ZN7Unigine6Render13getDOFQualityEv");
-    private static final MemorySegment F890 = Native.symbol("_ZN7Unigine6Render16setDOFResolutionEi");
-    private static final MemorySegment F891 = Native.symbol("_ZN7Unigine6Render16getDOFResolutionEv");
-    private static final MemorySegment F892 = Native.symbol("_ZN7Unigine6Render15setDOFBokehModeEi");
-    private static final MemorySegment F893 = Native.symbol("_ZN7Unigine6Render15getDOFBokehModeEv");
-    private static final MemorySegment F894 = Native.symbol("_ZN7Unigine6Render19setDOFFocalDistanceEf");
-    private static final MemorySegment F895 = Native.symbol("_ZN7Unigine6Render19getDOFFocalDistanceEv");
-    private static final MemorySegment F896 = Native.symbol("_ZN7Unigine6Render25setDOFChromaticAberrationEf");
-    private static final MemorySegment F897 = Native.symbol("_ZN7Unigine6Render25getDOFChromaticAberrationEv");
-    private static final MemorySegment F898 = Native.symbol("_ZN7Unigine6Render10setDOFBlurEf");
-    private static final MemorySegment F899 = Native.symbol("_ZN7Unigine6Render10getDOFBlurEv");
-    private static final MemorySegment F900 = Native.symbol("_ZN7Unigine6Render17setDOFFarDistanceEf");
-    private static final MemorySegment F901 = Native.symbol("_ZN7Unigine6Render17getDOFFarDistanceEv");
-    private static final MemorySegment F902 = Native.symbol("_ZN7Unigine6Render20setDOFFarFocalOffsetEf");
-    private static final MemorySegment F903 = Native.symbol("_ZN7Unigine6Render20getDOFFarFocalOffsetEv");
-    private static final MemorySegment F904 = Native.symbol("_ZN7Unigine6Render18setDOFNearDistanceEf");
-    private static final MemorySegment F905 = Native.symbol("_ZN7Unigine6Render18getDOFNearDistanceEv");
-    private static final MemorySegment F906 = Native.symbol("_ZN7Unigine6Render21setDOFNearFocalOffsetEf");
-    private static final MemorySegment F907 = Native.symbol("_ZN7Unigine6Render21getDOFNearFocalOffsetEv");
-    private static final MemorySegment F908 = Native.symbol("_ZN7Unigine6Render18setDOFSamplingModeENS0_17DOF_SAMPLING_MODEE");
-    private static final MemorySegment F909 = Native.symbol("_ZN7Unigine6Render18getDOFSamplingModeEv");
-    private static final MemorySegment F910 = Native.symbol("_ZN7Unigine6Render19setDOFJitterSamplesEi");
-    private static final MemorySegment F911 = Native.symbol("_ZN7Unigine6Render19getDOFJitterSamplesEv");
-    private static final MemorySegment F912 = Native.symbol("_ZN7Unigine6Render27setDOFMipmapByBlurIntensityEf");
-    private static final MemorySegment F913 = Native.symbol("_ZN7Unigine6Render27getDOFMipmapByBlurIntensityEv");
-    private static final MemorySegment F914 = Native.symbol("_ZN7Unigine6Render19setDOFTAAFrameCountEf");
-    private static final MemorySegment F915 = Native.symbol("_ZN7Unigine6Render19getDOFTAAFrameCountEv");
-    private static final MemorySegment F916 = Native.symbol("_ZN7Unigine6Render32setDOFTAAFramesVelocityThresholdEf");
-    private static final MemorySegment F917 = Native.symbol("_ZN7Unigine6Render32getDOFTAAFramesVelocityThresholdEv");
-    private static final MemorySegment F918 = Native.symbol("_ZN7Unigine6Render8setBloomEb");
-    private static final MemorySegment F919 = Native.symbol("_ZN7Unigine6Render7isBloomEv");
-    private static final MemorySegment F920 = Native.symbol("_ZN7Unigine6Render18setBloomResolutionEi");
-    private static final MemorySegment F921 = Native.symbol("_ZN7Unigine6Render18getBloomResolutionEv");
-    private static final MemorySegment F922 = Native.symbol("_ZN7Unigine6Render14setBloomPassesEi");
-    private static final MemorySegment F923 = Native.symbol("_ZN7Unigine6Render14getBloomPassesEv");
-    private static final MemorySegment F924 = Native.symbol("_ZN7Unigine6Render13setBloomScaleEf");
-    private static final MemorySegment F925 = Native.symbol("_ZN7Unigine6Render13getBloomScaleEv");
-    private static final MemorySegment F926 = Native.symbol("_ZN7Unigine6Render13setBloomPowerEf");
-    private static final MemorySegment F927 = Native.symbol("_ZN7Unigine6Render13getBloomPowerEv");
-    private static final MemorySegment F928 = Native.symbol("_ZN7Unigine6Render18setLocalTonemapperEb");
-    private static final MemorySegment F929 = Native.symbol("_ZN7Unigine6Render17isLocalTonemapperEv");
-    private static final MemorySegment F930 = Native.symbol("_ZN7Unigine6Render23setLocalTonemapperDebugEb");
-    private static final MemorySegment F931 = Native.symbol("_ZN7Unigine6Render22isLocalTonemapperDebugEv");
-    private static final MemorySegment F932 = Native.symbol("_ZN7Unigine6Render32setLocalTonemapperBlurResolutionEi");
-    private static final MemorySegment F933 = Native.symbol("_ZN7Unigine6Render32getLocalTonemapperBlurResolutionEv");
-    private static final MemorySegment F934 = Native.symbol("_ZN7Unigine6Render29setLocalTonemapperBlurUpscaleEb");
-    private static final MemorySegment F935 = Native.symbol("_ZN7Unigine6Render28isLocalTonemapperBlurUpscaleEv");
-    private static final MemorySegment F936 = Native.symbol("_ZN7Unigine6Render39setLocalTonemapperBlurUpscaleKernelSizeEi");
-    private static final MemorySegment F937 = Native.symbol("_ZN7Unigine6Render39getLocalTonemapperBlurUpscaleKernelSizeEv");
-    private static final MemorySegment F938 = Native.symbol("_ZN7Unigine6Render35setLocalTonemapperNumBlurIterationsEi");
-    private static final MemorySegment F939 = Native.symbol("_ZN7Unigine6Render35getLocalTonemapperNumBlurIterationsEv");
-    private static final MemorySegment F940 = Native.symbol("_ZN7Unigine6Render38setLocalTonemapperTonemappingIntensityEf");
-    private static final MemorySegment F941 = Native.symbol("_ZN7Unigine6Render38getLocalTonemapperTonemappingIntensityEv");
-    private static final MemorySegment F942 = Native.symbol("_ZN7Unigine6Render35setLocalTonemapperEffectOnDarkAreasEf");
-    private static final MemorySegment F943 = Native.symbol("_ZN7Unigine6Render35getLocalTonemapperEffectOnDarkAreasEv");
-    private static final MemorySegment F944 = Native.symbol("_ZN7Unigine6Render40setLocalTonemapperEffectOnDarkAreasGammaEf");
-    private static final MemorySegment F945 = Native.symbol("_ZN7Unigine6Render40getLocalTonemapperEffectOnDarkAreasGammaEv");
-    private static final MemorySegment F946 = Native.symbol("_ZN7Unigine6Render34setLocalTonemapperTargetMiddleGrayEf");
-    private static final MemorySegment F947 = Native.symbol("_ZN7Unigine6Render34getLocalTonemapperTargetMiddleGrayEv");
-    private static final MemorySegment F948 = Native.symbol("_ZN7Unigine6Render38setLocalTonemapperLumaBlurredIntensityEf");
-    private static final MemorySegment F949 = Native.symbol("_ZN7Unigine6Render38getLocalTonemapperLumaBlurredIntensityEv");
-    private static final MemorySegment F950 = Native.symbol("_ZN7Unigine6Render40setLocalTonemapperDepthDifferenceEnabledEb");
-    private static final MemorySegment F951 = Native.symbol("_ZN7Unigine6Render39isLocalTonemapperDepthDifferenceEnabledEv");
-    private static final MemorySegment F952 = Native.symbol("_ZN7Unigine6Render32setLocalTonemapperDepthThresholdEf");
-    private static final MemorySegment F953 = Native.symbol("_ZN7Unigine6Render32getLocalTonemapperDepthThresholdEv");
-    private static final MemorySegment F954 = Native.symbol("_ZN7Unigine6Render40setLocalTonemapperColorDifferenceEnabledEb");
-    private static final MemorySegment F955 = Native.symbol("_ZN7Unigine6Render39isLocalTonemapperColorDifferenceEnabledEv");
-    private static final MemorySegment F956 = Native.symbol("_ZN7Unigine6Render42setLocalTonemapperColorDifferenceThresholdEf");
-    private static final MemorySegment F957 = Native.symbol("_ZN7Unigine6Render42getLocalTonemapperColorDifferenceThresholdEv");
-    private static final MemorySegment F958 = Native.symbol("_ZN7Unigine6Render35setLocalTonemapperUseDetailContrastEb");
-    private static final MemorySegment F959 = Native.symbol("_ZN7Unigine6Render34isLocalTonemapperUseDetailContrastEv");
-    private static final MemorySegment F960 = Native.symbol("_ZN7Unigine6Render41setLocalTonemapperDetailContrastIntensityEf");
-    private static final MemorySegment F961 = Native.symbol("_ZN7Unigine6Render41getLocalTonemapperDetailContrastIntensityEv");
-    private static final MemorySegment F962 = Native.symbol("_ZN7Unigine6Render38setLocalTonemapperDetailContrastRadiusEi");
-    private static final MemorySegment F963 = Native.symbol("_ZN7Unigine6Render38getLocalTonemapperDetailContrastRadiusEv");
-    private static final MemorySegment F964 = Native.symbol("_ZN7Unigine6Render13setTonemapperEb");
-    private static final MemorySegment F965 = Native.symbol("_ZN7Unigine6Render12isTonemapperEv");
-    private static final MemorySegment F966 = Native.symbol("_ZN7Unigine6Render17setTonemapperModeENS0_10TONEMAPPERE");
-    private static final MemorySegment F967 = Native.symbol("_ZN7Unigine6Render17getTonemapperModeEv");
-    private static final MemorySegment F968 = Native.symbol("_ZN7Unigine6Render22setFilmicShoulderScaleEf");
-    private static final MemorySegment F969 = Native.symbol("_ZN7Unigine6Render22getFilmicShoulderScaleEv");
-    private static final MemorySegment F970 = Native.symbol("_ZN7Unigine6Render20setFilmicLinearScaleEf");
-    private static final MemorySegment F971 = Native.symbol("_ZN7Unigine6Render20getFilmicLinearScaleEv");
-    private static final MemorySegment F972 = Native.symbol("_ZN7Unigine6Render20setFilmicLinearAngleEf");
-    private static final MemorySegment F973 = Native.symbol("_ZN7Unigine6Render20getFilmicLinearAngleEv");
-    private static final MemorySegment F974 = Native.symbol("_ZN7Unigine6Render17setFilmicToeScaleEf");
-    private static final MemorySegment F975 = Native.symbol("_ZN7Unigine6Render17getFilmicToeScaleEv");
-    private static final MemorySegment F976 = Native.symbol("_ZN7Unigine6Render21setFilmicToeNumeratorEf");
-    private static final MemorySegment F977 = Native.symbol("_ZN7Unigine6Render21getFilmicToeNumeratorEv");
-    private static final MemorySegment F978 = Native.symbol("_ZN7Unigine6Render23setFilmicToeDenominatorEf");
-    private static final MemorySegment F979 = Native.symbol("_ZN7Unigine6Render23getFilmicToeDenominatorEv");
-    private static final MemorySegment F980 = Native.symbol("_ZN7Unigine6Render19setFilmicWhiteLevelEf");
-    private static final MemorySegment F981 = Native.symbol("_ZN7Unigine6Render19getFilmicWhiteLevelEv");
-    private static final MemorySegment F982 = Native.symbol("_ZN7Unigine6Render27setFilmicSaturationRecoveryEf");
-    private static final MemorySegment F983 = Native.symbol("_ZN7Unigine6Render27getFilmicSaturationRecoveryEv");
-    private static final MemorySegment F984 = Native.symbol("_ZN7Unigine6Render23setReinhardContributionEf");
-    private static final MemorySegment F985 = Native.symbol("_ZN7Unigine6Render23getReinhardContributionEv");
-    private static final MemorySegment F986 = Native.symbol("_ZN7Unigine6Render32setReinhardLumaBasedContributionEf");
-    private static final MemorySegment F987 = Native.symbol("_ZN7Unigine6Render32getReinhardLumaBasedContributionEv");
-    private static final MemorySegment F988 = Native.symbol("_ZN7Unigine6Render22setACESWithReinhardMixEf");
-    private static final MemorySegment F989 = Native.symbol("_ZN7Unigine6Render22getACESWithReinhardMixEv");
-    private static final MemorySegment F990 = Native.symbol("_ZN7Unigine6Render16setACESWhiteClipEf");
-    private static final MemorySegment F991 = Native.symbol("_ZN7Unigine6Render16getACESWhiteClipEv");
-    private static final MemorySegment F992 = Native.symbol("_ZN7Unigine6Render10setACESToeEf");
-    private static final MemorySegment F993 = Native.symbol("_ZN7Unigine6Render10getACESToeEv");
-    private static final MemorySegment F994 = Native.symbol("_ZN7Unigine6Render20setACESShoulderAngleEf");
-    private static final MemorySegment F995 = Native.symbol("_ZN7Unigine6Render20getACESShoulderAngleEv");
-    private static final MemorySegment F996 = Native.symbol("_ZN7Unigine6Render23setACESShoulderStrengthEf");
-    private static final MemorySegment F997 = Native.symbol("_ZN7Unigine6Render23getACESShoulderStrengthEv");
-    private static final MemorySegment F998 = Native.symbol("_ZN7Unigine6Render21setACESShoulderLengthEf");
-    private static final MemorySegment F999 = Native.symbol("_ZN7Unigine6Render21getACESShoulderLengthEv");
-    private static final MemorySegment F1000 = Native.symbol("_ZN7Unigine6Render28setACESWithReinhardWhiteClipEf");
-    private static final MemorySegment F1001 = Native.symbol("_ZN7Unigine6Render28getACESWithReinhardWhiteClipEv");
-    private static final MemorySegment F1002 = Native.symbol("_ZN7Unigine6Render22setACESWithReinhardToeEf");
-    private static final MemorySegment F1003 = Native.symbol("_ZN7Unigine6Render22getACESWithReinhardToeEv");
-    private static final MemorySegment F1004 = Native.symbol("_ZN7Unigine6Render32setACESWithReinhardShoulderAngleEf");
-    private static final MemorySegment F1005 = Native.symbol("_ZN7Unigine6Render32getACESWithReinhardShoulderAngleEv");
-    private static final MemorySegment F1006 = Native.symbol("_ZN7Unigine6Render35setACESWithReinhardShoulderStrengthEf");
-    private static final MemorySegment F1007 = Native.symbol("_ZN7Unigine6Render35getACESWithReinhardShoulderStrengthEv");
-    private static final MemorySegment F1008 = Native.symbol("_ZN7Unigine6Render33setACESWithReinhardShoulderLengthEf");
-    private static final MemorySegment F1009 = Native.symbol("_ZN7Unigine6Render33getACESWithReinhardShoulderLengthEv");
-    private static final MemorySegment F1010 = Native.symbol("_ZN7Unigine6Render22setChromaticAberrationEb");
-    private static final MemorySegment F1011 = Native.symbol("_ZN7Unigine6Render21isChromaticAberrationEv");
-    private static final MemorySegment F1012 = Native.symbol("_ZN7Unigine6Render31setChromaticAberrationIntensityEf");
-    private static final MemorySegment F1013 = Native.symbol("_ZN7Unigine6Render31getChromaticAberrationIntensityEv");
-    private static final MemorySegment F1014 = Native.symbol("_ZN7Unigine6Render36setChromaticAberrationNoiseIntensityEf");
-    private static final MemorySegment F1015 = Native.symbol("_ZN7Unigine6Render36getChromaticAberrationNoiseIntensityEv");
-    private static final MemorySegment F1016 = Native.symbol("_ZN7Unigine6Render29setChromaticAberrationSamplesEi");
-    private static final MemorySegment F1017 = Native.symbol("_ZN7Unigine6Render29getChromaticAberrationSamplesEv");
-    private static final MemorySegment F1018 = Native.symbol("_ZN7Unigine6Render8setNoiseEb");
-    private static final MemorySegment F1019 = Native.symbol("_ZN7Unigine6Render7isNoiseEv");
-    private static final MemorySegment F1020 = Native.symbol("_ZN7Unigine6Render17setNoiseIntensityEf");
-    private static final MemorySegment F1021 = Native.symbol("_ZN7Unigine6Render17getNoiseIntensityEv");
-    private static final MemorySegment F1022 = Native.symbol("_ZN7Unigine6Render15setVignetteMaskEb");
-    private static final MemorySegment F1023 = Native.symbol("_ZN7Unigine6Render14isVignetteMaskEv");
-    private static final MemorySegment F1024 = Native.symbol("_ZN7Unigine6Render24setVignetteMaskIntensityEf");
-    private static final MemorySegment F1025 = Native.symbol("_ZN7Unigine6Render24getVignetteMaskIntensityEv");
-    private static final MemorySegment F1026 = Native.symbol("_ZN7Unigine6Render20setVignetteMaskPowerEf");
-    private static final MemorySegment F1027 = Native.symbol("_ZN7Unigine6Render20getVignetteMaskPowerEv");
-    private static final MemorySegment F1028 = Native.symbol("_ZN7Unigine6Render26setVignetteMaskTexturePathEPKc");
-    private static final MemorySegment F1029 = Native.symbol("_ZN7Unigine6Render26getVignetteMaskTexturePathEv");
-    private static final MemorySegment F1030 = Native.symbol("_ZN7Unigine6Render8setCrossEb");
-    private static final MemorySegment F1031 = Native.symbol("_ZN7Unigine6Render7isCrossEv");
-    private static final MemorySegment F1032 = Native.symbol("_ZN7Unigine6Render14setCrossShaftsEi");
-    private static final MemorySegment F1033 = Native.symbol("_ZN7Unigine6Render14getCrossShaftsEv");
-    private static final MemorySegment F1034 = Native.symbol("_ZN7Unigine6Render14setCrossLengthEf");
-    private static final MemorySegment F1035 = Native.symbol("_ZN7Unigine6Render14getCrossLengthEv");
-    private static final MemorySegment F1036 = Native.symbol("_ZN7Unigine6Render13setCrossScaleEf");
-    private static final MemorySegment F1037 = Native.symbol("_ZN7Unigine6Render13getCrossScaleEv");
-    private static final MemorySegment F1038 = Native.symbol("_ZN7Unigine6Render13setCrossAngleEf");
-    private static final MemorySegment F1039 = Native.symbol("_ZN7Unigine6Render13getCrossAngleEv");
-    private static final MemorySegment F1040 = Native.symbol("_ZN7Unigine6Render17setCrossThresholdEf");
-    private static final MemorySegment F1041 = Native.symbol("_ZN7Unigine6Render17getCrossThresholdEv");
-    private static final MemorySegment F1042 = Native.symbol("_ZN7Unigine6Render13setCrossColorERKNS_4Math4vec4E");
-    private static final MemorySegment F1043 = Native.symbol("_ZN7Unigine6Render13getCrossColorEv");
-    private static final MemorySegment F1044 = Native.symbol("_ZN7Unigine6Render7setLensEb");
-    private static final MemorySegment F1045 = Native.symbol("_ZN7Unigine6Render6isLensEv");
-    private static final MemorySegment F1046 = Native.symbol("_ZN7Unigine6Render12setLensScaleEf");
-    private static final MemorySegment F1047 = Native.symbol("_ZN7Unigine6Render12getLensScaleEv");
-    private static final MemorySegment F1048 = Native.symbol("_ZN7Unigine6Render13setLensLengthEf");
-    private static final MemorySegment F1049 = Native.symbol("_ZN7Unigine6Render13getLensLengthEv");
-    private static final MemorySegment F1050 = Native.symbol("_ZN7Unigine6Render13setLensRadiusEf");
-    private static final MemorySegment F1051 = Native.symbol("_ZN7Unigine6Render13getLensRadiusEv");
-    private static final MemorySegment F1052 = Native.symbol("_ZN7Unigine6Render16setLensThresholdEf");
-    private static final MemorySegment F1053 = Native.symbol("_ZN7Unigine6Render16getLensThresholdEv");
-    private static final MemorySegment F1054 = Native.symbol("_ZN7Unigine6Render12setLensColorERKNS_4Math4vec4E");
-    private static final MemorySegment F1055 = Native.symbol("_ZN7Unigine6Render12getLensColorEv");
-    private static final MemorySegment F1056 = Native.symbol("_ZN7Unigine6Render17setLensDispersionERKNS_4Math4vec3E");
-    private static final MemorySegment F1057 = Native.symbol("_ZN7Unigine6Render17getLensDispersionEv");
-    private static final MemorySegment F1058 = Native.symbol("_ZN7Unigine6Render17setWireframeColorERKNS_4Math4vec4E");
-    private static final MemorySegment F1059 = Native.symbol("_ZN7Unigine6Render17getWireframeColorEv");
-    private static final MemorySegment F1060 = Native.symbol("_ZN7Unigine6Render18setBackgroundColorERKNS_4Math4vec4E");
-    private static final MemorySegment F1061 = Native.symbol("_ZN7Unigine6Render18getBackgroundColorEv");
-    private static final MemorySegment F1062 = Native.symbol("_ZN7Unigine6Render12setFadeColorERKNS_4Math4vec4E");
-    private static final MemorySegment F1063 = Native.symbol("_ZN7Unigine6Render12getFadeColorEv");
-    private static final MemorySegment F1064 = Native.symbol("_ZN7Unigine6Render24setWireframeAntialiasingEb");
-    private static final MemorySegment F1065 = Native.symbol("_ZN7Unigine6Render23isWireframeAntialiasingEv");
-    private static final MemorySegment F1066 = Native.symbol("_ZN7Unigine6Render23setFfpAntialiasingLinesEb");
-    private static final MemorySegment F1067 = Native.symbol("_ZN7Unigine6Render22isFfpAntialiasingLinesEv");
-    private static final MemorySegment F1068 = Native.symbol("_ZN7Unigine6Render28setColorCorrectionBrightnessEf");
-    private static final MemorySegment F1069 = Native.symbol("_ZN7Unigine6Render28getColorCorrectionBrightnessEv");
-    private static final MemorySegment F1070 = Native.symbol("_ZN7Unigine6Render26setColorCorrectionContrastEf");
-    private static final MemorySegment F1071 = Native.symbol("_ZN7Unigine6Render26getColorCorrectionContrastEv");
-    private static final MemorySegment F1072 = Native.symbol("_ZN7Unigine6Render23setColorCorrectionGammaEf");
-    private static final MemorySegment F1073 = Native.symbol("_ZN7Unigine6Render23getColorCorrectionGammaEv");
-    private static final MemorySegment F1074 = Native.symbol("_ZN7Unigine6Render23setColorCorrectionWhiteERKNS_4Math4vec4E");
-    private static final MemorySegment F1075 = Native.symbol("_ZN7Unigine6Render23getColorCorrectionWhiteEv");
-    private static final MemorySegment F1076 = Native.symbol("_ZN7Unigine6Render26setColorCorrectionLUTImageERKNS_3PtrINS_5ImageEEE");
-    private static final MemorySegment F1077 = Native.symbol("_ZN7Unigine6Render26getColorCorrectionLUTImageERNS_3PtrINS_5ImageEEE");
-    private static final MemorySegment F1078 = Native.symbol("_ZN7Unigine6Render25setColorCorrectionLUTPathEPKc");
-    private static final MemorySegment F1079 = Native.symbol("_ZN7Unigine6Render25getColorCorrectionLUTPathEv");
-    private static final MemorySegment F1080 = Native.symbol("_ZN7Unigine6Render36setColorCorrectionPreserveSaturationEb");
-    private static final MemorySegment F1081 = Native.symbol("_ZN7Unigine6Render35isColorCorrectionPreserveSaturationEv");
-    private static final MemorySegment F1082 = Native.symbol("_ZN7Unigine6Render26setColorCorrectionByCurvesEb");
-    private static final MemorySegment F1083 = Native.symbol("_ZN7Unigine6Render25isColorCorrectionByCurvesEv");
-    private static final MemorySegment F1084 = Native.symbol("_ZN7Unigine6Render36setColorCorrectionSaturationPerColorEb");
-    private static final MemorySegment F1085 = Native.symbol("_ZN7Unigine6Render35isColorCorrectionSaturationPerColorEv");
-    private static final MemorySegment F1086 = Native.symbol("_ZN7Unigine6Render29setColorCorrectionHuePerColorEb");
-    private static final MemorySegment F1087 = Native.symbol("_ZN7Unigine6Render28isColorCorrectionHuePerColorEv");
-    private static final MemorySegment F1088 = Native.symbol("_ZN7Unigine6Render16setMultithreadedEb");
-    private static final MemorySegment F1089 = Native.symbol("_ZN7Unigine6Render15isMultithreadedEv");
-    private static final MemorySegment F1090 = Native.symbol("_ZN7Unigine6Render22getColorCorrectionRampEv");
-    private static final MemorySegment F1091 = Native.symbol("_ZN7Unigine6Render24resetColorCorrectionRampEv");
-    private static final MemorySegment F1092 = Native.symbol("_ZN7Unigine6Render34resetColorCorrectionSaturationRampEv");
-    private static final MemorySegment F1093 = Native.symbol("_ZN7Unigine6Render33setColorCorrectionSaturationIndexEif");
-    private static final MemorySegment F1094 = Native.symbol("_ZN7Unigine6Render33getColorCorrectionSaturationIndexEi");
-    private static final MemorySegment F1095 = Native.symbol("_ZN7Unigine6Render31setColorCorrectionHueShiftIndexEif");
-    private static final MemorySegment F1096 = Native.symbol("_ZN7Unigine6Render31getColorCorrectionHueShiftIndexEi");
-    private static final MemorySegment F1097 = Native.symbol("_ZN7Unigine6Render14setEnvironmentEb");
-    private static final MemorySegment F1098 = Native.symbol("_ZN7Unigine6Render13isEnvironmentEv");
-    private static final MemorySegment F1099 = Native.symbol("_ZN7Unigine6Render25setEnvironmentDitherScaleEf");
-    private static final MemorySegment F1100 = Native.symbol("_ZN7Unigine6Render25getEnvironmentDitherScaleEv");
-    private static final MemorySegment F1101 = Native.symbol("_ZN7Unigine6Render29setEnvironmentHazeDitherScaleEf");
-    private static final MemorySegment F1102 = Native.symbol("_ZN7Unigine6Render29getEnvironmentHazeDitherScaleEv");
-    private static final MemorySegment F1103 = Native.symbol("_ZN7Unigine6Render24setEnvironmentHemisphereEb");
-    private static final MemorySegment F1104 = Native.symbol("_ZN7Unigine6Render23isEnvironmentHemisphereEv");
-    private static final MemorySegment F1105 = Native.symbol("_ZN7Unigine6Render22setEnvironmentHazeModeEi");
-    private static final MemorySegment F1106 = Native.symbol("_ZN7Unigine6Render22getEnvironmentHazeModeEv");
-    private static final MemorySegment F1107 = Native.symbol("_ZN7Unigine6Render26setEnvironmentHazeGradientEi");
-    private static final MemorySegment F1108 = Native.symbol("_ZN7Unigine6Render26getEnvironmentHazeGradientEv");
-    private static final MemorySegment F1109 = Native.symbol("_ZN7Unigine6Render28setEnvironmentHazeResolutionEi");
-    private static final MemorySegment F1110 = Native.symbol("_ZN7Unigine6Render28getEnvironmentHazeResolutionEv");
-    private static final MemorySegment F1111 = Native.symbol("_ZN7Unigine6Render47setEnvironmentHazeScreenSpaceGlobalIlluminationEb");
-    private static final MemorySegment F1112 = Native.symbol("_ZN7Unigine6Render46isEnvironmentHazeScreenSpaceGlobalIlluminationEv");
-    private static final MemorySegment F1113 = Native.symbol("_ZN7Unigine6Render58setEnvironmentHazeScreenSpaceGlobalIlluminationDistanceMinEf");
-    private static final MemorySegment F1114 = Native.symbol("_ZN7Unigine6Render58getEnvironmentHazeScreenSpaceGlobalIlluminationDistanceMinEv");
-    private static final MemorySegment F1115 = Native.symbol("_ZN7Unigine6Render58setEnvironmentHazeScreenSpaceGlobalIlluminationDistanceMaxEf");
-    private static final MemorySegment F1116 = Native.symbol("_ZN7Unigine6Render58getEnvironmentHazeScreenSpaceGlobalIlluminationDistanceMaxEv");
-    private static final MemorySegment F1117 = Native.symbol("_ZN7Unigine6Render32setEnvironmentHazeTemporalFilterEb");
-    private static final MemorySegment F1118 = Native.symbol("_ZN7Unigine6Render31isEnvironmentHazeTemporalFilterEv");
-    private static final MemorySegment F1119 = Native.symbol("_ZN7Unigine6Render39setEnvironmentHazeColorizationThresholdEf");
-    private static final MemorySegment F1120 = Native.symbol("_ZN7Unigine6Render39getEnvironmentHazeColorizationThresholdEv");
-    private static final MemorySegment F1121 = Native.symbol("_ZN7Unigine6Render39setEnvironmentHazeColorizationIntensityEf");
-    private static final MemorySegment F1122 = Native.symbol("_ZN7Unigine6Render39getEnvironmentHazeColorizationIntensityEv");
-    private static final MemorySegment F1123 = Native.symbol("_ZN7Unigine6Render30setEnvironmentCubemapBlendModeEi");
-    private static final MemorySegment F1124 = Native.symbol("_ZN7Unigine6Render30getEnvironmentCubemapBlendModeEv");
-    private static final MemorySegment F1125 = Native.symbol("_ZN7Unigine6Render31setEnvironmentGGXMipmapsQualityENS0_19GGX_MIPMAPS_QUALITYE");
-    private static final MemorySegment F1126 = Native.symbol("_ZN7Unigine6Render31getEnvironmentGGXMipmapsQualityEv");
-    private static final MemorySegment F1127 = Native.symbol("_ZN7Unigine6Render30setScreenSpaceShadowShaftsModeEi");
-    private static final MemorySegment F1128 = Native.symbol("_ZN7Unigine6Render30getScreenSpaceShadowShaftsModeEv");
-    private static final MemorySegment F1129 = Native.symbol("_ZN7Unigine6Render36setScreenSpaceShadowShaftsResolutionEi");
-    private static final MemorySegment F1130 = Native.symbol("_ZN7Unigine6Render36getScreenSpaceShadowShaftsResolutionEv");
-    private static final MemorySegment F1131 = Native.symbol("_ZN7Unigine6Render33setScreenSpaceShadowShaftsQualityEi");
-    private static final MemorySegment F1132 = Native.symbol("_ZN7Unigine6Render33getScreenSpaceShadowShaftsQualityEv");
-    private static final MemorySegment F1133 = Native.symbol("_ZN7Unigine6Render32setScreenSpaceShadowShaftsLengthEf");
-    private static final MemorySegment F1134 = Native.symbol("_ZN7Unigine6Render32getScreenSpaceShadowShaftsLengthEv");
-    private static final MemorySegment F1135 = Native.symbol("_ZN7Unigine6Render20getEnvironmentPresetEi");
-    private static final MemorySegment F1136 = Native.symbol("_ZN7Unigine6Render23getEnvironmentHazeColorEv");
-    private static final MemorySegment F1137 = Native.symbol("_ZN7Unigine6Render29getEnvironmentHazeMaxDistanceEv");
-    private static final MemorySegment F1138 = Native.symbol("_ZN7Unigine6Render25getEnvironmentHazeDensityEv");
-    private static final MemorySegment F1139 = Native.symbol("_ZN7Unigine6Render37getEnvironmentHazePhysicalStartHeightEv");
-    private static final MemorySegment F1140 = Native.symbol("_ZN7Unigine6Render48getEnvironmentHazePhysicalHalfVisibilityDistanceEv");
-    private static final MemorySegment F1141 = Native.symbol("_ZN7Unigine6Render43getEnvironmentHazePhysicalHalfFalloffHeightEv");
-    private static final MemorySegment F1142 = Native.symbol("_ZN7Unigine6Render47getEnvironmentHazePhysicalAmbientLightIntensityEv");
-    private static final MemorySegment F1143 = Native.symbol("_ZN7Unigine6Render48getEnvironmentHazePhysicalAmbientColorSaturationEv");
-    private static final MemorySegment F1144 = Native.symbol("_ZN7Unigine6Render43getEnvironmentHazePhysicalSunLightIntensityEv");
-    private static final MemorySegment F1145 = Native.symbol("_ZN7Unigine6Render44getEnvironmentHazePhysicalSunColorSaturationEv");
-    private static final MemorySegment F1146 = Native.symbol("_ZN7Unigine6Render40getEnvironmentHazeScatteringMieIntensityEv");
-    private static final MemorySegment F1147 = Native.symbol("_ZN7Unigine6Render49getEnvironmentHazeScatteringMieFrontSideIntensityEv");
-    private static final MemorySegment F1148 = Native.symbol("_ZN7Unigine6Render43getEnvironmentHazeScatteringMieFresnelPowerEv");
-    private static final MemorySegment F1149 = Native.symbol("_ZN7Unigine6Render30getEnvironmentAmbientIntensityEv");
-    private static final MemorySegment F1150 = Native.symbol("_ZN7Unigine6Render33getEnvironmentReflectionIntensityEv");
-    private static final MemorySegment F1151 = Native.symbol("_ZN7Unigine6Render26getEnvironmentSkyIntensityEv");
-    private static final MemorySegment F1152 = Native.symbol("_ZN7Unigine6Render28getEnvironmentSunAngularSizeEv");
-    private static final MemorySegment F1153 = Native.symbol("_ZN7Unigine6Render29getEnvironmentMoonAngularSizeEv");
-    private static final MemorySegment F1154 = Native.symbol("_ZN7Unigine6Render14setSkyRotationERKNS_4Math4quatE");
-    private static final MemorySegment F1155 = Native.symbol("_ZN7Unigine6Render14getSkyRotationEv");
-    private static final MemorySegment F1156 = Native.symbol("_ZN7Unigine6Render12setSkyOffsetEf");
-    private static final MemorySegment F1157 = Native.symbol("_ZN7Unigine6Render12getSkyOffsetEv");
-    private static final MemorySegment F1158 = Native.symbol("_ZN7Unigine6Render19setOcclusionQueriesEb");
-    private static final MemorySegment F1159 = Native.symbol("_ZN7Unigine6Render18isOcclusionQueriesEv");
-    private static final MemorySegment F1160 = Native.symbol("_ZN7Unigine6Render28setOcclusionQueriesNumFramesEi");
-    private static final MemorySegment F1161 = Native.symbol("_ZN7Unigine6Render28getOcclusionQueriesNumFramesEv");
-    private static final MemorySegment F1162 = Native.symbol("_ZN7Unigine6Render12setOccludersEb");
-    private static final MemorySegment F1163 = Native.symbol("_ZN7Unigine6Render11isOccludersEv");
-    private static final MemorySegment F1164 = Native.symbol("_ZN7Unigine6Render22setOccludersResolutionERKNS_4Math4vec2E");
-    private static final MemorySegment F1165 = Native.symbol("_ZN7Unigine6Render22getOccludersResolutionEv");
-    private static final MemorySegment F1166 = Native.symbol("_ZN7Unigine6Render19setOccludersShadowsEb");
-    private static final MemorySegment F1167 = Native.symbol("_ZN7Unigine6Render18isOccludersShadowsEv");
-    private static final MemorySegment F1168 = Native.symbol("_ZN7Unigine6Render29setOccludersShadowsResolutionERKNS_4Math4vec2E");
-    private static final MemorySegment F1169 = Native.symbol("_ZN7Unigine6Render29getOccludersShadowsResolutionEv");
-    private static final MemorySegment F1170 = Native.symbol("_ZN7Unigine6Render16setLightsEnabledEb");
-    private static final MemorySegment F1171 = Native.symbol("_ZN7Unigine6Render15isLightsEnabledEv");
-    private static final MemorySegment F1172 = Native.symbol("_ZN7Unigine6Render30setLightsForwardPerObjectWorldEi");
-    private static final MemorySegment F1173 = Native.symbol("_ZN7Unigine6Render30getLightsForwardPerObjectWorldEv");
-    private static final MemorySegment F1174 = Native.symbol("_ZN7Unigine6Render29setLightsForwardPerObjectOmniEi");
-    private static final MemorySegment F1175 = Native.symbol("_ZN7Unigine6Render29getLightsForwardPerObjectOmniEv");
-    private static final MemorySegment F1176 = Native.symbol("_ZN7Unigine6Render29setLightsForwardPerObjectProjEi");
-    private static final MemorySegment F1177 = Native.symbol("_ZN7Unigine6Render29getLightsForwardPerObjectProjEv");
-    private static final MemorySegment F1178 = Native.symbol("_ZN7Unigine6Render28setLightsForwardPerObjectEnvEi");
-    private static final MemorySegment F1179 = Native.symbol("_ZN7Unigine6Render28getLightsForwardPerObjectEnvEv");
-    private static final MemorySegment F1180 = Native.symbol("_ZN7Unigine6Render31setLightsForwardPerObjectPlanarEi");
-    private static final MemorySegment F1181 = Native.symbol("_ZN7Unigine6Render31getLightsForwardPerObjectPlanarEv");
-    private static final MemorySegment F1182 = Native.symbol("_ZN7Unigine6Render30setLightsForwardPerObjectVoxelEi");
-    private static final MemorySegment F1183 = Native.symbol("_ZN7Unigine6Render30getLightsForwardPerObjectVoxelEv");
-    private static final MemorySegment F1184 = Native.symbol("_ZN7Unigine6Render19setLightsLensFlaresEb");
-    private static final MemorySegment F1185 = Native.symbol("_ZN7Unigine6Render18isLightsLensFlaresEv");
-    private static final MemorySegment F1186 = Native.symbol("_ZN7Unigine6Render20setLightsDitherScaleEf");
-    private static final MemorySegment F1187 = Native.symbol("_ZN7Unigine6Render20getLightsDitherScaleEv");
-    private static final MemorySegment F1188 = Native.symbol("_ZN7Unigine6Render28setDirectLightingInterleavedEb");
-    private static final MemorySegment F1189 = Native.symbol("_ZN7Unigine6Render27isDirectLightingInterleavedEv");
-    private static final MemorySegment F1190 = Native.symbol("_ZN7Unigine6Render45setDirectLightingInterleavedCatmullResamplingEb");
-    private static final MemorySegment F1191 = Native.symbol("_ZN7Unigine6Render44isDirectLightingInterleavedCatmullResamplingEv");
-    private static final MemorySegment F1192 = Native.symbol("_ZN7Unigine6Render41setDirectLightingInterleavedColorClampingEi");
-    private static final MemorySegment F1193 = Native.symbol("_ZN7Unigine6Render41getDirectLightingInterleavedColorClampingEv");
-    private static final MemorySegment F1194 = Native.symbol("_ZN7Unigine6Render35setDirectLightingInterleavedSamplesEi");
-    private static final MemorySegment F1195 = Native.symbol("_ZN7Unigine6Render35getDirectLightingInterleavedSamplesEv");
-    private static final MemorySegment F1196 = Native.symbol("_ZN7Unigine6Render30setIndirectLightingInterleavedEb");
-    private static final MemorySegment F1197 = Native.symbol("_ZN7Unigine6Render29isIndirectLightingInterleavedEv");
-    private static final MemorySegment F1198 = Native.symbol("_ZN7Unigine6Render47setIndirectLightingInterleavedCatmullResamplingEb");
-    private static final MemorySegment F1199 = Native.symbol("_ZN7Unigine6Render46isIndirectLightingInterleavedCatmullResamplingEv");
-    private static final MemorySegment F1200 = Native.symbol("_ZN7Unigine6Render43setIndirectLightingInterleavedColorClampingEi");
-    private static final MemorySegment F1201 = Native.symbol("_ZN7Unigine6Render43getIndirectLightingInterleavedColorClampingEv");
-    private static final MemorySegment F1202 = Native.symbol("_ZN7Unigine6Render52setIndirectLightingInterleavedColorClampingIntensityEf");
-    private static final MemorySegment F1203 = Native.symbol("_ZN7Unigine6Render52getIndirectLightingInterleavedColorClampingIntensityEv");
-    private static final MemorySegment F1204 = Native.symbol("_ZN7Unigine6Render60setIndirectLightingInterleavedColorClampingVelocityThresholdEf");
-    private static final MemorySegment F1205 = Native.symbol("_ZN7Unigine6Render60getIndirectLightingInterleavedColorClampingVelocityThresholdEv");
-    private static final MemorySegment F1206 = Native.symbol("_ZN7Unigine6Render37setIndirectLightingInterleavedSamplesEi");
-    private static final MemorySegment F1207 = Native.symbol("_ZN7Unigine6Render37getIndirectLightingInterleavedSamplesEv");
-    private static final MemorySegment F1208 = Native.symbol("_ZN7Unigine6Render32setIndirectSpecularNormalizationEb");
-    private static final MemorySegment F1209 = Native.symbol("_ZN7Unigine6Render31isIndirectSpecularNormalizationEv");
-    private static final MemorySegment F1210 = Native.symbol("_ZN7Unigine6Render16setLightmapColorERKNS_4Math4vec4E");
-    private static final MemorySegment F1211 = Native.symbol("_ZN7Unigine6Render16getLightmapColorEv");
-    private static final MemorySegment F1212 = Native.symbol("_ZN7Unigine6Render10setShadowsEb");
-    private static final MemorySegment F1213 = Native.symbol("_ZN7Unigine6Render9isShadowsEv");
-    private static final MemorySegment F1214 = Native.symbol("_ZN7Unigine6Render15setShadowsReuseEb");
-    private static final MemorySegment F1215 = Native.symbol("_ZN7Unigine6Render14isShadowsReuseEv");
-    private static final MemorySegment F1216 = Native.symbol("_ZN7Unigine6Render26setShadowsTranslucentDepthEf");
-    private static final MemorySegment F1217 = Native.symbol("_ZN7Unigine6Render26getShadowsTranslucentDepthEv");
-    private static final MemorySegment F1218 = Native.symbol("_ZN7Unigine6Render27setShadowsWorldLerpCascadesEb");
-    private static final MemorySegment F1219 = Native.symbol("_ZN7Unigine6Render26isShadowsWorldLerpCascadesEv");
-    private static final MemorySegment F1220 = Native.symbol("_ZN7Unigine6Render38setShadowsWorldCascadesCullingClustersEb");
-    private static final MemorySegment F1221 = Native.symbol("_ZN7Unigine6Render37isShadowsWorldCascadesCullingClustersEv");
-    private static final MemorySegment F1222 = Native.symbol("_ZN7Unigine6Render19setShadowsAlphaTestEb");
-    private static final MemorySegment F1223 = Native.symbol("_ZN7Unigine6Render18isShadowsAlphaTestEv");
-    private static final MemorySegment F1224 = Native.symbol("_ZN7Unigine6Render20setShadowsSimplifiedEb");
-    private static final MemorySegment F1225 = Native.symbol("_ZN7Unigine6Render19isShadowsSimplifiedEv");
-    private static final MemorySegment F1226 = Native.symbol("_ZN7Unigine6Render21setShadowsScreenSpaceEb");
-    private static final MemorySegment F1227 = Native.symbol("_ZN7Unigine6Render20isShadowsScreenSpaceEv");
-    private static final MemorySegment F1228 = Native.symbol("_ZN7Unigine6Render22setShadowsPenumbraModeEi");
-    private static final MemorySegment F1229 = Native.symbol("_ZN7Unigine6Render22getShadowsPenumbraModeEv");
-    private static final MemorySegment F1230 = Native.symbol("_ZN7Unigine6Render23setShadowsPenumbraNoiseEb");
-    private static final MemorySegment F1231 = Native.symbol("_ZN7Unigine6Render22isShadowsPenumbraNoiseEv");
-    private static final MemorySegment F1232 = Native.symbol("_ZN7Unigine6Render20setShadowsFilterModeEi");
-    private static final MemorySegment F1233 = Native.symbol("_ZN7Unigine6Render20getShadowsFilterModeEv");
-    private static final MemorySegment F1234 = Native.symbol("_ZN7Unigine6Render21setShadowsFilterNoiseEb");
-    private static final MemorySegment F1235 = Native.symbol("_ZN7Unigine6Render20isShadowsFilterNoiseEv");
-    private static final MemorySegment F1236 = Native.symbol("_ZN7Unigine6Render34setShadowsBlockerSearchRadiusWorldEf");
-    private static final MemorySegment F1237 = Native.symbol("_ZN7Unigine6Render34getShadowsBlockerSearchRadiusWorldEv");
-    private static final MemorySegment F1238 = Native.symbol("_ZN7Unigine6Render37setShadowsBlockerSearchRadiusOmniProjEf");
-    private static final MemorySegment F1239 = Native.symbol("_ZN7Unigine6Render37getShadowsBlockerSearchRadiusOmniProjEv");
-    private static final MemorySegment F1240 = Native.symbol("_ZN7Unigine6Render18setScreenPrecisionEb");
-    private static final MemorySegment F1241 = Native.symbol("_ZN7Unigine6Render17isScreenPrecisionEv");
-    private static final MemorySegment F1242 = Native.symbol("_ZN7Unigine6Render10setSSBevelEb");
-    private static final MemorySegment F1243 = Native.symbol("_ZN7Unigine6Render9isSSBevelEv");
-    private static final MemorySegment F1244 = Native.symbol("_ZN7Unigine6Render22setSSBevelVertexNormalEi");
-    private static final MemorySegment F1245 = Native.symbol("_ZN7Unigine6Render22getSSBevelVertexNormalEv");
-    private static final MemorySegment F1246 = Native.symbol("_ZN7Unigine6Render17setSSBevelQualityEi");
-    private static final MemorySegment F1247 = Native.symbol("_ZN7Unigine6Render17getSSBevelQualityEv");
-    private static final MemorySegment F1248 = Native.symbol("_ZN7Unigine6Render15setSSBevelNoiseEb");
-    private static final MemorySegment F1249 = Native.symbol("_ZN7Unigine6Render14isSSBevelNoiseEv");
-    private static final MemorySegment F1250 = Native.symbol("_ZN7Unigine6Render16setSSBevelRadiusEf");
-    private static final MemorySegment F1251 = Native.symbol("_ZN7Unigine6Render16getSSBevelRadiusEv");
-    private static final MemorySegment F1252 = Native.symbol("_ZN7Unigine6Render9setSSDirtEb");
-    private static final MemorySegment F1253 = Native.symbol("_ZN7Unigine6Render8isSSDirtEv");
-    private static final MemorySegment F1254 = Native.symbol("_ZN7Unigine6Render16setSSDirtQualityEi");
-    private static final MemorySegment F1255 = Native.symbol("_ZN7Unigine6Render16getSSDirtQualityEv");
-    private static final MemorySegment F1256 = Native.symbol("_ZN7Unigine6Render19setSSDirtResolutionEi");
-    private static final MemorySegment F1257 = Native.symbol("_ZN7Unigine6Render19getSSDirtResolutionEv");
-    private static final MemorySegment F1258 = Native.symbol("_ZN7Unigine6Render18setSSDirtIntensityEf");
-    private static final MemorySegment F1259 = Native.symbol("_ZN7Unigine6Render18getSSDirtIntensityEv");
-    private static final MemorySegment F1260 = Native.symbol("_ZN7Unigine6Render15setSSDirtRadiusEf");
-    private static final MemorySegment F1261 = Native.symbol("_ZN7Unigine6Render15getSSDirtRadiusEv");
-    private static final MemorySegment F1262 = Native.symbol("_ZN7Unigine6Render18setSSDirtThresholdEf");
-    private static final MemorySegment F1263 = Native.symbol("_ZN7Unigine6Render18getSSDirtThresholdEv");
-    private static final MemorySegment F1264 = Native.symbol("_ZN7Unigine6Render18setSSDirtAngleBiasEf");
-    private static final MemorySegment F1265 = Native.symbol("_ZN7Unigine6Render18getSSDirtAngleBiasEv");
-    private static final MemorySegment F1266 = Native.symbol("_ZN7Unigine6Render20setSSDirtPerspectiveEf");
-    private static final MemorySegment F1267 = Native.symbol("_ZN7Unigine6Render20getSSDirtPerspectiveEv");
-    private static final MemorySegment F1268 = Native.symbol("_ZN7Unigine6Render25setSSDirtIncreaseAccuracyEb");
-    private static final MemorySegment F1269 = Native.symbol("_ZN7Unigine6Render24isSSDirtIncreaseAccuracyEv");
-    private static final MemorySegment F1270 = Native.symbol("_ZN7Unigine6Render32setSSDirtCavityAlbedoTextureNameEPKc");
-    private static final MemorySegment F1271 = Native.symbol("_ZN7Unigine6Render32getSSDirtCavityAlbedoTextureNameEv");
-    private static final MemorySegment F1272 = Native.symbol("_ZN7Unigine6Render33setSSDirtCavityShadingTextureNameEPKc");
-    private static final MemorySegment F1273 = Native.symbol("_ZN7Unigine6Render33getSSDirtCavityShadingTextureNameEv");
-    private static final MemorySegment F1274 = Native.symbol("_ZN7Unigine6Render35setSSDirtConvexityAlbedoTextureNameEPKc");
-    private static final MemorySegment F1275 = Native.symbol("_ZN7Unigine6Render35getSSDirtConvexityAlbedoTextureNameEv");
-    private static final MemorySegment F1276 = Native.symbol("_ZN7Unigine6Render36setSSDirtConvexityShadingTextureNameEPKc");
-    private static final MemorySegment F1277 = Native.symbol("_ZN7Unigine6Render36getSSDirtConvexityShadingTextureNameEv");
-    private static final MemorySegment F1278 = Native.symbol("_ZN7Unigine6Render26setSSDirtCavityTextureSizeEf");
-    private static final MemorySegment F1279 = Native.symbol("_ZN7Unigine6Render26getSSDirtCavityTextureSizeEv");
-    private static final MemorySegment F1280 = Native.symbol("_ZN7Unigine6Render20setSSDirtCavityColorERKNS_4Math4vec4E");
-    private static final MemorySegment F1281 = Native.symbol("_ZN7Unigine6Render20getSSDirtCavityColorEv");
-    private static final MemorySegment F1282 = Native.symbol("_ZN7Unigine6Render23setSSDirtCavityExponentEf");
-    private static final MemorySegment F1283 = Native.symbol("_ZN7Unigine6Render23getSSDirtCavityExponentEv");
-    private static final MemorySegment F1284 = Native.symbol("_ZN7Unigine6Render24setSSDirtCavityMetalnessEf");
-    private static final MemorySegment F1285 = Native.symbol("_ZN7Unigine6Render24getSSDirtCavityMetalnessEv");
-    private static final MemorySegment F1286 = Native.symbol("_ZN7Unigine6Render34setSSDirtCavityMetalnessVisibilityEf");
-    private static final MemorySegment F1287 = Native.symbol("_ZN7Unigine6Render34getSSDirtCavityMetalnessVisibilityEv");
-    private static final MemorySegment F1288 = Native.symbol("_ZN7Unigine6Render29setSSDirtConvexityTextureSizeEf");
-    private static final MemorySegment F1289 = Native.symbol("_ZN7Unigine6Render29getSSDirtConvexityTextureSizeEv");
-    private static final MemorySegment F1290 = Native.symbol("_ZN7Unigine6Render23setSSDirtConvexityColorERKNS_4Math4vec4E");
-    private static final MemorySegment F1291 = Native.symbol("_ZN7Unigine6Render23getSSDirtConvexityColorEv");
-    private static final MemorySegment F1292 = Native.symbol("_ZN7Unigine6Render26setSSDirtConvexityExponentEf");
-    private static final MemorySegment F1293 = Native.symbol("_ZN7Unigine6Render26getSSDirtConvexityExponentEv");
-    private static final MemorySegment F1294 = Native.symbol("_ZN7Unigine6Render27setSSDirtConvexityMetalnessEf");
-    private static final MemorySegment F1295 = Native.symbol("_ZN7Unigine6Render27getSSDirtConvexityMetalnessEv");
-    private static final MemorySegment F1296 = Native.symbol("_ZN7Unigine6Render37setSSDirtConvexityMetalnessVisibilityEf");
-    private static final MemorySegment F1297 = Native.symbol("_ZN7Unigine6Render37getSSDirtConvexityMetalnessVisibilityEv");
-    private static final MemorySegment F1298 = Native.symbol("_ZN7Unigine6Render33setLandscapeTerrainGeometryPresetEi");
-    private static final MemorySegment F1299 = Native.symbol("_ZN7Unigine6Render33getLandscapeTerrainGeometryPresetEv");
-    private static final MemorySegment F1300 = Native.symbol("_ZN7Unigine6Render41getLandscapeTerrainGeometryPresetNumNamesEv");
-    private static final MemorySegment F1301 = Native.symbol("_ZN7Unigine6Render37getLandscapeTerrainGeometryPresetNameEi");
-    private static final MemorySegment F1302 = Native.symbol("_ZN7Unigine6Render34setLandscapeTerrainStreamingPresetEi");
-    private static final MemorySegment F1303 = Native.symbol("_ZN7Unigine6Render34getLandscapeTerrainStreamingPresetEv");
-    private static final MemorySegment F1304 = Native.symbol("_ZN7Unigine6Render42getLandscapeTerrainStreamingPresetNumNamesEv");
-    private static final MemorySegment F1305 = Native.symbol("_ZN7Unigine6Render38getLandscapeTerrainStreamingPresetNameEi");
-    private static final MemorySegment F1306 = Native.symbol("_ZN7Unigine6Render34setLandscapeTerrainVisibleDistanceEf");
-    private static final MemorySegment F1307 = Native.symbol("_ZN7Unigine6Render34getLandscapeTerrainVisibleDistanceEv");
-    private static final MemorySegment F1308 = Native.symbol("_ZN7Unigine6Render28setLandscapeTerrainTexelSizeEf");
-    private static final MemorySegment F1309 = Native.symbol("_ZN7Unigine6Render28getLandscapeTerrainTexelSizeEv");
-    private static final MemorySegment F1310 = Native.symbol("_ZN7Unigine6Render31setLandscapeTerrainVTMemorySizeEf");
-    private static final MemorySegment F1311 = Native.symbol("_ZN7Unigine6Render31getLandscapeTerrainVTMemorySizeEv");
-    private static final MemorySegment F1312 = Native.symbol("_ZN7Unigine6Render37setLandscapeTerrainVTTargetResolutionERKNS_4Math4vec2E");
-    private static final MemorySegment F1313 = Native.symbol("_ZN7Unigine6Render37getLandscapeTerrainVTTargetResolutionEv");
-    private static final MemorySegment F1314 = Native.symbol("_ZN7Unigine6Render39setLandscapeTerrainVTDetailLevelByAngleEf");
-    private static final MemorySegment F1315 = Native.symbol("_ZN7Unigine6Render39getLandscapeTerrainVTDetailLevelByAngleEv");
-    private static final MemorySegment F1316 = Native.symbol("_ZN7Unigine6Render30setLandscapeTerrainVTFilteringEi");
-    private static final MemorySegment F1317 = Native.symbol("_ZN7Unigine6Render30getLandscapeTerrainVTFilteringEv");
-    private static final MemorySegment F1318 = Native.symbol("_ZN7Unigine6Render40setLandscapeTerrainVTTilesUpdatePerFrameEi");
-    private static final MemorySegment F1319 = Native.symbol("_ZN7Unigine6Render40getLandscapeTerrainVTTilesUpdatePerFrameEv");
-    private static final MemorySegment F1320 = Native.symbol("_ZN7Unigine6Render38setLandscapeTerrainVTTilesLoadPerFrameEi");
-    private static final MemorySegment F1321 = Native.symbol("_ZN7Unigine6Render38getLandscapeTerrainVTTilesLoadPerFrameEv");
-    private static final MemorySegment F1322 = Native.symbol("_ZN7Unigine6Render40setLandscapeTerrainVTTilesReloadPerFrameEi");
-    private static final MemorySegment F1323 = Native.symbol("_ZN7Unigine6Render40getLandscapeTerrainVTTilesReloadPerFrameEv");
-    private static final MemorySegment F1324 = Native.symbol("_ZN7Unigine6Render52setLandscapeTerrainVTSamplerFeedbackScreenResolutionEi");
-    private static final MemorySegment F1325 = Native.symbol("_ZN7Unigine6Render52getLandscapeTerrainVTSamplerFeedbackScreenResolutionEv");
-    private static final MemorySegment F1326 = Native.symbol("_ZN7Unigine6Render52setLandscapeTerrainVTSamplerFeedbackBufferResolutionERKNS_4Math4vec2E");
-    private static final MemorySegment F1327 = Native.symbol("_ZN7Unigine6Render52getLandscapeTerrainVTSamplerFeedbackBufferResolutionEv");
-    private static final MemorySegment F1328 = Native.symbol("_ZN7Unigine6Render29setLandscapeTerrainVTHashSizeEi");
-    private static final MemorySegment F1329 = Native.symbol("_ZN7Unigine6Render29getLandscapeTerrainVTHashSizeEv");
-    private static final MemorySegment F1330 = Native.symbol("_ZN7Unigine6Render43setLandscapeTerrainVTHashSizeNumberMistakesEi");
-    private static final MemorySegment F1331 = Native.symbol("_ZN7Unigine6Render43getLandscapeTerrainVTHashSizeNumberMistakesEv");
-    private static final MemorySegment F1332 = Native.symbol("_ZN7Unigine6Render35setLandscapeTerrainStreamingThreadsEi");
-    private static final MemorySegment F1333 = Native.symbol("_ZN7Unigine6Render35getLandscapeTerrainStreamingThreadsEv");
-    private static final MemorySegment F1334 = Native.symbol("_ZN7Unigine6Render35setLandscapeTerrainStreamingPerLodsEb");
-    private static final MemorySegment F1335 = Native.symbol("_ZN7Unigine6Render34isLandscapeTerrainStreamingPerLodsEv");
-    private static final MemorySegment F1336 = Native.symbol("_ZN7Unigine6Render41setLandscapeTerrainDetailResolutionAlbedoEi");
-    private static final MemorySegment F1337 = Native.symbol("_ZN7Unigine6Render41getLandscapeTerrainDetailResolutionAlbedoEv");
-    private static final MemorySegment F1338 = Native.symbol("_ZN7Unigine6Render41setLandscapeTerrainDetailResolutionHeightEi");
-    private static final MemorySegment F1339 = Native.symbol("_ZN7Unigine6Render41getLandscapeTerrainDetailResolutionHeightEv");
-    private static final MemorySegment F1340 = Native.symbol("_ZN7Unigine6Render49setLandscapeTerrainDetailResolutionAdditionalMaskEi");
-    private static final MemorySegment F1341 = Native.symbol("_ZN7Unigine6Render49getLandscapeTerrainDetailResolutionAdditionalMaskEv");
-    private static final MemorySegment F1342 = Native.symbol("_ZN7Unigine6Render36setLandscapeTerrainDetailCompressionEi");
-    private static final MemorySegment F1343 = Native.symbol("_ZN7Unigine6Render36getLandscapeTerrainDetailCompressionEv");
-    private static final MemorySegment F1344 = Native.symbol("_ZN7Unigine6Render32setLandscapeTerrainGeometryHolesEb");
-    private static final MemorySegment F1345 = Native.symbol("_ZN7Unigine6Render31isLandscapeTerrainGeometryHolesEv");
-    private static final MemorySegment F1346 = Native.symbol("_ZN7Unigine6Render38setLandscapeTerrainGeometryPolygonSizeEf");
-    private static final MemorySegment F1347 = Native.symbol("_ZN7Unigine6Render38getLandscapeTerrainGeometryPolygonSizeEv");
-    private static final MemorySegment F1348 = Native.symbol("_ZN7Unigine6Render38setLandscapeTerrainGeometryProgressionEf");
-    private static final MemorySegment F1349 = Native.symbol("_ZN7Unigine6Render38getLandscapeTerrainGeometryProgressionEv");
-    private static final MemorySegment F1350 = Native.symbol("_ZN7Unigine6Render44setLandscapeTerrainGeometrySubpixelReductionEf");
-    private static final MemorySegment F1351 = Native.symbol("_ZN7Unigine6Render44getLandscapeTerrainGeometrySubpixelReductionEv");
-    private static final MemorySegment F1352 = Native.symbol("_ZN7Unigine6Render42setLandscapeTerrainGeometryDetailMaxHeightEf");
-    private static final MemorySegment F1353 = Native.symbol("_ZN7Unigine6Render42getLandscapeTerrainGeometryDetailMaxHeightEv");
-    private static final MemorySegment F1354 = Native.symbol("_ZN7Unigine6Render43setLandscapeTerrainCullingFrustumAggressiveEb");
-    private static final MemorySegment F1355 = Native.symbol("_ZN7Unigine6Render42isLandscapeTerrainCullingFrustumAggressiveEv");
-    private static final MemorySegment F1356 = Native.symbol("_ZN7Unigine6Render40setLandscapeTerrainCullingObliqueFrustumEf");
-    private static final MemorySegment F1357 = Native.symbol("_ZN7Unigine6Render40getLandscapeTerrainCullingObliqueFrustumEv");
-    private static final MemorySegment F1358 = Native.symbol("_ZN7Unigine6Render33setLandscapeTerrainCullingByDepthEb");
-    private static final MemorySegment F1359 = Native.symbol("_ZN7Unigine6Render32isLandscapeTerrainCullingByDepthEv");
-    private static final MemorySegment F1360 = Native.symbol("_ZN7Unigine6Render41setLandscapeTerrainCullingDepthResolutionEi");
-    private static final MemorySegment F1361 = Native.symbol("_ZN7Unigine6Render41getLandscapeTerrainCullingDepthResolutionEv");
-    private static final MemorySegment F1362 = Native.symbol("_ZN7Unigine6Render44setLandscapeTerrainCullingPatchResolutionGPUEi");
-    private static final MemorySegment F1363 = Native.symbol("_ZN7Unigine6Render44getLandscapeTerrainCullingPatchResolutionGPUEv");
-    private static final MemorySegment F1364 = Native.symbol("_ZN7Unigine6Render44setLandscapeTerrainCullingPatchResolutionCPUEi");
-    private static final MemorySegment F1365 = Native.symbol("_ZN7Unigine6Render44getLandscapeTerrainCullingPatchResolutionCPUEv");
-    private static final MemorySegment F1366 = Native.symbol("_ZN7Unigine6Render39setLandscapeTerrainCullingPatchBatchingEi");
-    private static final MemorySegment F1367 = Native.symbol("_ZN7Unigine6Render39getLandscapeTerrainCullingPatchBatchingEv");
-    private static final MemorySegment F1368 = Native.symbol("_ZN7Unigine6Render42setLandscapeTerrainCullingPaddingTrianglesEf");
-    private static final MemorySegment F1369 = Native.symbol("_ZN7Unigine6Render42getLandscapeTerrainCullingPaddingTrianglesEv");
-    private static final MemorySegment F1370 = Native.symbol("_ZN7Unigine6Render41setLandscapeTerrainCullingPaddingPatchGPUEf");
-    private static final MemorySegment F1371 = Native.symbol("_ZN7Unigine6Render41getLandscapeTerrainCullingPaddingPatchGPUEv");
-    private static final MemorySegment F1372 = Native.symbol("_ZN7Unigine6Render41setLandscapeTerrainCullingPaddingPatchCPUEf");
-    private static final MemorySegment F1373 = Native.symbol("_ZN7Unigine6Render41getLandscapeTerrainCullingPaddingPatchCPUEv");
-    private static final MemorySegment F1374 = Native.symbol("_ZN7Unigine6Render29setLandscapeTerrainCullingMapEf");
-    private static final MemorySegment F1375 = Native.symbol("_ZN7Unigine6Render29getLandscapeTerrainCullingMapEv");
-    private static final MemorySegment F1376 = Native.symbol("_ZN7Unigine6Render32setLandscapeTerrainMaskDitheringEf");
-    private static final MemorySegment F1377 = Native.symbol("_ZN7Unigine6Render32getLandscapeTerrainMaskDitheringEv");
-    private static final MemorySegment F1378 = Native.symbol("_ZN7Unigine6Render24setLandscapeCacheCPUSizeEi");
-    private static final MemorySegment F1379 = Native.symbol("_ZN7Unigine6Render24getLandscapeCacheCPUSizeEv");
-    private static final MemorySegment F1380 = Native.symbol("_ZN7Unigine6Render34setLandscapeCacheCPUPrefetchRadiusEf");
-    private static final MemorySegment F1381 = Native.symbol("_ZN7Unigine6Render34getLandscapeCacheCPUPrefetchRadiusEv");
-    private static final MemorySegment F1382 = Native.symbol("_ZN7Unigine6Render24setLandscapeCacheGPUSizeEi");
-    private static final MemorySegment F1383 = Native.symbol("_ZN7Unigine6Render24getLandscapeCacheGPUSizeEv");
-    private static final MemorySegment F1384 = Native.symbol("_ZN7Unigine6Render28setLandscapeCacheGPULifeTimeEi");
-    private static final MemorySegment F1385 = Native.symbol("_ZN7Unigine6Render28getLandscapeCacheGPULifeTimeEv");
-    private static final MemorySegment F1386 = Native.symbol("_ZN7Unigine6Render30setLandscapeOperationsPerFrameEi");
-    private static final MemorySegment F1387 = Native.symbol("_ZN7Unigine6Render30getLandscapeOperationsPerFrameEv");
-    private static final MemorySegment F1388 = Native.symbol("_ZN7Unigine6Render25setTerrainGlobalTriplanarEb");
-    private static final MemorySegment F1389 = Native.symbol("_ZN7Unigine6Render24isTerrainGlobalTriplanarEv");
-    private static final MemorySegment F1390 = Native.symbol("_ZN7Unigine6Render28setTerrainGlobalDisplacementEb");
-    private static final MemorySegment F1391 = Native.symbol("_ZN7Unigine6Render27isTerrainGlobalDisplacementEv");
-    private static final MemorySegment F1392 = Native.symbol("_ZN7Unigine6Render34setTerrainGlobalDisplacementNormalEb");
-    private static final MemorySegment F1393 = Native.symbol("_ZN7Unigine6Render33isTerrainGlobalDisplacementNormalEv");
-    private static final MemorySegment F1394 = Native.symbol("_ZN7Unigine6Render26setTerrainGlobalAnisotropyEi");
-    private static final MemorySegment F1395 = Native.symbol("_ZN7Unigine6Render26getTerrainGlobalAnisotropyEv");
-    private static final MemorySegment F1396 = Native.symbol("_ZN7Unigine6Render21setTerrainGlobalHolesEb");
-    private static final MemorySegment F1397 = Native.symbol("_ZN7Unigine6Render20isTerrainGlobalHolesEv");
-    private static final MemorySegment F1398 = Native.symbol("_ZN7Unigine6Render22setWaterGeometryPresetEi");
-    private static final MemorySegment F1399 = Native.symbol("_ZN7Unigine6Render22getWaterGeometryPresetEv");
-    private static final MemorySegment F1400 = Native.symbol("_ZN7Unigine6Render30getWaterGeometryPresetNumNamesEv");
-    private static final MemorySegment F1401 = Native.symbol("_ZN7Unigine6Render26getWaterGeometryPresetNameEi");
-    private static final MemorySegment F1402 = Native.symbol("_ZN7Unigine6Render23setWaterVisibleDistanceEf");
-    private static final MemorySegment F1403 = Native.symbol("_ZN7Unigine6Render23getWaterVisibleDistanceEv");
-    private static final MemorySegment F1404 = Native.symbol("_ZN7Unigine6Render27setWaterGeometryPolygonSizeEf");
-    private static final MemorySegment F1405 = Native.symbol("_ZN7Unigine6Render27getWaterGeometryPolygonSizeEv");
-    private static final MemorySegment F1406 = Native.symbol("_ZN7Unigine6Render27setWaterGeometryProgressionEf");
-    private static final MemorySegment F1407 = Native.symbol("_ZN7Unigine6Render27getWaterGeometryProgressionEv");
-    private static final MemorySegment F1408 = Native.symbol("_ZN7Unigine6Render33setWaterGeometryProgressionFovMinEf");
-    private static final MemorySegment F1409 = Native.symbol("_ZN7Unigine6Render33getWaterGeometryProgressionFovMinEv");
-    private static final MemorySegment F1410 = Native.symbol("_ZN7Unigine6Render35setWaterGeometryProgressionFovScaleEf");
-    private static final MemorySegment F1411 = Native.symbol("_ZN7Unigine6Render35getWaterGeometryProgressionFovScaleEv");
-    private static final MemorySegment F1412 = Native.symbol("_ZN7Unigine6Render24setWaterGeometryFadeLodsEf");
-    private static final MemorySegment F1413 = Native.symbol("_ZN7Unigine6Render24getWaterGeometryFadeLodsEv");
-    private static final MemorySegment F1414 = Native.symbol("_ZN7Unigine6Render33setWaterGeometrySubpixelReductionEf");
-    private static final MemorySegment F1415 = Native.symbol("_ZN7Unigine6Render33getWaterGeometrySubpixelReductionEv");
-    private static final MemorySegment F1416 = Native.symbol("_ZN7Unigine6Render25setWaterCullingAggressiveEb");
-    private static final MemorySegment F1417 = Native.symbol("_ZN7Unigine6Render24isWaterCullingAggressiveEv");
-    private static final MemorySegment F1418 = Native.symbol("_ZN7Unigine6Render29setWaterCullingFrustumPaddingEf");
-    private static final MemorySegment F1419 = Native.symbol("_ZN7Unigine6Render29getWaterCullingFrustumPaddingEv");
-    private static final MemorySegment F1420 = Native.symbol("_ZN7Unigine6Render29setWaterCullingObliqueFrustumEf");
-    private static final MemorySegment F1421 = Native.symbol("_ZN7Unigine6Render29getWaterCullingObliqueFrustumEv");
-    private static final MemorySegment F1422 = Native.symbol("_ZN7Unigine6Render15setWaterEnabledEb");
-    private static final MemorySegment F1423 = Native.symbol("_ZN7Unigine6Render14isWaterEnabledEv");
-    private static final MemorySegment F1424 = Native.symbol("_ZN7Unigine6Render11setWaterSSREb");
-    private static final MemorySegment F1425 = Native.symbol("_ZN7Unigine6Render10isWaterSSREv");
-    private static final MemorySegment F1426 = Native.symbol("_ZN7Unigine6Render28setWaterSSRIncreasedAccuracyEb");
-    private static final MemorySegment F1427 = Native.symbol("_ZN7Unigine6Render27isWaterSSRIncreasedAccuracyEv");
-    private static final MemorySegment F1428 = Native.symbol("_ZN7Unigine6Render24setWaterShorelineWetnessEb");
-    private static final MemorySegment F1429 = Native.symbol("_ZN7Unigine6Render23isWaterShorelineWetnessEv");
-    private static final MemorySegment F1430 = Native.symbol("_ZN7Unigine6Render14setWaterShaftsEb");
-    private static final MemorySegment F1431 = Native.symbol("_ZN7Unigine6Render13isWaterShaftsEv");
-    private static final MemorySegment F1432 = Native.symbol("_ZN7Unigine6Render20setWaterOpacityDepthEb");
-    private static final MemorySegment F1433 = Native.symbol("_ZN7Unigine6Render19isWaterOpacityDepthEv");
-    private static final MemorySegment F1434 = Native.symbol("_ZN7Unigine6Render25setWaterEnvironmentProbesEb");
-    private static final MemorySegment F1435 = Native.symbol("_ZN7Unigine6Render24isWaterEnvironmentProbesEv");
-    private static final MemorySegment F1436 = Native.symbol("_ZN7Unigine6Render20setWaterPlanarProbesEb");
-    private static final MemorySegment F1437 = Native.symbol("_ZN7Unigine6Render19isWaterPlanarProbesEv");
-    private static final MemorySegment F1438 = Native.symbol("_ZN7Unigine6Render19setWaterVoxelProbesEb");
-    private static final MemorySegment F1439 = Native.symbol("_ZN7Unigine6Render18isWaterVoxelProbesEv");
-    private static final MemorySegment F1440 = Native.symbol("_ZN7Unigine6Render14setWaterLightsEb");
-    private static final MemorySegment F1441 = Native.symbol("_ZN7Unigine6Render13isWaterLightsEv");
-    private static final MemorySegment F1442 = Native.symbol("_ZN7Unigine6Render18setWaterSSRQualityEi");
-    private static final MemorySegment F1443 = Native.symbol("_ZN7Unigine6Render18getWaterSSRQualityEv");
-    private static final MemorySegment F1444 = Native.symbol("_ZN7Unigine6Render25setWaterRefractionQualityEi");
-    private static final MemorySegment F1445 = Native.symbol("_ZN7Unigine6Render25getWaterRefractionQualityEv");
-    private static final MemorySegment F1446 = Native.symbol("_ZN7Unigine6Render25setWaterWaterlineAccuracyEi");
-    private static final MemorySegment F1447 = Native.symbol("_ZN7Unigine6Render25getWaterWaterlineAccuracyEv");
-    private static final MemorySegment F1448 = Native.symbol("_ZN7Unigine6Render18setWaterAnisotropyEi");
-    private static final MemorySegment F1449 = Native.symbol("_ZN7Unigine6Render18getWaterAnisotropyEv");
-    private static final MemorySegment F1450 = Native.symbol("_ZN7Unigine6Render16setCloudsEnabledEb");
-    private static final MemorySegment F1451 = Native.symbol("_ZN7Unigine6Render15isCloudsEnabledEv");
-    private static final MemorySegment F1452 = Native.symbol("_ZN7Unigine6Render13setCloudsModeEi");
-    private static final MemorySegment F1453 = Native.symbol("_ZN7Unigine6Render13getCloudsModeEv");
-    private static final MemorySegment F1454 = Native.symbol("_ZN7Unigine6Render27setCloudsPanoramaResolutionEi");
-    private static final MemorySegment F1455 = Native.symbol("_ZN7Unigine6Render27getCloudsPanoramaResolutionEv");
-    private static final MemorySegment F1456 = Native.symbol("_ZN7Unigine6Render22setCloudsPanoramaReuseEb");
-    private static final MemorySegment F1457 = Native.symbol("_ZN7Unigine6Render21isCloudsPanoramaReuseEv");
-    private static final MemorySegment F1458 = Native.symbol("_ZN7Unigine6Render22setCloudsQualityPresetEi");
-    private static final MemorySegment F1459 = Native.symbol("_ZN7Unigine6Render22getCloudsQualityPresetEv");
-    private static final MemorySegment F1460 = Native.symbol("_ZN7Unigine6Render30getCloudsQualityPresetNumNamesEv");
-    private static final MemorySegment F1461 = Native.symbol("_ZN7Unigine6Render26getCloudsQualityPresetNameEi");
-    private static final MemorySegment F1462 = Native.symbol("_ZN7Unigine6Render22setCloudsGroundShadowsEb");
-    private static final MemorySegment F1463 = Native.symbol("_ZN7Unigine6Render21isCloudsGroundShadowsEv");
-    private static final MemorySegment F1464 = Native.symbol("_ZN7Unigine6Render25setCloudsTransparentOrderEi");
-    private static final MemorySegment F1465 = Native.symbol("_ZN7Unigine6Render25getCloudsTransparentOrderEv");
-    private static final MemorySegment F1466 = Native.symbol("_ZN7Unigine6Render30setCloudsAccurateLayersSortingEb");
-    private static final MemorySegment F1467 = Native.symbol("_ZN7Unigine6Render29isCloudsAccurateLayersSortingEv");
-    private static final MemorySegment F1468 = Native.symbol("_ZN7Unigine6Render24setCloudsLightingQualityEi");
-    private static final MemorySegment F1469 = Native.symbol("_ZN7Unigine6Render24getCloudsLightingQualityEv");
-    private static final MemorySegment F1470 = Native.symbol("_ZN7Unigine6Render24setCloudsSamplingQualityEi");
-    private static final MemorySegment F1471 = Native.symbol("_ZN7Unigine6Render24getCloudsSamplingQualityEv");
-    private static final MemorySegment F1472 = Native.symbol("_ZN7Unigine6Render28setCloudsLightingTraceLengthEf");
-    private static final MemorySegment F1473 = Native.symbol("_ZN7Unigine6Render28getCloudsLightingTraceLengthEv");
-    private static final MemorySegment F1474 = Native.symbol("_ZN7Unigine6Render27setCloudsLightingConeRadiusEf");
-    private static final MemorySegment F1475 = Native.symbol("_ZN7Unigine6Render27getCloudsLightingConeRadiusEv");
-    private static final MemorySegment F1476 = Native.symbol("_ZN7Unigine6Render36setCloudsLightingSamplesDistributionEf");
-    private static final MemorySegment F1477 = Native.symbol("_ZN7Unigine6Render36getCloudsLightingSamplesDistributionEv");
-    private static final MemorySegment F1478 = Native.symbol("_ZN7Unigine6Render28setCloudsDynamicCoverageAreaEf");
-    private static final MemorySegment F1479 = Native.symbol("_ZN7Unigine6Render28getCloudsDynamicCoverageAreaEv");
-    private static final MemorySegment F1480 = Native.symbol("_ZN7Unigine6Render34setCloudsDynamicCoverageResolutionEi");
-    private static final MemorySegment F1481 = Native.symbol("_ZN7Unigine6Render34getCloudsDynamicCoverageResolutionEv");
-    private static final MemorySegment F1482 = Native.symbol("_ZN7Unigine6Render29setCloudsInterleavedRenderingEi");
-    private static final MemorySegment F1483 = Native.symbol("_ZN7Unigine6Render29getCloudsInterleavedRenderingEv");
-    private static final MemorySegment F1484 = Native.symbol("_ZN7Unigine6Render30setCloudsDownsamplingRenderingEi");
-    private static final MemorySegment F1485 = Native.symbol("_ZN7Unigine6Render30getCloudsDownsamplingRenderingEv");
-    private static final MemorySegment F1486 = Native.symbol("_ZN7Unigine6Render33setCloudsDepthBasedReconstructionEb");
-    private static final MemorySegment F1487 = Native.symbol("_ZN7Unigine6Render32isCloudsDepthBasedReconstructionEv");
-    private static final MemorySegment F1488 = Native.symbol("_ZN7Unigine6Render42setCloudsDepthBasedReconstructionThresholdEf");
-    private static final MemorySegment F1489 = Native.symbol("_ZN7Unigine6Render42getCloudsDepthBasedReconstructionThresholdEv");
-    private static final MemorySegment F1490 = Native.symbol("_ZN7Unigine6Render37setCloudsInterleavedRenderingTemporalEb");
-    private static final MemorySegment F1491 = Native.symbol("_ZN7Unigine6Render36isCloudsInterleavedRenderingTemporalEv");
-    private static final MemorySegment F1492 = Native.symbol("_ZN7Unigine6Render21setCloudsSamplesCountEi");
-    private static final MemorySegment F1493 = Native.symbol("_ZN7Unigine6Render21getCloudsSamplesCountEv");
-    private static final MemorySegment F1494 = Native.symbol("_ZN7Unigine6Render25setCloudDistortionTextureEi");
-    private static final MemorySegment F1495 = Native.symbol("_ZN7Unigine6Render25getCloudDistortionTextureEv");
-    private static final MemorySegment F1496 = Native.symbol("_ZN7Unigine6Render25setCloudsSoftIntersectionEf");
-    private static final MemorySegment F1497 = Native.symbol("_ZN7Unigine6Render25getCloudsSoftIntersectionEv");
-    private static final MemorySegment F1498 = Native.symbol("_ZN7Unigine6Render18setCloudsNoiseStepEf");
-    private static final MemorySegment F1499 = Native.symbol("_ZN7Unigine6Render18getCloudsNoiseStepEv");
-    private static final MemorySegment F1500 = Native.symbol("_ZN7Unigine6Render24setCloudsNoiseIterationsEf");
-    private static final MemorySegment F1501 = Native.symbol("_ZN7Unigine6Render24getCloudsNoiseIterationsEv");
-    private static final MemorySegment F1502 = Native.symbol("_ZN7Unigine6Render22setCloudsNoiseLightingEf");
-    private static final MemorySegment F1503 = Native.symbol("_ZN7Unigine6Render22getCloudsNoiseLightingEv");
-    private static final MemorySegment F1504 = Native.symbol("_ZN7Unigine6Render22setCloudsNoiseStepSkipEf");
-    private static final MemorySegment F1505 = Native.symbol("_ZN7Unigine6Render22getCloudsNoiseStepSkipEv");
-    private static final MemorySegment F1506 = Native.symbol("_ZN7Unigine6Render21setCloudsStepAccuracyEf");
-    private static final MemorySegment F1507 = Native.symbol("_ZN7Unigine6Render21getCloudsStepAccuracyEv");
-    private static final MemorySegment F1508 = Native.symbol("_ZN7Unigine6Render16setCloudsRoundedEb");
-    private static final MemorySegment F1509 = Native.symbol("_ZN7Unigine6Render15isCloudsRoundedEv");
-    private static final MemorySegment F1510 = Native.symbol("_ZN7Unigine6Render28setCloudsRoundedPlanetRadiusEf");
-    private static final MemorySegment F1511 = Native.symbol("_ZN7Unigine6Render28getCloudsRoundedPlanetRadiusEv");
-    private static final MemorySegment F1512 = Native.symbol("_ZN7Unigine6Render38setClouds3dTextureHorizontalResolutionEi");
-    private static final MemorySegment F1513 = Native.symbol("_ZN7Unigine6Render38getClouds3dTextureHorizontalResolutionEv");
-    private static final MemorySegment F1514 = Native.symbol("_ZN7Unigine6Render36setClouds3dTextureVerticalResolutionEi");
-    private static final MemorySegment F1515 = Native.symbol("_ZN7Unigine6Render36getClouds3dTextureVerticalResolutionEv");
-    private static final MemorySegment F1516 = Native.symbol("_ZN7Unigine6Render20setCloudsFarClippingEb");
-    private static final MemorySegment F1517 = Native.symbol("_ZN7Unigine6Render19isCloudsFarClippingEv");
-    private static final MemorySegment F1518 = Native.symbol("_ZN7Unigine6Render31setCloudsEnvironmentTexturePathEPKc");
-    private static final MemorySegment F1519 = Native.symbol("_ZN7Unigine6Render31getCloudsEnvironmentTexturePathEv");
-    private static final MemorySegment F1520 = Native.symbol("_ZN7Unigine6Render23setCloudsEnvironmentSkyEb");
-    private static final MemorySegment F1521 = Native.symbol("_ZN7Unigine6Render22isCloudsEnvironmentSkyEv");
-    private static final MemorySegment F1522 = Native.symbol("_ZN7Unigine6Render28setCloudsEnvironmentSkyColorERKNS_4Math4vec4E");
-    private static final MemorySegment F1523 = Native.symbol("_ZN7Unigine6Render28getCloudsEnvironmentSkyColorEv");
-    private static final MemorySegment F1524 = Native.symbol("_ZN7Unigine6Render25setCloudsEnvironmentColorERKNS_4Math4vec4E");
-    private static final MemorySegment F1525 = Native.symbol("_ZN7Unigine6Render25getCloudsEnvironmentColorEv");
-    private static final MemorySegment F1526 = Native.symbol("_ZN7Unigine6Render32setTessellationDensityMultiplierEf");
-    private static final MemorySegment F1527 = Native.symbol("_ZN7Unigine6Render32getTessellationDensityMultiplierEv");
-    private static final MemorySegment F1528 = Native.symbol("_ZN7Unigine6Render38setTessellationShadowDensityMultiplierEf");
-    private static final MemorySegment F1529 = Native.symbol("_ZN7Unigine6Render38getTessellationShadowDensityMultiplierEv");
-    private static final MemorySegment F1530 = Native.symbol("_ZN7Unigine6Render33setTessellationDistanceMultiplierEf");
-    private static final MemorySegment F1531 = Native.symbol("_ZN7Unigine6Render33getTessellationDistanceMultiplierEv");
-    private static final MemorySegment F1532 = Native.symbol("_ZN7Unigine6Render24setFieldHeightResolutionEi");
-    private static final MemorySegment F1533 = Native.symbol("_ZN7Unigine6Render24getFieldHeightResolutionEv");
-    private static final MemorySegment F1534 = Native.symbol("_ZN7Unigine6Render17setFieldPrecisionEb");
-    private static final MemorySegment F1535 = Native.symbol("_ZN7Unigine6Render16isFieldPrecisionEv");
-    private static final MemorySegment F1536 = Native.symbol("_ZN7Unigine6Render27setFieldShorelineResolutionEi");
-    private static final MemorySegment F1537 = Native.symbol("_ZN7Unigine6Render27getFieldShorelineResolutionEv");
-    private static final MemorySegment F1538 = Native.symbol("_ZN7Unigine6Render21setScreenSpaceEffectsEb");
-    private static final MemorySegment F1539 = Native.symbol("_ZN7Unigine6Render20isScreenSpaceEffectsEv");
-    private static final MemorySegment F1540 = Native.symbol("_ZN7Unigine6Render21setTransparentEnabledEb");
-    private static final MemorySegment F1541 = Native.symbol("_ZN7Unigine6Render20isTransparentEnabledEv");
-    private static final MemorySegment F1542 = Native.symbol("_ZN7Unigine6Render22setTransparentDeferredEb");
-    private static final MemorySegment F1543 = Native.symbol("_ZN7Unigine6Render21isTransparentDeferredEv");
-    private static final MemorySegment F1544 = Native.symbol("_ZN7Unigine6Render31setTransparentMultipleEnvProbesEb");
-    private static final MemorySegment F1545 = Native.symbol("_ZN7Unigine6Render30isTransparentMultipleEnvProbesEv");
-    private static final MemorySegment F1546 = Native.symbol("_ZN7Unigine6Render16setShowFieldMaskEb");
-    private static final MemorySegment F1547 = Native.symbol("_ZN7Unigine6Render15isShowFieldMaskEv");
-    private static final MemorySegment F1548 = Native.symbol("_ZN7Unigine6Render20setShowFieldMaskBitsEi");
-    private static final MemorySegment F1549 = Native.symbol("_ZN7Unigine6Render20getShowFieldMaskBitsEv");
-    private static final MemorySegment F1550 = Native.symbol("_ZN7Unigine6Render17setShowShadowMaskEb");
-    private static final MemorySegment F1551 = Native.symbol("_ZN7Unigine6Render16isShowShadowMaskEv");
-    private static final MemorySegment F1552 = Native.symbol("_ZN7Unigine6Render21setShowShadowMaskBitsEi");
-    private static final MemorySegment F1553 = Native.symbol("_ZN7Unigine6Render21getShowShadowMaskBitsEv");
-    private static final MemorySegment F1554 = Native.symbol("_ZN7Unigine6Render19setShowObstacleMaskEb");
-    private static final MemorySegment F1555 = Native.symbol("_ZN7Unigine6Render18isShowObstacleMaskEv");
-    private static final MemorySegment F1556 = Native.symbol("_ZN7Unigine6Render23setShowObstacleMaskBitsEi");
-    private static final MemorySegment F1557 = Native.symbol("_ZN7Unigine6Render23getShowObstacleMaskBitsEv");
-    private static final MemorySegment F1558 = Native.symbol("_ZN7Unigine6Render19setShowMaterialMaskEb");
-    private static final MemorySegment F1559 = Native.symbol("_ZN7Unigine6Render18isShowMaterialMaskEv");
-    private static final MemorySegment F1560 = Native.symbol("_ZN7Unigine6Render23setShowMaterialMaskBitsEi");
-    private static final MemorySegment F1561 = Native.symbol("_ZN7Unigine6Render23getShowMaterialMaskBitsEv");
-    private static final MemorySegment F1562 = Native.symbol("_ZN7Unigine6Render19setShowViewportMaskEb");
-    private static final MemorySegment F1563 = Native.symbol("_ZN7Unigine6Render18isShowViewportMaskEv");
-    private static final MemorySegment F1564 = Native.symbol("_ZN7Unigine6Render23setShowViewportMaskBitsEi");
-    private static final MemorySegment F1565 = Native.symbol("_ZN7Unigine6Render23getShowViewportMaskBitsEv");
-    private static final MemorySegment F1566 = Native.symbol("_ZN7Unigine6Render19setShowPhysicalMaskEb");
-    private static final MemorySegment F1567 = Native.symbol("_ZN7Unigine6Render18isShowPhysicalMaskEv");
-    private static final MemorySegment F1568 = Native.symbol("_ZN7Unigine6Render23setShowPhysicalMaskBitsEi");
-    private static final MemorySegment F1569 = Native.symbol("_ZN7Unigine6Render23getShowPhysicalMaskBitsEv");
-    private static final MemorySegment F1570 = Native.symbol("_ZN7Unigine6Render20setShowCollisionMaskEb");
-    private static final MemorySegment F1571 = Native.symbol("_ZN7Unigine6Render19isShowCollisionMaskEv");
-    private static final MemorySegment F1572 = Native.symbol("_ZN7Unigine6Render24setShowCollisionMaskBitsEi");
-    private static final MemorySegment F1573 = Native.symbol("_ZN7Unigine6Render24getShowCollisionMaskBitsEv");
-    private static final MemorySegment F1574 = Native.symbol("_ZN7Unigine6Render21setShowNavigationMaskEb");
-    private static final MemorySegment F1575 = Native.symbol("_ZN7Unigine6Render20isShowNavigationMaskEv");
-    private static final MemorySegment F1576 = Native.symbol("_ZN7Unigine6Render25setShowNavigationMaskBitsEi");
-    private static final MemorySegment F1577 = Native.symbol("_ZN7Unigine6Render25getShowNavigationMaskBitsEv");
-    private static final MemorySegment F1578 = Native.symbol("_ZN7Unigine6Render23setShowIntersectionMaskEb");
-    private static final MemorySegment F1579 = Native.symbol("_ZN7Unigine6Render22isShowIntersectionMaskEv");
-    private static final MemorySegment F1580 = Native.symbol("_ZN7Unigine6Render27setShowIntersectionMaskBitsEi");
-    private static final MemorySegment F1581 = Native.symbol("_ZN7Unigine6Render27getShowIntersectionMaskBitsEv");
-    private static final MemorySegment F1582 = Native.symbol("_ZN7Unigine6Render22setShowSoundReverbMaskEb");
-    private static final MemorySegment F1583 = Native.symbol("_ZN7Unigine6Render21isShowSoundReverbMaskEv");
-    private static final MemorySegment F1584 = Native.symbol("_ZN7Unigine6Render26setShowSoundReverbMaskBitsEi");
-    private static final MemorySegment F1585 = Native.symbol("_ZN7Unigine6Render26getShowSoundReverbMaskBitsEv");
-    private static final MemorySegment F1586 = Native.symbol("_ZN7Unigine6Render22setShowSoundSourceMaskEb");
-    private static final MemorySegment F1587 = Native.symbol("_ZN7Unigine6Render21isShowSoundSourceMaskEv");
-    private static final MemorySegment F1588 = Native.symbol("_ZN7Unigine6Render26setShowSoundSourceMaskBitsEi");
-    private static final MemorySegment F1589 = Native.symbol("_ZN7Unigine6Render26getShowSoundSourceMaskBitsEv");
-    private static final MemorySegment F1590 = Native.symbol("_ZN7Unigine6Render25setShowSoundOcclusionMaskEb");
-    private static final MemorySegment F1591 = Native.symbol("_ZN7Unigine6Render24isShowSoundOcclusionMaskEv");
-    private static final MemorySegment F1592 = Native.symbol("_ZN7Unigine6Render29setShowSoundOcclusionMaskBitsEi");
-    private static final MemorySegment F1593 = Native.symbol("_ZN7Unigine6Render29getShowSoundOcclusionMaskBitsEv");
-    private static final MemorySegment F1594 = Native.symbol("_ZN7Unigine6Render28setShowPhysicalExclusionMaskEb");
-    private static final MemorySegment F1595 = Native.symbol("_ZN7Unigine6Render27isShowPhysicalExclusionMaskEv");
-    private static final MemorySegment F1596 = Native.symbol("_ZN7Unigine6Render32setShowPhysicalExclusionMaskBitsEi");
-    private static final MemorySegment F1597 = Native.symbol("_ZN7Unigine6Render32getShowPhysicalExclusionMaskBitsEv");
-    private static final MemorySegment F1598 = Native.symbol("_ZN7Unigine6Render30setShowPhysicsIntersectionMaskEb");
-    private static final MemorySegment F1599 = Native.symbol("_ZN7Unigine6Render29isShowPhysicsIntersectionMaskEv");
-    private static final MemorySegment F1600 = Native.symbol("_ZN7Unigine6Render34setShowPhysicsIntersectionMaskBitsEi");
-    private static final MemorySegment F1601 = Native.symbol("_ZN7Unigine6Render34getShowPhysicsIntersectionMaskBitsEv");
-    private static final MemorySegment F1602 = Native.symbol("_ZN7Unigine6Render14setShowQueriesEb");
-    private static final MemorySegment F1603 = Native.symbol("_ZN7Unigine6Render13isShowQueriesEv");
-    private static final MemorySegment F1604 = Native.symbol("_ZN7Unigine6Render13setShowDecalsEb");
-    private static final MemorySegment F1605 = Native.symbol("_ZN7Unigine6Render12isShowDecalsEv");
-    private static final MemorySegment F1606 = Native.symbol("_ZN7Unigine6Render15setShowScissorsEb");
-    private static final MemorySegment F1607 = Native.symbol("_ZN7Unigine6Render14isShowScissorsEv");
-    private static final MemorySegment F1608 = Native.symbol("_ZN7Unigine6Render22setShowLightmapCheckerEb");
-    private static final MemorySegment F1609 = Native.symbol("_ZN7Unigine6Render21isShowLightmapCheckerEv");
-    private static final MemorySegment F1610 = Native.symbol("_ZN7Unigine6Render15setShowOccluderEb");
-    private static final MemorySegment F1611 = Native.symbol("_ZN7Unigine6Render14isShowOccluderEv");
-    private static final MemorySegment F1612 = Native.symbol("_ZN7Unigine6Render15setShowCascadesEb");
-    private static final MemorySegment F1613 = Native.symbol("_ZN7Unigine6Render14isShowCascadesEv");
-    private static final MemorySegment F1614 = Native.symbol("_ZN7Unigine6Render19setShowLightingModeENS0_18SHOW_LIGHTING_MODEE");
-    private static final MemorySegment F1615 = Native.symbol("_ZN7Unigine6Render19getShowLightingModeEv");
-    private static final MemorySegment F1616 = Native.symbol("_ZN7Unigine6Render25setShowVisualizerDistanceEf");
-    private static final MemorySegment F1617 = Native.symbol("_ZN7Unigine6Render25getShowVisualizerDistanceEv");
-    private static final MemorySegment F1618 = Native.symbol("_ZN7Unigine6Render25setShowWorldShadowCastersEb");
-    private static final MemorySegment F1619 = Native.symbol("_ZN7Unigine6Render24isShowWorldShadowCastersEv");
-    private static final MemorySegment F1620 = Native.symbol("_ZN7Unigine6Render31setShowProjAndOmniShadowCastersEb");
-    private static final MemorySegment F1621 = Native.symbol("_ZN7Unigine6Render30isShowProjAndOmniShadowCastersEv");
-    private static final MemorySegment F1622 = Native.symbol("_ZN7Unigine6Render16setShowAlphaTestEb");
-    private static final MemorySegment F1623 = Native.symbol("_ZN7Unigine6Render15isShowAlphaTestEv");
-    private static final MemorySegment F1624 = Native.symbol("_ZN7Unigine6Render19setShowDepthPrePassEb");
-    private static final MemorySegment F1625 = Native.symbol("_ZN7Unigine6Render18isShowDepthPrePassEv");
-    private static final MemorySegment F1626 = Native.symbol("_ZN7Unigine6Render15setShowEmissionEb");
-    private static final MemorySegment F1627 = Native.symbol("_ZN7Unigine6Render14isShowEmissionEv");
-    private static final MemorySegment F1628 = Native.symbol("_ZN7Unigine6Render18setShowMeshStaticsEb");
-    private static final MemorySegment F1629 = Native.symbol("_ZN7Unigine6Render17isShowMeshStaticsEv");
-    private static final MemorySegment F1630 = Native.symbol("_ZN7Unigine6Render19setShowMeshDynamicsEb");
-    private static final MemorySegment F1631 = Native.symbol("_ZN7Unigine6Render18isShowMeshDynamicsEv");
-    private static final MemorySegment F1632 = Native.symbol("_ZN7Unigine6Render26setShowComplexShadowShaderEb");
-    private static final MemorySegment F1633 = Native.symbol("_ZN7Unigine6Render25isShowComplexShadowShaderEv");
-    private static final MemorySegment F1634 = Native.symbol("_ZN7Unigine6Render39setShowSurfaceCustomTextureNotAvailableEb");
-    private static final MemorySegment F1635 = Native.symbol("_ZN7Unigine6Render38isShowSurfaceCustomTextureNotAvailableEv");
-    private static final MemorySegment F1636 = Native.symbol("_ZN7Unigine6Render34setShowSurfaceCustomTextureNotUsedEb");
-    private static final MemorySegment F1637 = Native.symbol("_ZN7Unigine6Render33isShowSurfaceCustomTextureNotUsedEv");
-    private static final MemorySegment F1638 = Native.symbol("_ZN7Unigine6Render27setShowSurfaceCustomTextureEb");
-    private static final MemorySegment F1639 = Native.symbol("_ZN7Unigine6Render26isShowSurfaceCustomTextureEv");
-    private static final MemorySegment F1640 = Native.symbol("_ZN7Unigine6Render26setShowPhysicsIntersectionEb");
-    private static final MemorySegment F1641 = Native.symbol("_ZN7Unigine6Render25isShowPhysicsIntersectionEv");
-    private static final MemorySegment F1642 = Native.symbol("_ZN7Unigine6Render19setShowIntersectionEb");
-    private static final MemorySegment F1643 = Native.symbol("_ZN7Unigine6Render18isShowIntersectionEv");
-    private static final MemorySegment F1644 = Native.symbol("_ZN7Unigine6Render22setShowManualMaterialsEb");
-    private static final MemorySegment F1645 = Native.symbol("_ZN7Unigine6Render21isShowManualMaterialsEv");
-    private static final MemorySegment F1646 = Native.symbol("_ZN7Unigine6Render25setShowNonManualMaterialsEb");
-    private static final MemorySegment F1647 = Native.symbol("_ZN7Unigine6Render24isShowNonManualMaterialsEv");
-    private static final MemorySegment F1648 = Native.symbol("_ZN7Unigine6Render15setShowClustersEb");
-    private static final MemorySegment F1649 = Native.symbol("_ZN7Unigine6Render14isShowClustersEv");
-    private static final MemorySegment F1650 = Native.symbol("_ZN7Unigine6Render16setShowImmovableENS0_14SHOW_IMMOVABLEE");
-    private static final MemorySegment F1651 = Native.symbol("_ZN7Unigine6Render16getShowImmovableEv");
-    private static final MemorySegment F1652 = Native.symbol("_ZN7Unigine6Render14setShowDynamicEb");
-    private static final MemorySegment F1653 = Native.symbol("_ZN7Unigine6Render13isShowDynamicEv");
-    private static final MemorySegment F1654 = Native.symbol("_ZN7Unigine6Render18setShowTransparentEb");
-    private static final MemorySegment F1655 = Native.symbol("_ZN7Unigine6Render17isShowTransparentEv");
-    private static final MemorySegment F1656 = Native.symbol("_ZN7Unigine6Render25setShowTransparentGBufferEb");
-    private static final MemorySegment F1657 = Native.symbol("_ZN7Unigine6Render24isShowTransparentGBufferEv");
-    private static final MemorySegment F1658 = Native.symbol("_ZN7Unigine6Render33setShowTransparentLightingAmbientEb");
-    private static final MemorySegment F1659 = Native.symbol("_ZN7Unigine6Render32isShowTransparentLightingAmbientEv");
-    private static final MemorySegment F1660 = Native.symbol("_ZN7Unigine6Render42setShowTransparentLightingEnvironmentProbeEb");
-    private static final MemorySegment F1661 = Native.symbol("_ZN7Unigine6Render41isShowTransparentLightingEnvironmentProbeEv");
-    private static final MemorySegment F1662 = Native.symbol("_ZN7Unigine6Render36setShowTransparentLightingVoxelProbeEb");
-    private static final MemorySegment F1663 = Native.symbol("_ZN7Unigine6Render35isShowTransparentLightingVoxelProbeEv");
-    private static final MemorySegment F1664 = Native.symbol("_ZN7Unigine6Render37setShowTransparentLightingPlanarProbeEb");
-    private static final MemorySegment F1665 = Native.symbol("_ZN7Unigine6Render36isShowTransparentLightingPlanarProbeEv");
-    private static final MemorySegment F1666 = Native.symbol("_ZN7Unigine6Render35setShowTransparentLightingLightOmniEb");
-    private static final MemorySegment F1667 = Native.symbol("_ZN7Unigine6Render34isShowTransparentLightingLightOmniEv");
-    private static final MemorySegment F1668 = Native.symbol("_ZN7Unigine6Render35setShowTransparentLightingLightProjEb");
-    private static final MemorySegment F1669 = Native.symbol("_ZN7Unigine6Render34isShowTransparentLightingLightProjEv");
-    private static final MemorySegment F1670 = Native.symbol("_ZN7Unigine6Render36setShowTransparentLightingLightWorldEb");
-    private static final MemorySegment F1671 = Native.symbol("_ZN7Unigine6Render35isShowTransparentLightingLightWorldEv");
-    private static final MemorySegment F1672 = Native.symbol("_ZN7Unigine6Render14setShowAmbientEb");
-    private static final MemorySegment F1673 = Native.symbol("_ZN7Unigine6Render13isShowAmbientEv");
-    private static final MemorySegment F1674 = Native.symbol("_ZN7Unigine6Render20setShowGeodeticPivotEb");
-    private static final MemorySegment F1675 = Native.symbol("_ZN7Unigine6Render19isShowGeodeticPivotEv");
-    private static final MemorySegment F1676 = Native.symbol("_ZN7Unigine6Render20setShowLandscapeMaskEi");
-    private static final MemorySegment F1677 = Native.symbol("_ZN7Unigine6Render20getShowLandscapeMaskEv");
-    private static final MemorySegment F1678 = Native.symbol("_ZN7Unigine6Render22setShowLandscapeAlbedoEb");
-    private static final MemorySegment F1679 = Native.symbol("_ZN7Unigine6Render21isShowLandscapeAlbedoEv");
-    private static final MemorySegment F1680 = Native.symbol("_ZN7Unigine6Render34setShowLandscapeTerrainVTStreamingEb");
-    private static final MemorySegment F1681 = Native.symbol("_ZN7Unigine6Render33isShowLandscapeTerrainVTStreamingEv");
-    private static final MemorySegment F1682 = Native.symbol("_ZN7Unigine6Render27setShowVoxelProbeVisualizerEb");
-    private static final MemorySegment F1683 = Native.symbol("_ZN7Unigine6Render26isShowVoxelProbeVisualizerEv");
-    private static final MemorySegment F1684 = Native.symbol("_ZN7Unigine6Render35setShowVoxelProbeVisualizerGridSizeEi");
-    private static final MemorySegment F1685 = Native.symbol("_ZN7Unigine6Render35getShowVoxelProbeVisualizerGridSizeEv");
-    private static final MemorySegment F1686 = Native.symbol("_ZN7Unigine6Render38setShowVoxelProbeVisualizerSphereScaleEf");
-    private static final MemorySegment F1687 = Native.symbol("_ZN7Unigine6Render38getShowVoxelProbeVisualizerSphereScaleEv");
-    private static final MemorySegment F1688 = Native.symbol("_ZN7Unigine6Render30setShowNodesInteractionTriggerEb");
-    private static final MemorySegment F1689 = Native.symbol("_ZN7Unigine6Render29isShowNodesInteractionTriggerEv");
-    private static final MemorySegment F1690 = Native.symbol("_ZN7Unigine6Render30setShowNodesInteractionClutterEb");
-    private static final MemorySegment F1691 = Native.symbol("_ZN7Unigine6Render29isShowNodesInteractionClutterEv");
-    private static final MemorySegment F1692 = Native.symbol("_ZN7Unigine6Render28setShowNodesInteractionGrassEb");
-    private static final MemorySegment F1693 = Native.symbol("_ZN7Unigine6Render27isShowNodesInteractionGrassEv");
-    private static final MemorySegment F1694 = Native.symbol("_ZN7Unigine6Render15setShowTexturesEi");
-    private static final MemorySegment F1695 = Native.symbol("_ZN7Unigine6Render15getShowTexturesEv");
-    private static final MemorySegment F1696 = Native.symbol("_ZN7Unigine6Render21setShowTexturesOffsetEi");
-    private static final MemorySegment F1697 = Native.symbol("_ZN7Unigine6Render21getShowTexturesOffsetEv");
-    private static final MemorySegment F1698 = Native.symbol("_ZN7Unigine6Render21setShowTexturesNumberEi");
-    private static final MemorySegment F1699 = Native.symbol("_ZN7Unigine6Render21getShowTexturesNumberEv");
-    private static final MemorySegment F1700 = Native.symbol("_ZN7Unigine6Render16setShowTrianglesEi");
-    private static final MemorySegment F1701 = Native.symbol("_ZN7Unigine6Render16getShowTrianglesEv");
-    private static final MemorySegment F1702 = Native.symbol("_ZN7Unigine6Render18setShowVertexColorENS0_17SHOW_VERTEX_COLORE");
-    private static final MemorySegment F1703 = Native.symbol("_ZN7Unigine6Render18getShowVertexColorEv");
-    private static final MemorySegment F1704 = Native.symbol("_ZN7Unigine6Render24setShowTextureResolutionENS0_23SHOW_TEXTURE_RESOLUTIONE");
-    private static final MemorySegment F1705 = Native.symbol("_ZN7Unigine6Render24getShowTextureResolutionEv");
-    private static final MemorySegment F1706 = Native.symbol("_ZN7Unigine6Render30setShowTextureResolutionUVModeENS0_26SHOW_TEXTURE_RESOLUTION_UVE");
-    private static final MemorySegment F1707 = Native.symbol("_ZN7Unigine6Render30getShowTextureResolutionUVModeEv");
-    private static final MemorySegment F1708 = Native.symbol("_ZN7Unigine6Render47setShowTextureResolutionStreamingAccountingModeENS0_44SHOW_TEXTURE_RESOLUTION_STREAMING_ACCOUNTINGE");
-    private static final MemorySegment F1709 = Native.symbol("_ZN7Unigine6Render47getShowTextureResolutionStreamingAccountingModeEv");
-    private static final MemorySegment F1710 = Native.symbol("_ZN7Unigine6Render29setShowTextureResolutionBlendEf");
-    private static final MemorySegment F1711 = Native.symbol("_ZN7Unigine6Render29getShowTextureResolutionBlendEv");
-    private static final MemorySegment F1712 = Native.symbol("_ZN7Unigine6Render27setShowVertexDensityEnabledEb");
-    private static final MemorySegment F1713 = Native.symbol("_ZN7Unigine6Render26isShowVertexDensityEnabledEv");
-    private static final MemorySegment F1714 = Native.symbol("_ZN7Unigine6Render24setShowVertexDensityModeENS0_24SHOW_VERTEX_DENSITY_MODEE");
-    private static final MemorySegment F1715 = Native.symbol("_ZN7Unigine6Render24getShowVertexDensityModeEv");
-    private static final MemorySegment F1716 = Native.symbol("_ZN7Unigine6Render29setShowVertexDensityDepthTestEb");
-    private static final MemorySegment F1717 = Native.symbol("_ZN7Unigine6Render28isShowVertexDensityDepthTestEv");
-    private static final MemorySegment F1718 = Native.symbol("_ZN7Unigine6Render30setShowVertexDensitySearchAreaEi");
-    private static final MemorySegment F1719 = Native.symbol("_ZN7Unigine6Render30getShowVertexDensitySearchAreaEv");
-    private static final MemorySegment F1720 = Native.symbol("_ZN7Unigine6Render29setShowVertexDensityThresholdEi");
-    private static final MemorySegment F1721 = Native.symbol("_ZN7Unigine6Render29getShowVertexDensityThresholdEv");
-    private static final MemorySegment F1722 = Native.symbol("_ZN7Unigine6Render25setShowVertexDensityBlendEf");
-    private static final MemorySegment F1723 = Native.symbol("_ZN7Unigine6Render25getShowVertexDensityBlendEv");
-    private static final MemorySegment F1724 = Native.symbol("_ZN7Unigine6Render26setShowQuadOverdrawEnabledEb");
-    private static final MemorySegment F1725 = Native.symbol("_ZN7Unigine6Render25isShowQuadOverdrawEnabledEv");
-    private static final MemorySegment F1726 = Native.symbol("_ZN7Unigine6Render30setShowQuadOverdrawDisplayModeENS0_31SHOW_QUAD_OVERDRAW_DISPLAY_MODEE");
-    private static final MemorySegment F1727 = Native.symbol("_ZN7Unigine6Render30getShowQuadOverdrawDisplayModeEv");
-    private static final MemorySegment F1728 = Native.symbol("_ZN7Unigine6Render25setShowQuadOverdrawPassesENS0_25SHOW_QUAD_OVERDRAW_PASSESE");
-    private static final MemorySegment F1729 = Native.symbol("_ZN7Unigine6Render25getShowQuadOverdrawPassesEv");
-    private static final MemorySegment F1730 = Native.symbol("_ZN7Unigine6Render28setShowQuadOverdrawWireframeEb");
-    private static final MemorySegment F1731 = Native.symbol("_ZN7Unigine6Render27isShowQuadOverdrawWireframeEv");
-    private static final MemorySegment F1732 = Native.symbol("_ZN7Unigine6Render35setShowQuadOverdrawLandscapeTerrainEb");
-    private static final MemorySegment F1733 = Native.symbol("_ZN7Unigine6Render34isShowQuadOverdrawLandscapeTerrainEv");
-    private static final MemorySegment F1734 = Native.symbol("_ZN7Unigine6Render30setShowQuadOverdrawWaterGlobalEb");
-    private static final MemorySegment F1735 = Native.symbol("_ZN7Unigine6Render29isShowQuadOverdrawWaterGlobalEv");
-    private static final MemorySegment F1736 = Native.symbol("_ZN7Unigine6Render28setShowQuadOverdrawThresholdEi");
-    private static final MemorySegment F1737 = Native.symbol("_ZN7Unigine6Render28getShowQuadOverdrawThresholdEv");
-    private static final MemorySegment F1738 = Native.symbol("_ZN7Unigine6Render24setShowQuadOverdrawBlendEf");
-    private static final MemorySegment F1739 = Native.symbol("_ZN7Unigine6Render24getShowQuadOverdrawBlendEv");
-    private static final MemorySegment F1740 = Native.symbol("_ZN7Unigine6Render19getHDRTextureFormatEv");
-    private static final MemorySegment F1741 = Native.symbol("_ZN7Unigine6Render19getTemporaryTextureEiiiiiiPKcNS0_17TEXTURE_ACCESSORYENS0_16TEXTURE_LIFETIMEEb");
-    private static final MemorySegment F1742 = Native.symbol("_ZN7Unigine6Render19getTemporaryTextureERKNS_3PtrINS_7TextureEEEPKcNS0_17TEXTURE_ACCESSORYENS0_16TEXTURE_LIFETIMEEb");
-    private static final MemorySegment F1743 = Native.symbol("_ZN7Unigine6Render19getTemporaryTextureERKNS_3PtrINS_5ImageEEEiPKcNS0_17TEXTURE_ACCESSORYENS0_16TEXTURE_LIFETIMEEb");
-    private static final MemorySegment F1744 = Native.symbol("_ZN7Unigine6Render21getTemporaryTexture2DEiiiiPKcNS0_17TEXTURE_ACCESSORYENS0_16TEXTURE_LIFETIMEEb");
-    private static final MemorySegment F1745 = Native.symbol("_ZN7Unigine6Render26getTemporaryTexture2DArrayEiiiiiPKcNS0_17TEXTURE_ACCESSORYENS0_16TEXTURE_LIFETIMEEb");
-    private static final MemorySegment F1746 = Native.symbol("_ZN7Unigine6Render21getTemporaryTexture3DEiiiiiPKcNS0_17TEXTURE_ACCESSORYENS0_16TEXTURE_LIFETIMEEb");
-    private static final MemorySegment F1747 = Native.symbol("_ZN7Unigine6Render23getTemporaryTextureCubeEiiiiPKcNS0_17TEXTURE_ACCESSORYENS0_16TEXTURE_LIFETIMEEb");
-    private static final MemorySegment F1748 = Native.symbol("_ZN7Unigine6Render28getTemporaryTextureCubeArrayEiiiiiPKcNS0_17TEXTURE_ACCESSORYENS0_16TEXTURE_LIFETIMEEb");
-    private static final MemorySegment F1749 = Native.symbol("_ZN7Unigine6Render22getTemporaryOldTextureERKNS_3PtrINS_8MaterialEEEiiiiiiiPKcNS0_17TEXTURE_ACCESSORYE");
-    private static final MemorySegment F1750 = Native.symbol("_ZN7Unigine6Render22getTemporaryOldTextureERKNS_3PtrINS_8MaterialEEEiRKNS1_INS_7TextureEEEPKcNS0_17TEXTURE_ACCESSORYE");
-    private static final MemorySegment F1751 = Native.symbol("_ZN7Unigine6Render22getTemporaryOldTextureERKNS_3PtrINS_8MaterialEEEiRKNS1_INS_5ImageEEEiPKcNS0_17TEXTURE_ACCESSORYE");
-    private static final MemorySegment F1752 = Native.symbol("_ZN7Unigine6Render24getTemporaryOldTexture2DERKNS_3PtrINS_8MaterialEEEiiiiiPKcNS0_17TEXTURE_ACCESSORYE");
-    private static final MemorySegment F1753 = Native.symbol("_ZN7Unigine6Render29getTemporaryOldTexture2DArrayERKNS_3PtrINS_8MaterialEEEiiiiiiPKcNS0_17TEXTURE_ACCESSORYE");
-    private static final MemorySegment F1754 = Native.symbol("_ZN7Unigine6Render24getTemporaryOldTexture3DERKNS_3PtrINS_8MaterialEEEiiiiiiPKcNS0_17TEXTURE_ACCESSORYE");
-    private static final MemorySegment F1755 = Native.symbol("_ZN7Unigine6Render26getTemporaryOldTextureCubeERKNS_3PtrINS_8MaterialEEEiiiiiPKcNS0_17TEXTURE_ACCESSORYE");
-    private static final MemorySegment F1756 = Native.symbol("_ZN7Unigine6Render31getTemporaryOldTextureCubeArrayERKNS_3PtrINS_8MaterialEEEiiiiiiPKcNS0_17TEXTURE_ACCESSORYE");
-    private static final MemorySegment F1757 = Native.symbol("_ZN7Unigine6Render23releaseTemporaryTextureERKNS_3PtrINS_7TextureEEE");
-    private static final MemorySegment F1758 = Native.symbol("_ZN7Unigine6Render24releaseTemporaryTexturesERKNS_6VectorINS_3PtrINS_7TextureEEEiNS_15VectorAllocatorEEE");
-    private static final MemorySegment F1759 = Native.symbol("_ZN7Unigine6Render18isTemporaryTextureERKNS_3PtrINS_7TextureEEE");
-    private static final MemorySegment F1760 = Native.symbol("_ZN7Unigine6Render21isTemporaryOldTextureERKNS_3PtrINS_7TextureEEE");
-    private static final MemorySegment F1761 = Native.symbol("_ZN7Unigine6Render24getTemporaryRenderTargetEv");
-    private static final MemorySegment F1762 = Native.symbol("_ZN7Unigine6Render28releaseTemporaryRenderTargetERKNS_3PtrINS_12RenderTargetEEE");
-    private static final MemorySegment F1763 = Native.symbol("_ZN7Unigine6Render17getBlack2DTextureEv");
-    private static final MemorySegment F1764 = Native.symbol("_ZN7Unigine6Render21getBlack2DUIntTextureEv");
-    private static final MemorySegment F1765 = Native.symbol("_ZN7Unigine6Render22getBlack2DArrayTextureEv");
-    private static final MemorySegment F1766 = Native.symbol("_ZN7Unigine6Render19getBlackCubeTextureEv");
-    private static final MemorySegment F1767 = Native.symbol("_ZN7Unigine6Render17getBlack3DTextureEv");
-    private static final MemorySegment F1768 = Native.symbol("_ZN7Unigine6Render17getWhite2DTextureEv");
-    private static final MemorySegment F1769 = Native.symbol("_ZN7Unigine6Render21getWhite2DUIntTextureEv");
-    private static final MemorySegment F1770 = Native.symbol("_ZN7Unigine6Render22getWhite2DArrayTextureEv");
-    private static final MemorySegment F1771 = Native.symbol("_ZN7Unigine6Render19getWhiteCubeTextureEv");
-    private static final MemorySegment F1772 = Native.symbol("_ZN7Unigine6Render17getWhite3DTextureEv");
-    private static final MemorySegment F1773 = Native.symbol("_ZN7Unigine6Render16getGray2DTextureEv");
-    private static final MemorySegment F1774 = Native.symbol("_ZN7Unigine6Render20getGray2DUIntTextureEv");
-    private static final MemorySegment F1775 = Native.symbol("_ZN7Unigine6Render21getGray2DArrayTextureEv");
-    private static final MemorySegment F1776 = Native.symbol("_ZN7Unigine6Render18getGrayCubeTextureEv");
-    private static final MemorySegment F1777 = Native.symbol("_ZN7Unigine6Render16getGray3DTextureEv");
-    private static final MemorySegment F1778 = Native.symbol("_ZN7Unigine6Render12getNumDecalsEv");
-    private static final MemorySegment F1779 = Native.symbol("_ZN7Unigine6Render10getNumDipsEv");
-    private static final MemorySegment F1780 = Native.symbol("_ZN7Unigine6Render12getNumLightsEv");
-    private static final MemorySegment F1781 = Native.symbol("_ZN7Unigine6Render15getNumMaterialsEv");
-    private static final MemorySegment F1782 = Native.symbol("_ZN7Unigine6Render16getNumPrimitivesEv");
-    private static final MemorySegment F1783 = Native.symbol("_ZN7Unigine6Render17getNumReflectionsEv");
-    private static final MemorySegment F1784 = Native.symbol("_ZN7Unigine6Render13getNumShadersEv");
-    private static final MemorySegment F1785 = Native.symbol("_ZN7Unigine6Render13getNumShadowsEv");
-    private static final MemorySegment F1786 = Native.symbol("_ZN7Unigine6Render14getNumSurfacesEv");
-    private static final MemorySegment F1787 = Native.symbol("_ZN7Unigine6Render15getNumTrianglesEv");
-    private static final MemorySegment F1788 = Native.symbol("_ZN7Unigine6Render12loadSettingsEPKcb");
-    private static final MemorySegment F1789 = Native.symbol("_ZN7Unigine6Render12saveSettingsEPKc");
-    private static final MemorySegment F1790 = Native.symbol("_ZN7Unigine6Render9loadWorldERKNS_3PtrINS_3XmlEEE");
-    private static final MemorySegment F1791 = Native.symbol("_ZN7Unigine6Render9saveWorldERKNS_3PtrINS_3XmlEEE");
-    private static final MemorySegment F1792 = Native.symbol("_ZN7Unigine6Render12restoreStateERKNS_3PtrINS_6StreamEEE");
-    private static final MemorySegment F1793 = Native.symbol("_ZN7Unigine6Render9saveStateERKNS_3PtrINS_6StreamEEE");
-    private static final MemorySegment F1794 = Native.symbol("_ZN7Unigine6Render15getCacheTextureERKNS_5UGUIDEb");
-    private static final MemorySegment F1795 = Native.symbol("_ZN7Unigine6Render14reloadResourceEPKc");
-    private static final MemorySegment F1796 = Native.symbol("_ZN7Unigine6Render14reloadResourceERKNS_6VectorINS_6StringEiNS_15VectorAllocatorEEE");
+    private static final MemorySegment F497 = Native.symbol("_ZN7Unigine6Render39setUpscaleFixDisocclusionDepthThresholdEf");
+    private static final MemorySegment F498 = Native.symbol("_ZN7Unigine6Render39getUpscaleFixDisocclusionDepthThresholdEv");
+    private static final MemorySegment F499 = Native.symbol("_ZN7Unigine6Render11setDLSSModeENS0_16RENDER_DLSS_MODEE");
+    private static final MemorySegment F500 = Native.symbol("_ZN7Unigine6Render11getDLSSModeEv");
+    private static final MemorySegment F501 = Native.symbol("_ZN7Unigine6Render13setDLSSPresetENS0_18RENDER_DLSS_PRESETE");
+    private static final MemorySegment F502 = Native.symbol("_ZN7Unigine6Render13getDLSSPresetEv");
+    private static final MemorySegment F503 = Native.symbol("_ZN7Unigine6Render27setDLSSResolutionScaleValueEf");
+    private static final MemorySegment F504 = Native.symbol("_ZN7Unigine6Render27getDLSSResolutionScaleValueEv");
+    private static final MemorySegment F505 = Native.symbol("_ZN7Unigine6Render29setDLSSResolutionScaleEnabledEb");
+    private static final MemorySegment F506 = Native.symbol("_ZN7Unigine6Render28isDLSSResolutionScaleEnabledEv");
+    private static final MemorySegment F507 = Native.symbol("_ZN7Unigine6Render10setFSRModeENS0_15RENDER_FSR_MODEE");
+    private static final MemorySegment F508 = Native.symbol("_ZN7Unigine6Render10getFSRModeEv");
+    private static final MemorySegment F509 = Native.symbol("_ZN7Unigine6Render11setPSSRModeENS0_16RENDER_PSSR_MODEE");
+    private static final MemorySegment F510 = Native.symbol("_ZN7Unigine6Render11getPSSRModeEv");
+    private static final MemorySegment F511 = Native.symbol("_ZN7Unigine6Render21setFSREnableSharpnessEb");
+    private static final MemorySegment F512 = Native.symbol("_ZN7Unigine6Render20isFSREnableSharpnessEv");
+    private static final MemorySegment F513 = Native.symbol("_ZN7Unigine6Render15setFSRSharpnessEf");
+    private static final MemorySegment F514 = Native.symbol("_ZN7Unigine6Render15getFSRSharpnessEv");
+    private static final MemorySegment F515 = Native.symbol("_ZN7Unigine6Render17setFSRPreExposureEf");
+    private static final MemorySegment F516 = Native.symbol("_ZN7Unigine6Render17getFSRPreExposureEv");
+    private static final MemorySegment F517 = Native.symbol("_ZN7Unigine6Render27setFSRCustomResolutionScaleEf");
+    private static final MemorySegment F518 = Native.symbol("_ZN7Unigine6Render27getFSRCustomResolutionScaleEv");
+    private static final MemorySegment F519 = Native.symbol("_ZN7Unigine6Render19setFSRShowDebugViewEb");
+    private static final MemorySegment F520 = Native.symbol("_ZN7Unigine6Render18isFSRShowDebugViewEv");
+    private static final MemorySegment F521 = Native.symbol("_ZN7Unigine6Render27setDynamicResolutionEnabledEb");
+    private static final MemorySegment F522 = Native.symbol("_ZN7Unigine6Render26isDynamicResolutionEnabledEv");
+    private static final MemorySegment F523 = Native.symbol("_ZN7Unigine6Render28setDynamicResolutionScaleMinEf");
+    private static final MemorySegment F524 = Native.symbol("_ZN7Unigine6Render28getDynamicResolutionScaleMinEv");
+    private static final MemorySegment F525 = Native.symbol("_ZN7Unigine6Render28setDynamicResolutionScaleMaxEf");
+    private static final MemorySegment F526 = Native.symbol("_ZN7Unigine6Render28getDynamicResolutionScaleMaxEv");
+    private static final MemorySegment F527 = Native.symbol("_ZN7Unigine6Render29setDynamicResolutionDimensionENS0_35RENDER_DYNAMIC_RESOLUTION_DIMENSIONE");
+    private static final MemorySegment F528 = Native.symbol("_ZN7Unigine6Render29getDynamicResolutionDimensionEv");
+    private static final MemorySegment F529 = Native.symbol("_ZN7Unigine6Render24setDynamicResolutionStepEf");
+    private static final MemorySegment F530 = Native.symbol("_ZN7Unigine6Render24getDynamicResolutionStepEv");
+    private static final MemorySegment F531 = Native.symbol("_ZN7Unigine6Render33setDynamicResolutionDownThresholdEf");
+    private static final MemorySegment F532 = Native.symbol("_ZN7Unigine6Render33getDynamicResolutionDownThresholdEv");
+    private static final MemorySegment F533 = Native.symbol("_ZN7Unigine6Render31setDynamicResolutionUpThresholdEf");
+    private static final MemorySegment F534 = Native.symbol("_ZN7Unigine6Render31getDynamicResolutionUpThresholdEv");
+    private static final MemorySegment F535 = Native.symbol("_ZN7Unigine6Render32setDynamicResolutionWarmupFramesEi");
+    private static final MemorySegment F536 = Native.symbol("_ZN7Unigine6Render32getDynamicResolutionWarmupFramesEv");
+    private static final MemorySegment F537 = Native.symbol("_ZN7Unigine6Render30setDynamicResolutionDownFramesEi");
+    private static final MemorySegment F538 = Native.symbol("_ZN7Unigine6Render30getDynamicResolutionDownFramesEv");
+    private static final MemorySegment F539 = Native.symbol("_ZN7Unigine6Render28setDynamicResolutionUpFramesEi");
+    private static final MemorySegment F540 = Native.symbol("_ZN7Unigine6Render28getDynamicResolutionUpFramesEv");
+    private static final MemorySegment F541 = Native.symbol("_ZN7Unigine6Render34setDynamicResolutionCooldownFramesEi");
+    private static final MemorySegment F542 = Native.symbol("_ZN7Unigine6Render34getDynamicResolutionCooldownFramesEv");
+    private static final MemorySegment F543 = Native.symbol("_ZN7Unigine6Render29setDynamicResolutionTargetFPSEi");
+    private static final MemorySegment F544 = Native.symbol("_ZN7Unigine6Render29getDynamicResolutionTargetFPSEv");
+    private static final MemorySegment F545 = Native.symbol("_ZN7Unigine6Render36setDynamicResolutionAlignmentEnabledEb");
+    private static final MemorySegment F546 = Native.symbol("_ZN7Unigine6Render35isDynamicResolutionAlignmentEnabledEv");
+    private static final MemorySegment F547 = Native.symbol("_ZN7Unigine6Render24setSurfaceIDMultilayeredEb");
+    private static final MemorySegment F548 = Native.symbol("_ZN7Unigine6Render23isSurfaceIDMultilayeredEv");
+    private static final MemorySegment F549 = Native.symbol("_ZN7Unigine6Render12setAlphaFadeEb");
+    private static final MemorySegment F550 = Native.symbol("_ZN7Unigine6Render11isAlphaFadeEv");
+    private static final MemorySegment F551 = Native.symbol("_ZN7Unigine6Render12setAuxiliaryEb");
+    private static final MemorySegment F552 = Native.symbol("_ZN7Unigine6Render11isAuxiliaryEv");
+    private static final MemorySegment F553 = Native.symbol("_ZN7Unigine6Render9setDecalsEb");
+    private static final MemorySegment F554 = Native.symbol("_ZN7Unigine6Render8isDecalsEv");
+    private static final MemorySegment F555 = Native.symbol("_ZN7Unigine6Render13setRefractionEb");
+    private static final MemorySegment F556 = Native.symbol("_ZN7Unigine6Render12isRefractionEv");
+    private static final MemorySegment F557 = Native.symbol("_ZN7Unigine6Render23setRefractionDispersionERKNS_4Math4vec3E");
+    private static final MemorySegment F558 = Native.symbol("_ZN7Unigine6Render23getRefractionDispersionEv");
+    private static final MemorySegment F559 = Native.symbol("_ZN7Unigine6Render46setRefractionWarpBackgroundTransparentSurfacesEi");
+    private static final MemorySegment F560 = Native.symbol("_ZN7Unigine6Render46getRefractionWarpBackgroundTransparentSurfacesEv");
+    private static final MemorySegment F561 = Native.symbol("_ZN7Unigine6Render18setTransparentBlurEb");
+    private static final MemorySegment F562 = Native.symbol("_ZN7Unigine6Render17isTransparentBlurEv");
+    private static final MemorySegment F563 = Native.symbol("_ZN7Unigine6Render20setReflectionDynamicEb");
+    private static final MemorySegment F564 = Native.symbol("_ZN7Unigine6Render19isReflectionDynamicEv");
+    private static final MemorySegment F565 = Native.symbol("_ZN7Unigine6Render17setReflectionLodsEb");
+    private static final MemorySegment F566 = Native.symbol("_ZN7Unigine6Render16isReflectionLodsEv");
+    private static final MemorySegment F567 = Native.symbol("_ZN7Unigine6Render35setReflectionDynamicRoughnessOffsetEb");
+    private static final MemorySegment F568 = Native.symbol("_ZN7Unigine6Render34isReflectionDynamicRoughnessOffsetEv");
+    private static final MemorySegment F569 = Native.symbol("_ZN7Unigine6Render29setReflectionDynamicAlphaFadeEb");
+    private static final MemorySegment F570 = Native.symbol("_ZN7Unigine6Render28isReflectionDynamicAlphaFadeEv");
+    private static final MemorySegment F571 = Native.symbol("_ZN7Unigine6Render15setSSRTGIPresetEi");
+    private static final MemorySegment F572 = Native.symbol("_ZN7Unigine6Render15getSSRTGIPresetEv");
+    private static final MemorySegment F573 = Native.symbol("_ZN7Unigine6Render23getSSRTGIPresetNumNamesEv");
+    private static final MemorySegment F574 = Native.symbol("_ZN7Unigine6Render19getSSRTGIPresetNameEi");
+    private static final MemorySegment F575 = Native.symbol("_ZN7Unigine6Render20setSSRTGIFastTracingEb");
+    private static final MemorySegment F576 = Native.symbol("_ZN7Unigine6Render19isSSRTGIFastTracingEv");
+    private static final MemorySegment F577 = Native.symbol("_ZN7Unigine6Render26setSSRTGIIncreasedAccuracyEb");
+    private static final MemorySegment F578 = Native.symbol("_ZN7Unigine6Render25isSSRTGIIncreasedAccuracyEv");
+    private static final MemorySegment F579 = Native.symbol("_ZN7Unigine6Render18setSSRTGIUpscalingEb");
+    private static final MemorySegment F580 = Native.symbol("_ZN7Unigine6Render17isSSRTGIUpscalingEv");
+    private static final MemorySegment F581 = Native.symbol("_ZN7Unigine6Render19setSSRTGIResolutionEi");
+    private static final MemorySegment F582 = Native.symbol("_ZN7Unigine6Render19getSSRTGIResolutionEv");
+    private static final MemorySegment F583 = Native.symbol("_ZN7Unigine6Render24setSSRTGIResolutionDepthEi");
+    private static final MemorySegment F584 = Native.symbol("_ZN7Unigine6Render24getSSRTGIResolutionDepthEv");
+    private static final MemorySegment F585 = Native.symbol("_ZN7Unigine6Render16setSSRTGINumRaysEi");
+    private static final MemorySegment F586 = Native.symbol("_ZN7Unigine6Render16getSSRTGINumRaysEv");
+    private static final MemorySegment F587 = Native.symbol("_ZN7Unigine6Render17setSSRTGINumStepsEi");
+    private static final MemorySegment F588 = Native.symbol("_ZN7Unigine6Render17getSSRTGINumStepsEv");
+    private static final MemorySegment F589 = Native.symbol("_ZN7Unigine6Render17setSSRTGIStepSizeEf");
+    private static final MemorySegment F590 = Native.symbol("_ZN7Unigine6Render17getSSRTGIStepSizeEv");
+    private static final MemorySegment F591 = Native.symbol("_ZN7Unigine6Render7setSSAOEb");
+    private static final MemorySegment F592 = Native.symbol("_ZN7Unigine6Render6isSSAOEv");
+    private static final MemorySegment F593 = Native.symbol("_ZN7Unigine6Render13setSSAOCavityEb");
+    private static final MemorySegment F594 = Native.symbol("_ZN7Unigine6Render12isSSAOCavityEv");
+    private static final MemorySegment F595 = Native.symbol("_ZN7Unigine6Render16setSSAOIntensityEf");
+    private static final MemorySegment F596 = Native.symbol("_ZN7Unigine6Render16getSSAOIntensityEv");
+    private static final MemorySegment F597 = Native.symbol("_ZN7Unigine6Render26setSSAOIntensityReflectionEf");
+    private static final MemorySegment F598 = Native.symbol("_ZN7Unigine6Render26getSSAOIntensityReflectionEv");
+    private static final MemorySegment F599 = Native.symbol("_ZN7Unigine6Render22setSSAOCavityIntensityEf");
+    private static final MemorySegment F600 = Native.symbol("_ZN7Unigine6Render22getSSAOCavityIntensityEv");
+    private static final MemorySegment F601 = Native.symbol("_ZN7Unigine6Render19setSSAOCavityRadiusEf");
+    private static final MemorySegment F602 = Native.symbol("_ZN7Unigine6Render19getSSAOCavityRadiusEv");
+    private static final MemorySegment F603 = Native.symbol("_ZN7Unigine6Render16setSSAOThresholdEf");
+    private static final MemorySegment F604 = Native.symbol("_ZN7Unigine6Render16getSSAOThresholdEv");
+    private static final MemorySegment F605 = Native.symbol("_ZN7Unigine6Render7setSSGIEb");
+    private static final MemorySegment F606 = Native.symbol("_ZN7Unigine6Render6isSSGIEv");
+    private static final MemorySegment F607 = Native.symbol("_ZN7Unigine6Render16setSSGIIntensityEf");
+    private static final MemorySegment F608 = Native.symbol("_ZN7Unigine6Render16getSSGIIntensityEv");
+    private static final MemorySegment F609 = Native.symbol("_ZN7Unigine6Render16setSSGIThresholdEf");
+    private static final MemorySegment F610 = Native.symbol("_ZN7Unigine6Render16getSSGIThresholdEv");
+    private static final MemorySegment F611 = Native.symbol("_ZN7Unigine6Render21setSSGIIntensityBoostEi");
+    private static final MemorySegment F612 = Native.symbol("_ZN7Unigine6Render21getSSGIIntensityBoostEv");
+    private static final MemorySegment F613 = Native.symbol("_ZN7Unigine6Render25setSSGIInformationLostFixEb");
+    private static final MemorySegment F614 = Native.symbol("_ZN7Unigine6Render24isSSGIInformationLostFixEv");
+    private static final MemorySegment F615 = Native.symbol("_ZN7Unigine6Render13setBentNormalEb");
+    private static final MemorySegment F616 = Native.symbol("_ZN7Unigine6Render12isBentNormalEv");
+    private static final MemorySegment F617 = Native.symbol("_ZN7Unigine6Render28setBentNormalFixOverlitAreasEb");
+    private static final MemorySegment F618 = Native.symbol("_ZN7Unigine6Render27isBentNormalFixOverlitAreasEv");
+    private static final MemorySegment F619 = Native.symbol("_ZN7Unigine6Render22setBentNormalThresholdEf");
+    private static final MemorySegment F620 = Native.symbol("_ZN7Unigine6Render22getBentNormalThresholdEv");
+    private static final MemorySegment F621 = Native.symbol("_ZN7Unigine6Render6setSSREb");
+    private static final MemorySegment F622 = Native.symbol("_ZN7Unigine6Render5isSSREv");
+    private static final MemorySegment F623 = Native.symbol("_ZN7Unigine6Render12setSSRPresetEi");
+    private static final MemorySegment F624 = Native.symbol("_ZN7Unigine6Render12getSSRPresetEv");
+    private static final MemorySegment F625 = Native.symbol("_ZN7Unigine6Render20getSSRPresetNumNamesEv");
+    private static final MemorySegment F626 = Native.symbol("_ZN7Unigine6Render16getSSRPresetNameEi");
+    private static final MemorySegment F627 = Native.symbol("_ZN7Unigine6Render17setSSRInfiniteRayEb");
+    private static final MemorySegment F628 = Native.symbol("_ZN7Unigine6Render16isSSRInfiniteRayEv");
+    private static final MemorySegment F629 = Native.symbol("_ZN7Unigine6Render23setSSRIncreasedAccuracyEb");
+    private static final MemorySegment F630 = Native.symbol("_ZN7Unigine6Render22isSSRIncreasedAccuracyEv");
+    private static final MemorySegment F631 = Native.symbol("_ZN7Unigine6Render16setSSRResolutionEi");
+    private static final MemorySegment F632 = Native.symbol("_ZN7Unigine6Render16getSSRResolutionEv");
+    private static final MemorySegment F633 = Native.symbol("_ZN7Unigine6Render21setSSRResolutionDepthEi");
+    private static final MemorySegment F634 = Native.symbol("_ZN7Unigine6Render21getSSRResolutionDepthEv");
+    private static final MemorySegment F635 = Native.symbol("_ZN7Unigine6Render21setSSRResolutionColorEi");
+    private static final MemorySegment F636 = Native.symbol("_ZN7Unigine6Render21getSSRResolutionColorEv");
+    private static final MemorySegment F637 = Native.symbol("_ZN7Unigine6Render27setSSRAlphaAccumulationModeEi");
+    private static final MemorySegment F638 = Native.symbol("_ZN7Unigine6Render27getSSRAlphaAccumulationModeEv");
+    private static final MemorySegment F639 = Native.symbol("_ZN7Unigine6Render24setSSRInformationLostFixEb");
+    private static final MemorySegment F640 = Native.symbol("_ZN7Unigine6Render23isSSRInformationLostFixEv");
+    private static final MemorySegment F641 = Native.symbol("_ZN7Unigine6Render13setSSRNumRaysEi");
+    private static final MemorySegment F642 = Native.symbol("_ZN7Unigine6Render13getSSRNumRaysEv");
+    private static final MemorySegment F643 = Native.symbol("_ZN7Unigine6Render14setSSRNumStepsEi");
+    private static final MemorySegment F644 = Native.symbol("_ZN7Unigine6Render14getSSRNumStepsEv");
+    private static final MemorySegment F645 = Native.symbol("_ZN7Unigine6Render23setSSRNonLinearStepSizeEf");
+    private static final MemorySegment F646 = Native.symbol("_ZN7Unigine6Render23getSSRNonLinearStepSizeEv");
+    private static final MemorySegment F647 = Native.symbol("_ZN7Unigine6Render29setSSRPerspectiveCompensationEf");
+    private static final MemorySegment F648 = Native.symbol("_ZN7Unigine6Render29getSSRPerspectiveCompensationEv");
+    private static final MemorySegment F649 = Native.symbol("_ZN7Unigine6Render14setSSRStepSizeEf");
+    private static final MemorySegment F650 = Native.symbol("_ZN7Unigine6Render14getSSRStepSizeEv");
+    private static final MemorySegment F651 = Native.symbol("_ZN7Unigine6Render28setSSRVisibilityRoughnessMinEf");
+    private static final MemorySegment F652 = Native.symbol("_ZN7Unigine6Render28getSSRVisibilityRoughnessMinEv");
+    private static final MemorySegment F653 = Native.symbol("_ZN7Unigine6Render28setSSRVisibilityRoughnessMaxEf");
+    private static final MemorySegment F654 = Native.symbol("_ZN7Unigine6Render28getSSRVisibilityRoughnessMaxEv");
+    private static final MemorySegment F655 = Native.symbol("_ZN7Unigine6Render24setSSRRoughnessMipOffsetEf");
+    private static final MemorySegment F656 = Native.symbol("_ZN7Unigine6Render24getSSRRoughnessMipOffsetEv");
+    private static final MemorySegment F657 = Native.symbol("_ZN7Unigine6Render15setSSRThresholdEf");
+    private static final MemorySegment F658 = Native.symbol("_ZN7Unigine6Render15getSSRThresholdEv");
+    private static final MemorySegment F659 = Native.symbol("_ZN7Unigine6Render24setSSRThresholdOcclusionEf");
+    private static final MemorySegment F660 = Native.symbol("_ZN7Unigine6Render24getSSRThresholdOcclusionEv");
+    private static final MemorySegment F661 = Native.symbol("_ZN7Unigine6Render16setSSRNormalBiasEf");
+    private static final MemorySegment F662 = Native.symbol("_ZN7Unigine6Render16getSSRNormalBiasEv");
+    private static final MemorySegment F663 = Native.symbol("_ZN7Unigine6Render14setSSRViewBiasEf");
+    private static final MemorySegment F664 = Native.symbol("_ZN7Unigine6Render14getSSRViewBiasEv");
+    private static final MemorySegment F665 = Native.symbol("_ZN7Unigine6Render22setSSRTonemappingGammaEf");
+    private static final MemorySegment F666 = Native.symbol("_ZN7Unigine6Render22getSSRTonemappingGammaEv");
+    private static final MemorySegment F667 = Native.symbol("_ZN7Unigine6Render42setIndirectDiffuseTemporalFilteringEnabledEb");
+    private static final MemorySegment F668 = Native.symbol("_ZN7Unigine6Render41isIndirectDiffuseTemporalFilteringEnabledEv");
+    private static final MemorySegment F669 = Native.symbol("_ZN7Unigine6Render45setIndirectDiffuseTemporalFilteringFrameCountEf");
+    private static final MemorySegment F670 = Native.symbol("_ZN7Unigine6Render45getIndirectDiffuseTemporalFilteringFrameCountEv");
+    private static final MemorySegment F671 = Native.symbol("_ZN7Unigine6Render48setIndirectDiffuseTemporalFilteringFrameCountMinEf");
+    private static final MemorySegment F672 = Native.symbol("_ZN7Unigine6Render48getIndirectDiffuseTemporalFilteringFrameCountMinEv");
+    private static final MemorySegment F673 = Native.symbol("_ZN7Unigine6Render57setIndirectDiffuseTemporalFilteringColorClampingIntensityEf");
+    private static final MemorySegment F674 = Native.symbol("_ZN7Unigine6Render57getIndirectDiffuseTemporalFilteringColorClampingIntensityEv");
+    private static final MemorySegment F675 = Native.symbol("_ZN7Unigine6Render59setIndirectDiffuseTemporalFilteringColorClampingIntensityAOEf");
+    private static final MemorySegment F676 = Native.symbol("_ZN7Unigine6Render59getIndirectDiffuseTemporalFilteringColorClampingIntensityAOEv");
+    private static final MemorySegment F677 = Native.symbol("_ZN7Unigine6Render65setIndirectDiffuseTemporalFilteringColorClampingVelocityThresholdEf");
+    private static final MemorySegment F678 = Native.symbol("_ZN7Unigine6Render65getIndirectDiffuseTemporalFilteringColorClampingVelocityThresholdEv");
+    private static final MemorySegment F679 = Native.symbol("_ZN7Unigine6Render66setIndirectDiffuseTemporalFilteringFramesClampingVelocityThresholdEf");
+    private static final MemorySegment F680 = Native.symbol("_ZN7Unigine6Render66getIndirectDiffuseTemporalFilteringFramesClampingVelocityThresholdEv");
+    private static final MemorySegment F681 = Native.symbol("_ZN7Unigine6Render32setIndirectDiffuseDenoiseEnabledEb");
+    private static final MemorySegment F682 = Native.symbol("_ZN7Unigine6Render31isIndirectDiffuseDenoiseEnabledEv");
+    private static final MemorySegment F683 = Native.symbol("_ZN7Unigine6Render36setIndirectDiffuseDenoiseMaskEnabledEb");
+    private static final MemorySegment F684 = Native.symbol("_ZN7Unigine6Render35isIndirectDiffuseDenoiseMaskEnabledEv");
+    private static final MemorySegment F685 = Native.symbol("_ZN7Unigine6Render34setIndirectDiffuseDenoiseThresholdEf");
+    private static final MemorySegment F686 = Native.symbol("_ZN7Unigine6Render34getIndirectDiffuseDenoiseThresholdEv");
+    private static final MemorySegment F687 = Native.symbol("_ZN7Unigine6Render36setIndirectDiffuseDenoiseThresholdAOEf");
+    private static final MemorySegment F688 = Native.symbol("_ZN7Unigine6Render36getIndirectDiffuseDenoiseThresholdAOEv");
+    private static final MemorySegment F689 = Native.symbol("_ZN7Unigine6Render43setIndirectSpecularTemporalFilteringEnabledEb");
+    private static final MemorySegment F690 = Native.symbol("_ZN7Unigine6Render42isIndirectSpecularTemporalFilteringEnabledEv");
+    private static final MemorySegment F691 = Native.symbol("_ZN7Unigine6Render46setIndirectSpecularTemporalFilteringFrameCountEf");
+    private static final MemorySegment F692 = Native.symbol("_ZN7Unigine6Render46getIndirectSpecularTemporalFilteringFrameCountEv");
+    private static final MemorySegment F693 = Native.symbol("_ZN7Unigine6Render49setIndirectSpecularTemporalFilteringFrameCountMinEf");
+    private static final MemorySegment F694 = Native.symbol("_ZN7Unigine6Render49getIndirectSpecularTemporalFilteringFrameCountMinEv");
+    private static final MemorySegment F695 = Native.symbol("_ZN7Unigine6Render58setIndirectSpecularTemporalFilteringColorClampingIntensityEf");
+    private static final MemorySegment F696 = Native.symbol("_ZN7Unigine6Render58getIndirectSpecularTemporalFilteringColorClampingIntensityEv");
+    private static final MemorySegment F697 = Native.symbol("_ZN7Unigine6Render60setIndirectSpecularTemporalFilteringColorClampingIntensityAOEf");
+    private static final MemorySegment F698 = Native.symbol("_ZN7Unigine6Render60getIndirectSpecularTemporalFilteringColorClampingIntensityAOEv");
+    private static final MemorySegment F699 = Native.symbol("_ZN7Unigine6Render66setIndirectSpecularTemporalFilteringColorClampingVelocityThresholdEf");
+    private static final MemorySegment F700 = Native.symbol("_ZN7Unigine6Render66getIndirectSpecularTemporalFilteringColorClampingVelocityThresholdEv");
+    private static final MemorySegment F701 = Native.symbol("_ZN7Unigine6Render67setIndirectSpecularTemporalFilteringFramesClampingVelocityThresholdEf");
+    private static final MemorySegment F702 = Native.symbol("_ZN7Unigine6Render67getIndirectSpecularTemporalFilteringFramesClampingVelocityThresholdEv");
+    private static final MemorySegment F703 = Native.symbol("_ZN7Unigine6Render51setIndirectSpecularTemporalFilteringAngleDependenceEb");
+    private static final MemorySegment F704 = Native.symbol("_ZN7Unigine6Render50isIndirectSpecularTemporalFilteringAngleDependenceEv");
+    private static final MemorySegment F705 = Native.symbol("_ZN7Unigine6Render56setIndirectSpecularTemporalFilteringColorClampingGrazingEf");
+    private static final MemorySegment F706 = Native.symbol("_ZN7Unigine6Render56getIndirectSpecularTemporalFilteringColorClampingGrazingEv");
+    private static final MemorySegment F707 = Native.symbol("_ZN7Unigine6Render53setIndirectSpecularTemporalFilteringFrameCountGrazingEf");
+    private static final MemorySegment F708 = Native.symbol("_ZN7Unigine6Render53getIndirectSpecularTemporalFilteringFrameCountGrazingEv");
+    private static final MemorySegment F709 = Native.symbol("_ZN7Unigine6Render33setIndirectSpecularDenoiseEnabledEb");
+    private static final MemorySegment F710 = Native.symbol("_ZN7Unigine6Render32isIndirectSpecularDenoiseEnabledEv");
+    private static final MemorySegment F711 = Native.symbol("_ZN7Unigine6Render37setIndirectSpecularDenoiseMaskEnabledEb");
+    private static final MemorySegment F712 = Native.symbol("_ZN7Unigine6Render36isIndirectSpecularDenoiseMaskEnabledEv");
+    private static final MemorySegment F713 = Native.symbol("_ZN7Unigine6Render35setIndirectSpecularDenoiseThresholdEf");
+    private static final MemorySegment F714 = Native.symbol("_ZN7Unigine6Render35getIndirectSpecularDenoiseThresholdEv");
+    private static final MemorySegment F715 = Native.symbol("_ZN7Unigine6Render37setIndirectSpecularDenoiseThresholdAOEf");
+    private static final MemorySegment F716 = Native.symbol("_ZN7Unigine6Render37getIndirectSpecularDenoiseThresholdAOEv");
+    private static final MemorySegment F717 = Native.symbol("_ZN7Unigine6Render16setDenoisePresetEi");
+    private static final MemorySegment F718 = Native.symbol("_ZN7Unigine6Render16getDenoisePresetEv");
+    private static final MemorySegment F719 = Native.symbol("_ZN7Unigine6Render24getDenoisePresetNumNamesEv");
+    private static final MemorySegment F720 = Native.symbol("_ZN7Unigine6Render20getDenoisePresetNameEi");
+    private static final MemorySegment F721 = Native.symbol("_ZN7Unigine6Render21setDenoiseInterleavedEb");
+    private static final MemorySegment F722 = Native.symbol("_ZN7Unigine6Render20isDenoiseInterleavedEv");
+    private static final MemorySegment F723 = Native.symbol("_ZN7Unigine6Render16setDenoiseRadiusEi");
+    private static final MemorySegment F724 = Native.symbol("_ZN7Unigine6Render16getDenoiseRadiusEv");
+    private static final MemorySegment F725 = Native.symbol("_ZN7Unigine6Render27setDenoiseNumBlurIterationsEi");
+    private static final MemorySegment F726 = Native.symbol("_ZN7Unigine6Render27getDenoiseNumBlurIterationsEv");
+    private static final MemorySegment F727 = Native.symbol("_ZN7Unigine6Render39setDenoiseInformationLostDepthThresholdEf");
+    private static final MemorySegment F728 = Native.symbol("_ZN7Unigine6Render39getDenoiseInformationLostDepthThresholdEv");
+    private static final MemorySegment F729 = Native.symbol("_ZN7Unigine6Render40setDenoiseWrongVelocityFixByDepthEnabledEb");
+    private static final MemorySegment F730 = Native.symbol("_ZN7Unigine6Render39isDenoiseWrongVelocityFixByDepthEnabledEv");
+    private static final MemorySegment F731 = Native.symbol("_ZN7Unigine6Render42setDenoiseWrongVelocityFixByDepthThresholdEf");
+    private static final MemorySegment F732 = Native.symbol("_ZN7Unigine6Render42getDenoiseWrongVelocityFixByDepthThresholdEv");
+    private static final MemorySegment F733 = Native.symbol("_ZN7Unigine6Render47setDenoiseAntialiasingFixByEdgeDetectionEnabledEb");
+    private static final MemorySegment F734 = Native.symbol("_ZN7Unigine6Render46isDenoiseAntialiasingFixByEdgeDetectionEnabledEv");
+    private static final MemorySegment F735 = Native.symbol("_ZN7Unigine6Render49setDenoiseAntialiasingFixByEdgeDetectionThresholdEf");
+    private static final MemorySegment F736 = Native.symbol("_ZN7Unigine6Render49getDenoiseAntialiasingFixByEdgeDetectionThresholdEv");
+    private static final MemorySegment F737 = Native.symbol("_ZN7Unigine6Render22setDenoiseAOMaskRadiusEf");
+    private static final MemorySegment F738 = Native.symbol("_ZN7Unigine6Render22getDenoiseAOMaskRadiusEv");
+    private static final MemorySegment F739 = Native.symbol("_ZN7Unigine6Render37setDenoiseColorClampingBlurResolutionEi");
+    private static final MemorySegment F740 = Native.symbol("_ZN7Unigine6Render37getDenoiseColorClampingBlurResolutionEv");
+    private static final MemorySegment F741 = Native.symbol("_ZN7Unigine6Render33setDenoiseColorClampingBlurRadiusEf");
+    private static final MemorySegment F742 = Native.symbol("_ZN7Unigine6Render33getDenoiseColorClampingBlurRadiusEv");
+    private static final MemorySegment F743 = Native.symbol("_ZN7Unigine6Render36setDenoiseColorClampingBlurIntensityEf");
+    private static final MemorySegment F744 = Native.symbol("_ZN7Unigine6Render36getDenoiseColorClampingBlurIntensityEv");
+    private static final MemorySegment F745 = Native.symbol("_ZN7Unigine6Render38setDenoiseColorClampingBlurIntensityAOEf");
+    private static final MemorySegment F746 = Native.symbol("_ZN7Unigine6Render38getDenoiseColorClampingBlurIntensityAOEv");
+    private static final MemorySegment F747 = Native.symbol("_ZN7Unigine6Render35setDenoiseInformationLostFixFlickerEf");
+    private static final MemorySegment F748 = Native.symbol("_ZN7Unigine6Render35getDenoiseInformationLostFixFlickerEv");
+    private static final MemorySegment F749 = Native.symbol("_ZN7Unigine6Render31setDenoiseHotPixelsFixIntensityEf");
+    private static final MemorySegment F750 = Native.symbol("_ZN7Unigine6Render31getDenoiseHotPixelsFixIntensityEv");
+    private static final MemorySegment F751 = Native.symbol("_ZN7Unigine6Render31setDenoiseDenoiseMaskFrameCountEf");
+    private static final MemorySegment F752 = Native.symbol("_ZN7Unigine6Render31getDenoiseDenoiseMaskFrameCountEv");
+    private static final MemorySegment F753 = Native.symbol("_ZN7Unigine6Render38setDenoiseDenoiseMaskVelocityThresholdEf");
+    private static final MemorySegment F754 = Native.symbol("_ZN7Unigine6Render38getDenoiseDenoiseMaskVelocityThresholdEv");
+    private static final MemorySegment F755 = Native.symbol("_ZN7Unigine6Render41setDenoiseDenoiseMaskInformationLostBoostEf");
+    private static final MemorySegment F756 = Native.symbol("_ZN7Unigine6Render41getDenoiseDenoiseMaskInformationLostBoostEv");
+    private static final MemorySegment F757 = Native.symbol("_ZN7Unigine6Render25setDenoiseDenoiseMaskBiasEf");
+    private static final MemorySegment F758 = Native.symbol("_ZN7Unigine6Render25getDenoiseDenoiseMaskBiasEv");
+    private static final MemorySegment F759 = Native.symbol("_ZN7Unigine6Render37setDenoiseDenoiseMaskDenoiseThresholdEf");
+    private static final MemorySegment F760 = Native.symbol("_ZN7Unigine6Render37getDenoiseDenoiseMaskDenoiseThresholdEv");
+    private static final MemorySegment F761 = Native.symbol("_ZN7Unigine6Render8setSSSSSEb");
+    private static final MemorySegment F762 = Native.symbol("_ZN7Unigine6Render7isSSSSSEv");
+    private static final MemorySegment F763 = Native.symbol("_ZN7Unigine6Render14setSSSSSPresetEi");
+    private static final MemorySegment F764 = Native.symbol("_ZN7Unigine6Render14getSSSSSPresetEv");
+    private static final MemorySegment F765 = Native.symbol("_ZN7Unigine6Render22getSSSSSPresetNumNamesEv");
+    private static final MemorySegment F766 = Native.symbol("_ZN7Unigine6Render18getSSSSSPresetNameEi");
+    private static final MemorySegment F767 = Native.symbol("_ZN7Unigine6Render15setSSSSSQualityEi");
+    private static final MemorySegment F768 = Native.symbol("_ZN7Unigine6Render15getSSSSSQualityEv");
+    private static final MemorySegment F769 = Native.symbol("_ZN7Unigine6Render18setSSSSSResolutionEi");
+    private static final MemorySegment F770 = Native.symbol("_ZN7Unigine6Render18getSSSSSResolutionEv");
+    private static final MemorySegment F771 = Native.symbol("_ZN7Unigine6Render14setSSSSSRadiusEf");
+    private static final MemorySegment F772 = Native.symbol("_ZN7Unigine6Render14getSSSSSRadiusEv");
+    private static final MemorySegment F773 = Native.symbol("_ZN7Unigine6Render13setSSSSSColorERKNS_4Math4vec4E");
+    private static final MemorySegment F774 = Native.symbol("_ZN7Unigine6Render13getSSSSSColorEv");
+    private static final MemorySegment F775 = Native.symbol("_ZN7Unigine6Render15setSSSSSDiffuseEb");
+    private static final MemorySegment F776 = Native.symbol("_ZN7Unigine6Render14isSSSSSDiffuseEv");
+    private static final MemorySegment F777 = Native.symbol("_ZN7Unigine6Render15setSSSSSAmbientEb");
+    private static final MemorySegment F778 = Native.symbol("_ZN7Unigine6Render14isSSSSSAmbientEv");
+    private static final MemorySegment F779 = Native.symbol("_ZN7Unigine6Render20setSSSSSMinThresholdEf");
+    private static final MemorySegment F780 = Native.symbol("_ZN7Unigine6Render20getSSSSSMinThresholdEv");
+    private static final MemorySegment F781 = Native.symbol("_ZN7Unigine6Render20setSSSSSMaxThresholdEf");
+    private static final MemorySegment F782 = Native.symbol("_ZN7Unigine6Render20getSSSSSMaxThresholdEv");
+    private static final MemorySegment F783 = Native.symbol("_ZN7Unigine6Render17setSSSSSNoiseStepEf");
+    private static final MemorySegment F784 = Native.symbol("_ZN7Unigine6Render17getSSSSSNoiseStepEv");
+    private static final MemorySegment F785 = Native.symbol("_ZN7Unigine6Render16setSSSSSNoiseRayEf");
+    private static final MemorySegment F786 = Native.symbol("_ZN7Unigine6Render16getSSSSSNoiseRayEv");
+    private static final MemorySegment F787 = Native.symbol("_ZN7Unigine6Render19setSSSSSInterleavedEb");
+    private static final MemorySegment F788 = Native.symbol("_ZN7Unigine6Render18isSSSSSInterleavedEv");
+    private static final MemorySegment F789 = Native.symbol("_ZN7Unigine6Render32setSSSSSInterleavedColorClampingEi");
+    private static final MemorySegment F790 = Native.symbol("_ZN7Unigine6Render32getSSSSSInterleavedColorClampingEv");
+    private static final MemorySegment F791 = Native.symbol("_ZN7Unigine6Render26setSSSSSInterleavedSamplesEi");
+    private static final MemorySegment F792 = Native.symbol("_ZN7Unigine6Render26getSSSSSInterleavedSamplesEv");
+    private static final MemorySegment F793 = Native.symbol("_ZN7Unigine6Render11setSSSSSTAAEb");
+    private static final MemorySegment F794 = Native.symbol("_ZN7Unigine6Render10isSSSSSTAAEv");
+    private static final MemorySegment F795 = Native.symbol("_ZN7Unigine6Render21setSSSSSTAAFixFlickerEb");
+    private static final MemorySegment F796 = Native.symbol("_ZN7Unigine6Render20isSSSSSTAAFixFlickerEv");
+    private static final MemorySegment F797 = Native.symbol("_ZN7Unigine6Render31setSSSSSTAAAntialiasingInMotionEb");
+    private static final MemorySegment F798 = Native.symbol("_ZN7Unigine6Render30isSSSSSTAAAntialiasingInMotionEv");
+    private static final MemorySegment F799 = Native.symbol("_ZN7Unigine6Render24setSSSSSTAAFramesByColorEb");
+    private static final MemorySegment F800 = Native.symbol("_ZN7Unigine6Render23isSSSSSTAAFramesByColorEv");
+    private static final MemorySegment F801 = Native.symbol("_ZN7Unigine6Render27setSSSSSTAAFramesByVelocityEb");
+    private static final MemorySegment F802 = Native.symbol("_ZN7Unigine6Render26isSSSSSTAAFramesByVelocityEv");
+    private static final MemorySegment F803 = Native.symbol("_ZN7Unigine6Render26setSSSSSTAAPreserveDetailsEf");
+    private static final MemorySegment F804 = Native.symbol("_ZN7Unigine6Render26getSSSSSTAAPreserveDetailsEv");
+    private static final MemorySegment F805 = Native.symbol("_ZN7Unigine6Render21setSSSSSTAAFrameCountEf");
+    private static final MemorySegment F806 = Native.symbol("_ZN7Unigine6Render21getSSSSSTAAFrameCountEv");
+    private static final MemorySegment F807 = Native.symbol("_ZN7Unigine6Render34setSSSSSTAAFramesVelocityThresholdEf");
+    private static final MemorySegment F808 = Native.symbol("_ZN7Unigine6Render34getSSSSSTAAFramesVelocityThresholdEv");
+    private static final MemorySegment F809 = Native.symbol("_ZN7Unigine6Render22setSSSSSTAAPixelOffsetEf");
+    private static final MemorySegment F810 = Native.symbol("_ZN7Unigine6Render22getSSSSSTAAPixelOffsetEv");
+    private static final MemorySegment F811 = Native.symbol("_ZN7Unigine6Render28setSSSSSTAACatmullResamplingEb");
+    private static final MemorySegment F812 = Native.symbol("_ZN7Unigine6Render27isSSSSSTAACatmullResamplingEv");
+    private static final MemorySegment F813 = Native.symbol("_ZN7Unigine6Render18setSSSSSTAASamplesEi");
+    private static final MemorySegment F814 = Native.symbol("_ZN7Unigine6Render18getSSSSSTAASamplesEv");
+    private static final MemorySegment F815 = Native.symbol("_ZN7Unigine6Render19setTranslucentColorERKNS_4Math4vec4E");
+    private static final MemorySegment F816 = Native.symbol("_ZN7Unigine6Render19getTranslucentColorEv");
+    private static final MemorySegment F817 = Native.symbol("_ZN7Unigine6Render25setCameraEffectsThresholdEf");
+    private static final MemorySegment F818 = Native.symbol("_ZN7Unigine6Render25getCameraEffectsThresholdEv");
+    private static final MemorySegment F819 = Native.symbol("_ZN7Unigine6Render33setCameraEffectsTemporalFilteringEb");
+    private static final MemorySegment F820 = Native.symbol("_ZN7Unigine6Render32isCameraEffectsTemporalFilteringEv");
+    private static final MemorySegment F821 = Native.symbol("_ZN7Unigine6Render55setCameraEffectsTemporalFilteringColorClampingIntensityEf");
+    private static final MemorySegment F822 = Native.symbol("_ZN7Unigine6Render55getCameraEffectsTemporalFilteringColorClampingIntensityEv");
+    private static final MemorySegment F823 = Native.symbol("_ZN7Unigine6Render52setCameraEffectsTemporalFilteringMinVelocityClampingEf");
+    private static final MemorySegment F824 = Native.symbol("_ZN7Unigine6Render52getCameraEffectsTemporalFilteringMinVelocityClampingEv");
+    private static final MemorySegment F825 = Native.symbol("_ZN7Unigine6Render52setCameraEffectsTemporalFilteringMaxVelocityClampingEf");
+    private static final MemorySegment F826 = Native.symbol("_ZN7Unigine6Render52getCameraEffectsTemporalFilteringMaxVelocityClampingEv");
+    private static final MemorySegment F827 = Native.symbol("_ZN7Unigine6Render12setDirtScaleEf");
+    private static final MemorySegment F828 = Native.symbol("_ZN7Unigine6Render12getDirtScaleEv");
+    private static final MemorySegment F829 = Native.symbol("_ZN7Unigine6Render18setDirtTextureNameEPKc");
+    private static final MemorySegment F830 = Native.symbol("_ZN7Unigine6Render18getDirtTextureNameEv");
+    private static final MemorySegment F831 = Native.symbol("_ZN7Unigine6Render22setMeteringMaskEnabledEb");
+    private static final MemorySegment F832 = Native.symbol("_ZN7Unigine6Render21isMeteringMaskEnabledEv");
+    private static final MemorySegment F833 = Native.symbol("_ZN7Unigine6Render26setMeteringMaskTexturePathEPKc");
+    private static final MemorySegment F834 = Native.symbol("_ZN7Unigine6Render26getMeteringMaskTexturePathEv");
+    private static final MemorySegment F835 = Native.symbol("_ZN7Unigine6Render22getMeteringMaskTextureEv");
+    private static final MemorySegment F836 = Native.symbol("_ZN7Unigine6Render13setCameraModeENS0_11CAMERA_MODEE");
+    private static final MemorySegment F837 = Native.symbol("_ZN7Unigine6Render13getCameraModeEv");
+    private static final MemorySegment F838 = Native.symbol("_ZN7Unigine6Render6setISOEf");
+    private static final MemorySegment F839 = Native.symbol("_ZN7Unigine6Render6getISOEv");
+    private static final MemorySegment F840 = Native.symbol("_ZN7Unigine6Render15setShutterSpeedEf");
+    private static final MemorySegment F841 = Native.symbol("_ZN7Unigine6Render15getShutterSpeedEv");
+    private static final MemorySegment F842 = Native.symbol("_ZN7Unigine6Render8setFStopEf");
+    private static final MemorySegment F843 = Native.symbol("_ZN7Unigine6Render8getFStopEv");
+    private static final MemorySegment F844 = Native.symbol("_ZN7Unigine6Render15setExposureModeENS0_13EXPOSURE_MODEE");
+    private static final MemorySegment F845 = Native.symbol("_ZN7Unigine6Render15getExposureModeEv");
+    private static final MemorySegment F846 = Native.symbol("_ZN7Unigine6Render11setExposureEf");
+    private static final MemorySegment F847 = Native.symbol("_ZN7Unigine6Render11getExposureEv");
+    private static final MemorySegment F848 = Native.symbol("_ZN7Unigine6Render21setExposureAdaptationEf");
+    private static final MemorySegment F849 = Native.symbol("_ZN7Unigine6Render21getExposureAdaptationEv");
+    private static final MemorySegment F850 = Native.symbol("_ZN7Unigine6Render23setExposureMinLuminanceEf");
+    private static final MemorySegment F851 = Native.symbol("_ZN7Unigine6Render23getExposureMinLuminanceEv");
+    private static final MemorySegment F852 = Native.symbol("_ZN7Unigine6Render23setExposureMaxLuminanceEf");
+    private static final MemorySegment F853 = Native.symbol("_ZN7Unigine6Render23getExposureMaxLuminanceEv");
+    private static final MemorySegment F854 = Native.symbol("_ZN7Unigine6Render19getAutoExposureRampEv");
+    private static final MemorySegment F855 = Native.symbol("_ZN7Unigine6Render21resetAutoExposureRampEv");
+    private static final MemorySegment F856 = Native.symbol("_ZN7Unigine6Render15setWhiteBalanceEb");
+    private static final MemorySegment F857 = Native.symbol("_ZN7Unigine6Render14isWhiteBalanceEv");
+    private static final MemorySegment F858 = Native.symbol("_ZN7Unigine6Render24setWhiteBalanceIntensityEf");
+    private static final MemorySegment F859 = Native.symbol("_ZN7Unigine6Render24getWhiteBalanceIntensityEv");
+    private static final MemorySegment F860 = Native.symbol("_ZN7Unigine6Render29setWhiteBalanceAdaptationTimeEf");
+    private static final MemorySegment F861 = Native.symbol("_ZN7Unigine6Render29getWhiteBalanceAdaptationTimeEv");
+    private static final MemorySegment F862 = Native.symbol("_ZN7Unigine6Render13setMotionBlurEb");
+    private static final MemorySegment F863 = Native.symbol("_ZN7Unigine6Render12isMotionBlurEv");
+    private static final MemorySegment F864 = Native.symbol("_ZN7Unigine6Render19setMotionBlurPresetEi");
+    private static final MemorySegment F865 = Native.symbol("_ZN7Unigine6Render19getMotionBlurPresetEv");
+    private static final MemorySegment F866 = Native.symbol("_ZN7Unigine6Render27getMotionBlurPresetNumNamesEv");
+    private static final MemorySegment F867 = Native.symbol("_ZN7Unigine6Render23getMotionBlurPresetNameEi");
+    private static final MemorySegment F868 = Native.symbol("_ZN7Unigine6Render27setMotionBlurCameraVelocityEb");
+    private static final MemorySegment F869 = Native.symbol("_ZN7Unigine6Render26isMotionBlurCameraVelocityEv");
+    private static final MemorySegment F870 = Native.symbol("_ZN7Unigine6Render26setMotionBlurVelocityScaleEf");
+    private static final MemorySegment F871 = Native.symbol("_ZN7Unigine6Render26getMotionBlurVelocityScaleEv");
+    private static final MemorySegment F872 = Native.symbol("_ZN7Unigine6Render24setMotionBlurMaxVelocityEf");
+    private static final MemorySegment F873 = Native.symbol("_ZN7Unigine6Render24getMotionBlurMaxVelocityEv");
+    private static final MemorySegment F874 = Native.symbol("_ZN7Unigine6Render27setMotionBlurNoiseIntensityEf");
+    private static final MemorySegment F875 = Native.symbol("_ZN7Unigine6Render27getMotionBlurNoiseIntensityEv");
+    private static final MemorySegment F876 = Native.symbol("_ZN7Unigine6Render21setMotionBlurNumStepsEi");
+    private static final MemorySegment F877 = Native.symbol("_ZN7Unigine6Render21getMotionBlurNumStepsEv");
+    private static final MemorySegment F878 = Native.symbol("_ZN7Unigine6Render32setMotionBlurVelocityBlurSamplesEi");
+    private static final MemorySegment F879 = Native.symbol("_ZN7Unigine6Render32getMotionBlurVelocityBlurSamplesEv");
+    private static final MemorySegment F880 = Native.symbol("_ZN7Unigine6Render31setMotionBlurVelocityBlurRadiusEf");
+    private static final MemorySegment F881 = Native.symbol("_ZN7Unigine6Render31getMotionBlurVelocityBlurRadiusEv");
+    private static final MemorySegment F882 = Native.symbol("_ZN7Unigine6Render31setMotionBlurDepthThresholdNearEf");
+    private static final MemorySegment F883 = Native.symbol("_ZN7Unigine6Render31getMotionBlurDepthThresholdNearEv");
+    private static final MemorySegment F884 = Native.symbol("_ZN7Unigine6Render30setMotionBlurDepthThresholdFarEf");
+    private static final MemorySegment F885 = Native.symbol("_ZN7Unigine6Render30getMotionBlurDepthThresholdFarEv");
+    private static final MemorySegment F886 = Native.symbol("_ZN7Unigine6Render6setDOFEb");
+    private static final MemorySegment F887 = Native.symbol("_ZN7Unigine6Render5isDOFEv");
+    private static final MemorySegment F888 = Native.symbol("_ZN7Unigine6Render12setDOFPresetEi");
+    private static final MemorySegment F889 = Native.symbol("_ZN7Unigine6Render12getDOFPresetEv");
+    private static final MemorySegment F890 = Native.symbol("_ZN7Unigine6Render20getDOFPresetNumNamesEv");
+    private static final MemorySegment F891 = Native.symbol("_ZN7Unigine6Render16getDOFPresetNameEi");
+    private static final MemorySegment F892 = Native.symbol("_ZN7Unigine6Render23setDOFIncreasedAccuracyEb");
+    private static final MemorySegment F893 = Native.symbol("_ZN7Unigine6Render22isDOFIncreasedAccuracyEv");
+    private static final MemorySegment F894 = Native.symbol("_ZN7Unigine6Render22setDOFFocusImprovementEb");
+    private static final MemorySegment F895 = Native.symbol("_ZN7Unigine6Render21isDOFFocusImprovementEv");
+    private static final MemorySegment F896 = Native.symbol("_ZN7Unigine6Render13setDOFQualityEi");
+    private static final MemorySegment F897 = Native.symbol("_ZN7Unigine6Render13getDOFQualityEv");
+    private static final MemorySegment F898 = Native.symbol("_ZN7Unigine6Render16setDOFResolutionEi");
+    private static final MemorySegment F899 = Native.symbol("_ZN7Unigine6Render16getDOFResolutionEv");
+    private static final MemorySegment F900 = Native.symbol("_ZN7Unigine6Render15setDOFBokehModeEi");
+    private static final MemorySegment F901 = Native.symbol("_ZN7Unigine6Render15getDOFBokehModeEv");
+    private static final MemorySegment F902 = Native.symbol("_ZN7Unigine6Render19setDOFFocalDistanceEf");
+    private static final MemorySegment F903 = Native.symbol("_ZN7Unigine6Render19getDOFFocalDistanceEv");
+    private static final MemorySegment F904 = Native.symbol("_ZN7Unigine6Render25setDOFChromaticAberrationEf");
+    private static final MemorySegment F905 = Native.symbol("_ZN7Unigine6Render25getDOFChromaticAberrationEv");
+    private static final MemorySegment F906 = Native.symbol("_ZN7Unigine6Render10setDOFBlurEf");
+    private static final MemorySegment F907 = Native.symbol("_ZN7Unigine6Render10getDOFBlurEv");
+    private static final MemorySegment F908 = Native.symbol("_ZN7Unigine6Render17setDOFFarDistanceEf");
+    private static final MemorySegment F909 = Native.symbol("_ZN7Unigine6Render17getDOFFarDistanceEv");
+    private static final MemorySegment F910 = Native.symbol("_ZN7Unigine6Render20setDOFFarFocalOffsetEf");
+    private static final MemorySegment F911 = Native.symbol("_ZN7Unigine6Render20getDOFFarFocalOffsetEv");
+    private static final MemorySegment F912 = Native.symbol("_ZN7Unigine6Render18setDOFNearDistanceEf");
+    private static final MemorySegment F913 = Native.symbol("_ZN7Unigine6Render18getDOFNearDistanceEv");
+    private static final MemorySegment F914 = Native.symbol("_ZN7Unigine6Render21setDOFNearFocalOffsetEf");
+    private static final MemorySegment F915 = Native.symbol("_ZN7Unigine6Render21getDOFNearFocalOffsetEv");
+    private static final MemorySegment F916 = Native.symbol("_ZN7Unigine6Render18setDOFSamplingModeENS0_17DOF_SAMPLING_MODEE");
+    private static final MemorySegment F917 = Native.symbol("_ZN7Unigine6Render18getDOFSamplingModeEv");
+    private static final MemorySegment F918 = Native.symbol("_ZN7Unigine6Render19setDOFJitterSamplesEi");
+    private static final MemorySegment F919 = Native.symbol("_ZN7Unigine6Render19getDOFJitterSamplesEv");
+    private static final MemorySegment F920 = Native.symbol("_ZN7Unigine6Render27setDOFMipmapByBlurIntensityEf");
+    private static final MemorySegment F921 = Native.symbol("_ZN7Unigine6Render27getDOFMipmapByBlurIntensityEv");
+    private static final MemorySegment F922 = Native.symbol("_ZN7Unigine6Render19setDOFTAAFrameCountEf");
+    private static final MemorySegment F923 = Native.symbol("_ZN7Unigine6Render19getDOFTAAFrameCountEv");
+    private static final MemorySegment F924 = Native.symbol("_ZN7Unigine6Render32setDOFTAAFramesVelocityThresholdEf");
+    private static final MemorySegment F925 = Native.symbol("_ZN7Unigine6Render32getDOFTAAFramesVelocityThresholdEv");
+    private static final MemorySegment F926 = Native.symbol("_ZN7Unigine6Render8setBloomEb");
+    private static final MemorySegment F927 = Native.symbol("_ZN7Unigine6Render7isBloomEv");
+    private static final MemorySegment F928 = Native.symbol("_ZN7Unigine6Render18setBloomResolutionEi");
+    private static final MemorySegment F929 = Native.symbol("_ZN7Unigine6Render18getBloomResolutionEv");
+    private static final MemorySegment F930 = Native.symbol("_ZN7Unigine6Render14setBloomPassesEi");
+    private static final MemorySegment F931 = Native.symbol("_ZN7Unigine6Render14getBloomPassesEv");
+    private static final MemorySegment F932 = Native.symbol("_ZN7Unigine6Render13setBloomScaleEf");
+    private static final MemorySegment F933 = Native.symbol("_ZN7Unigine6Render13getBloomScaleEv");
+    private static final MemorySegment F934 = Native.symbol("_ZN7Unigine6Render13setBloomPowerEf");
+    private static final MemorySegment F935 = Native.symbol("_ZN7Unigine6Render13getBloomPowerEv");
+    private static final MemorySegment F936 = Native.symbol("_ZN7Unigine6Render18setLocalTonemapperEb");
+    private static final MemorySegment F937 = Native.symbol("_ZN7Unigine6Render17isLocalTonemapperEv");
+    private static final MemorySegment F938 = Native.symbol("_ZN7Unigine6Render23setLocalTonemapperDebugEb");
+    private static final MemorySegment F939 = Native.symbol("_ZN7Unigine6Render22isLocalTonemapperDebugEv");
+    private static final MemorySegment F940 = Native.symbol("_ZN7Unigine6Render32setLocalTonemapperBlurResolutionEi");
+    private static final MemorySegment F941 = Native.symbol("_ZN7Unigine6Render32getLocalTonemapperBlurResolutionEv");
+    private static final MemorySegment F942 = Native.symbol("_ZN7Unigine6Render29setLocalTonemapperBlurUpscaleEb");
+    private static final MemorySegment F943 = Native.symbol("_ZN7Unigine6Render28isLocalTonemapperBlurUpscaleEv");
+    private static final MemorySegment F944 = Native.symbol("_ZN7Unigine6Render39setLocalTonemapperBlurUpscaleKernelSizeEi");
+    private static final MemorySegment F945 = Native.symbol("_ZN7Unigine6Render39getLocalTonemapperBlurUpscaleKernelSizeEv");
+    private static final MemorySegment F946 = Native.symbol("_ZN7Unigine6Render35setLocalTonemapperNumBlurIterationsEi");
+    private static final MemorySegment F947 = Native.symbol("_ZN7Unigine6Render35getLocalTonemapperNumBlurIterationsEv");
+    private static final MemorySegment F948 = Native.symbol("_ZN7Unigine6Render38setLocalTonemapperTonemappingIntensityEf");
+    private static final MemorySegment F949 = Native.symbol("_ZN7Unigine6Render38getLocalTonemapperTonemappingIntensityEv");
+    private static final MemorySegment F950 = Native.symbol("_ZN7Unigine6Render35setLocalTonemapperEffectOnDarkAreasEf");
+    private static final MemorySegment F951 = Native.symbol("_ZN7Unigine6Render35getLocalTonemapperEffectOnDarkAreasEv");
+    private static final MemorySegment F952 = Native.symbol("_ZN7Unigine6Render40setLocalTonemapperEffectOnDarkAreasGammaEf");
+    private static final MemorySegment F953 = Native.symbol("_ZN7Unigine6Render40getLocalTonemapperEffectOnDarkAreasGammaEv");
+    private static final MemorySegment F954 = Native.symbol("_ZN7Unigine6Render34setLocalTonemapperTargetMiddleGrayEf");
+    private static final MemorySegment F955 = Native.symbol("_ZN7Unigine6Render34getLocalTonemapperTargetMiddleGrayEv");
+    private static final MemorySegment F956 = Native.symbol("_ZN7Unigine6Render38setLocalTonemapperLumaBlurredIntensityEf");
+    private static final MemorySegment F957 = Native.symbol("_ZN7Unigine6Render38getLocalTonemapperLumaBlurredIntensityEv");
+    private static final MemorySegment F958 = Native.symbol("_ZN7Unigine6Render40setLocalTonemapperDepthDifferenceEnabledEb");
+    private static final MemorySegment F959 = Native.symbol("_ZN7Unigine6Render39isLocalTonemapperDepthDifferenceEnabledEv");
+    private static final MemorySegment F960 = Native.symbol("_ZN7Unigine6Render32setLocalTonemapperDepthThresholdEf");
+    private static final MemorySegment F961 = Native.symbol("_ZN7Unigine6Render32getLocalTonemapperDepthThresholdEv");
+    private static final MemorySegment F962 = Native.symbol("_ZN7Unigine6Render40setLocalTonemapperColorDifferenceEnabledEb");
+    private static final MemorySegment F963 = Native.symbol("_ZN7Unigine6Render39isLocalTonemapperColorDifferenceEnabledEv");
+    private static final MemorySegment F964 = Native.symbol("_ZN7Unigine6Render42setLocalTonemapperColorDifferenceThresholdEf");
+    private static final MemorySegment F965 = Native.symbol("_ZN7Unigine6Render42getLocalTonemapperColorDifferenceThresholdEv");
+    private static final MemorySegment F966 = Native.symbol("_ZN7Unigine6Render35setLocalTonemapperUseDetailContrastEb");
+    private static final MemorySegment F967 = Native.symbol("_ZN7Unigine6Render34isLocalTonemapperUseDetailContrastEv");
+    private static final MemorySegment F968 = Native.symbol("_ZN7Unigine6Render41setLocalTonemapperDetailContrastIntensityEf");
+    private static final MemorySegment F969 = Native.symbol("_ZN7Unigine6Render41getLocalTonemapperDetailContrastIntensityEv");
+    private static final MemorySegment F970 = Native.symbol("_ZN7Unigine6Render38setLocalTonemapperDetailContrastRadiusEi");
+    private static final MemorySegment F971 = Native.symbol("_ZN7Unigine6Render38getLocalTonemapperDetailContrastRadiusEv");
+    private static final MemorySegment F972 = Native.symbol("_ZN7Unigine6Render13setTonemapperEb");
+    private static final MemorySegment F973 = Native.symbol("_ZN7Unigine6Render12isTonemapperEv");
+    private static final MemorySegment F974 = Native.symbol("_ZN7Unigine6Render17setTonemapperModeENS0_10TONEMAPPERE");
+    private static final MemorySegment F975 = Native.symbol("_ZN7Unigine6Render17getTonemapperModeEv");
+    private static final MemorySegment F976 = Native.symbol("_ZN7Unigine6Render22setFilmicShoulderScaleEf");
+    private static final MemorySegment F977 = Native.symbol("_ZN7Unigine6Render22getFilmicShoulderScaleEv");
+    private static final MemorySegment F978 = Native.symbol("_ZN7Unigine6Render20setFilmicLinearScaleEf");
+    private static final MemorySegment F979 = Native.symbol("_ZN7Unigine6Render20getFilmicLinearScaleEv");
+    private static final MemorySegment F980 = Native.symbol("_ZN7Unigine6Render20setFilmicLinearAngleEf");
+    private static final MemorySegment F981 = Native.symbol("_ZN7Unigine6Render20getFilmicLinearAngleEv");
+    private static final MemorySegment F982 = Native.symbol("_ZN7Unigine6Render17setFilmicToeScaleEf");
+    private static final MemorySegment F983 = Native.symbol("_ZN7Unigine6Render17getFilmicToeScaleEv");
+    private static final MemorySegment F984 = Native.symbol("_ZN7Unigine6Render21setFilmicToeNumeratorEf");
+    private static final MemorySegment F985 = Native.symbol("_ZN7Unigine6Render21getFilmicToeNumeratorEv");
+    private static final MemorySegment F986 = Native.symbol("_ZN7Unigine6Render23setFilmicToeDenominatorEf");
+    private static final MemorySegment F987 = Native.symbol("_ZN7Unigine6Render23getFilmicToeDenominatorEv");
+    private static final MemorySegment F988 = Native.symbol("_ZN7Unigine6Render19setFilmicWhiteLevelEf");
+    private static final MemorySegment F989 = Native.symbol("_ZN7Unigine6Render19getFilmicWhiteLevelEv");
+    private static final MemorySegment F990 = Native.symbol("_ZN7Unigine6Render27setFilmicSaturationRecoveryEf");
+    private static final MemorySegment F991 = Native.symbol("_ZN7Unigine6Render27getFilmicSaturationRecoveryEv");
+    private static final MemorySegment F992 = Native.symbol("_ZN7Unigine6Render23setReinhardContributionEf");
+    private static final MemorySegment F993 = Native.symbol("_ZN7Unigine6Render23getReinhardContributionEv");
+    private static final MemorySegment F994 = Native.symbol("_ZN7Unigine6Render32setReinhardLumaBasedContributionEf");
+    private static final MemorySegment F995 = Native.symbol("_ZN7Unigine6Render32getReinhardLumaBasedContributionEv");
+    private static final MemorySegment F996 = Native.symbol("_ZN7Unigine6Render22setACESWithReinhardMixEf");
+    private static final MemorySegment F997 = Native.symbol("_ZN7Unigine6Render22getACESWithReinhardMixEv");
+    private static final MemorySegment F998 = Native.symbol("_ZN7Unigine6Render16setACESWhiteClipEf");
+    private static final MemorySegment F999 = Native.symbol("_ZN7Unigine6Render16getACESWhiteClipEv");
+    private static final MemorySegment F1000 = Native.symbol("_ZN7Unigine6Render10setACESToeEf");
+    private static final MemorySegment F1001 = Native.symbol("_ZN7Unigine6Render10getACESToeEv");
+    private static final MemorySegment F1002 = Native.symbol("_ZN7Unigine6Render20setACESShoulderAngleEf");
+    private static final MemorySegment F1003 = Native.symbol("_ZN7Unigine6Render20getACESShoulderAngleEv");
+    private static final MemorySegment F1004 = Native.symbol("_ZN7Unigine6Render23setACESShoulderStrengthEf");
+    private static final MemorySegment F1005 = Native.symbol("_ZN7Unigine6Render23getACESShoulderStrengthEv");
+    private static final MemorySegment F1006 = Native.symbol("_ZN7Unigine6Render21setACESShoulderLengthEf");
+    private static final MemorySegment F1007 = Native.symbol("_ZN7Unigine6Render21getACESShoulderLengthEv");
+    private static final MemorySegment F1008 = Native.symbol("_ZN7Unigine6Render28setACESWithReinhardWhiteClipEf");
+    private static final MemorySegment F1009 = Native.symbol("_ZN7Unigine6Render28getACESWithReinhardWhiteClipEv");
+    private static final MemorySegment F1010 = Native.symbol("_ZN7Unigine6Render22setACESWithReinhardToeEf");
+    private static final MemorySegment F1011 = Native.symbol("_ZN7Unigine6Render22getACESWithReinhardToeEv");
+    private static final MemorySegment F1012 = Native.symbol("_ZN7Unigine6Render32setACESWithReinhardShoulderAngleEf");
+    private static final MemorySegment F1013 = Native.symbol("_ZN7Unigine6Render32getACESWithReinhardShoulderAngleEv");
+    private static final MemorySegment F1014 = Native.symbol("_ZN7Unigine6Render35setACESWithReinhardShoulderStrengthEf");
+    private static final MemorySegment F1015 = Native.symbol("_ZN7Unigine6Render35getACESWithReinhardShoulderStrengthEv");
+    private static final MemorySegment F1016 = Native.symbol("_ZN7Unigine6Render33setACESWithReinhardShoulderLengthEf");
+    private static final MemorySegment F1017 = Native.symbol("_ZN7Unigine6Render33getACESWithReinhardShoulderLengthEv");
+    private static final MemorySegment F1018 = Native.symbol("_ZN7Unigine6Render22setChromaticAberrationEb");
+    private static final MemorySegment F1019 = Native.symbol("_ZN7Unigine6Render21isChromaticAberrationEv");
+    private static final MemorySegment F1020 = Native.symbol("_ZN7Unigine6Render31setChromaticAberrationIntensityEf");
+    private static final MemorySegment F1021 = Native.symbol("_ZN7Unigine6Render31getChromaticAberrationIntensityEv");
+    private static final MemorySegment F1022 = Native.symbol("_ZN7Unigine6Render36setChromaticAberrationNoiseIntensityEf");
+    private static final MemorySegment F1023 = Native.symbol("_ZN7Unigine6Render36getChromaticAberrationNoiseIntensityEv");
+    private static final MemorySegment F1024 = Native.symbol("_ZN7Unigine6Render29setChromaticAberrationSamplesEi");
+    private static final MemorySegment F1025 = Native.symbol("_ZN7Unigine6Render29getChromaticAberrationSamplesEv");
+    private static final MemorySegment F1026 = Native.symbol("_ZN7Unigine6Render8setNoiseEb");
+    private static final MemorySegment F1027 = Native.symbol("_ZN7Unigine6Render7isNoiseEv");
+    private static final MemorySegment F1028 = Native.symbol("_ZN7Unigine6Render17setNoiseIntensityEf");
+    private static final MemorySegment F1029 = Native.symbol("_ZN7Unigine6Render17getNoiseIntensityEv");
+    private static final MemorySegment F1030 = Native.symbol("_ZN7Unigine6Render15setVignetteMaskEb");
+    private static final MemorySegment F1031 = Native.symbol("_ZN7Unigine6Render14isVignetteMaskEv");
+    private static final MemorySegment F1032 = Native.symbol("_ZN7Unigine6Render24setVignetteMaskIntensityEf");
+    private static final MemorySegment F1033 = Native.symbol("_ZN7Unigine6Render24getVignetteMaskIntensityEv");
+    private static final MemorySegment F1034 = Native.symbol("_ZN7Unigine6Render20setVignetteMaskPowerEf");
+    private static final MemorySegment F1035 = Native.symbol("_ZN7Unigine6Render20getVignetteMaskPowerEv");
+    private static final MemorySegment F1036 = Native.symbol("_ZN7Unigine6Render26setVignetteMaskTexturePathEPKc");
+    private static final MemorySegment F1037 = Native.symbol("_ZN7Unigine6Render26getVignetteMaskTexturePathEv");
+    private static final MemorySegment F1038 = Native.symbol("_ZN7Unigine6Render8setCrossEb");
+    private static final MemorySegment F1039 = Native.symbol("_ZN7Unigine6Render7isCrossEv");
+    private static final MemorySegment F1040 = Native.symbol("_ZN7Unigine6Render14setCrossShaftsEi");
+    private static final MemorySegment F1041 = Native.symbol("_ZN7Unigine6Render14getCrossShaftsEv");
+    private static final MemorySegment F1042 = Native.symbol("_ZN7Unigine6Render14setCrossLengthEf");
+    private static final MemorySegment F1043 = Native.symbol("_ZN7Unigine6Render14getCrossLengthEv");
+    private static final MemorySegment F1044 = Native.symbol("_ZN7Unigine6Render13setCrossScaleEf");
+    private static final MemorySegment F1045 = Native.symbol("_ZN7Unigine6Render13getCrossScaleEv");
+    private static final MemorySegment F1046 = Native.symbol("_ZN7Unigine6Render13setCrossAngleEf");
+    private static final MemorySegment F1047 = Native.symbol("_ZN7Unigine6Render13getCrossAngleEv");
+    private static final MemorySegment F1048 = Native.symbol("_ZN7Unigine6Render17setCrossThresholdEf");
+    private static final MemorySegment F1049 = Native.symbol("_ZN7Unigine6Render17getCrossThresholdEv");
+    private static final MemorySegment F1050 = Native.symbol("_ZN7Unigine6Render13setCrossColorERKNS_4Math4vec4E");
+    private static final MemorySegment F1051 = Native.symbol("_ZN7Unigine6Render13getCrossColorEv");
+    private static final MemorySegment F1052 = Native.symbol("_ZN7Unigine6Render7setLensEb");
+    private static final MemorySegment F1053 = Native.symbol("_ZN7Unigine6Render6isLensEv");
+    private static final MemorySegment F1054 = Native.symbol("_ZN7Unigine6Render12setLensScaleEf");
+    private static final MemorySegment F1055 = Native.symbol("_ZN7Unigine6Render12getLensScaleEv");
+    private static final MemorySegment F1056 = Native.symbol("_ZN7Unigine6Render13setLensLengthEf");
+    private static final MemorySegment F1057 = Native.symbol("_ZN7Unigine6Render13getLensLengthEv");
+    private static final MemorySegment F1058 = Native.symbol("_ZN7Unigine6Render13setLensRadiusEf");
+    private static final MemorySegment F1059 = Native.symbol("_ZN7Unigine6Render13getLensRadiusEv");
+    private static final MemorySegment F1060 = Native.symbol("_ZN7Unigine6Render16setLensThresholdEf");
+    private static final MemorySegment F1061 = Native.symbol("_ZN7Unigine6Render16getLensThresholdEv");
+    private static final MemorySegment F1062 = Native.symbol("_ZN7Unigine6Render12setLensColorERKNS_4Math4vec4E");
+    private static final MemorySegment F1063 = Native.symbol("_ZN7Unigine6Render12getLensColorEv");
+    private static final MemorySegment F1064 = Native.symbol("_ZN7Unigine6Render17setLensDispersionERKNS_4Math4vec3E");
+    private static final MemorySegment F1065 = Native.symbol("_ZN7Unigine6Render17getLensDispersionEv");
+    private static final MemorySegment F1066 = Native.symbol("_ZN7Unigine6Render17setWireframeColorERKNS_4Math4vec4E");
+    private static final MemorySegment F1067 = Native.symbol("_ZN7Unigine6Render17getWireframeColorEv");
+    private static final MemorySegment F1068 = Native.symbol("_ZN7Unigine6Render18setBackgroundColorERKNS_4Math4vec4E");
+    private static final MemorySegment F1069 = Native.symbol("_ZN7Unigine6Render18getBackgroundColorEv");
+    private static final MemorySegment F1070 = Native.symbol("_ZN7Unigine6Render12setFadeColorERKNS_4Math4vec4E");
+    private static final MemorySegment F1071 = Native.symbol("_ZN7Unigine6Render12getFadeColorEv");
+    private static final MemorySegment F1072 = Native.symbol("_ZN7Unigine6Render24setWireframeAntialiasingEb");
+    private static final MemorySegment F1073 = Native.symbol("_ZN7Unigine6Render23isWireframeAntialiasingEv");
+    private static final MemorySegment F1074 = Native.symbol("_ZN7Unigine6Render23setFfpAntialiasingLinesEb");
+    private static final MemorySegment F1075 = Native.symbol("_ZN7Unigine6Render22isFfpAntialiasingLinesEv");
+    private static final MemorySegment F1076 = Native.symbol("_ZN7Unigine6Render28setColorCorrectionBrightnessEf");
+    private static final MemorySegment F1077 = Native.symbol("_ZN7Unigine6Render28getColorCorrectionBrightnessEv");
+    private static final MemorySegment F1078 = Native.symbol("_ZN7Unigine6Render26setColorCorrectionContrastEf");
+    private static final MemorySegment F1079 = Native.symbol("_ZN7Unigine6Render26getColorCorrectionContrastEv");
+    private static final MemorySegment F1080 = Native.symbol("_ZN7Unigine6Render23setColorCorrectionGammaEf");
+    private static final MemorySegment F1081 = Native.symbol("_ZN7Unigine6Render23getColorCorrectionGammaEv");
+    private static final MemorySegment F1082 = Native.symbol("_ZN7Unigine6Render23setColorCorrectionWhiteERKNS_4Math4vec4E");
+    private static final MemorySegment F1083 = Native.symbol("_ZN7Unigine6Render23getColorCorrectionWhiteEv");
+    private static final MemorySegment F1084 = Native.symbol("_ZN7Unigine6Render26setColorCorrectionLUTImageERKNS_3PtrINS_5ImageEEE");
+    private static final MemorySegment F1085 = Native.symbol("_ZN7Unigine6Render26getColorCorrectionLUTImageERNS_3PtrINS_5ImageEEE");
+    private static final MemorySegment F1086 = Native.symbol("_ZN7Unigine6Render25setColorCorrectionLUTPathEPKc");
+    private static final MemorySegment F1087 = Native.symbol("_ZN7Unigine6Render25getColorCorrectionLUTPathEv");
+    private static final MemorySegment F1088 = Native.symbol("_ZN7Unigine6Render36setColorCorrectionPreserveSaturationEb");
+    private static final MemorySegment F1089 = Native.symbol("_ZN7Unigine6Render35isColorCorrectionPreserveSaturationEv");
+    private static final MemorySegment F1090 = Native.symbol("_ZN7Unigine6Render26setColorCorrectionByCurvesEb");
+    private static final MemorySegment F1091 = Native.symbol("_ZN7Unigine6Render25isColorCorrectionByCurvesEv");
+    private static final MemorySegment F1092 = Native.symbol("_ZN7Unigine6Render36setColorCorrectionSaturationPerColorEb");
+    private static final MemorySegment F1093 = Native.symbol("_ZN7Unigine6Render35isColorCorrectionSaturationPerColorEv");
+    private static final MemorySegment F1094 = Native.symbol("_ZN7Unigine6Render29setColorCorrectionHuePerColorEb");
+    private static final MemorySegment F1095 = Native.symbol("_ZN7Unigine6Render28isColorCorrectionHuePerColorEv");
+    private static final MemorySegment F1096 = Native.symbol("_ZN7Unigine6Render16setMultithreadedEb");
+    private static final MemorySegment F1097 = Native.symbol("_ZN7Unigine6Render15isMultithreadedEv");
+    private static final MemorySegment F1098 = Native.symbol("_ZN7Unigine6Render22getColorCorrectionRampEv");
+    private static final MemorySegment F1099 = Native.symbol("_ZN7Unigine6Render24resetColorCorrectionRampEv");
+    private static final MemorySegment F1100 = Native.symbol("_ZN7Unigine6Render34resetColorCorrectionSaturationRampEv");
+    private static final MemorySegment F1101 = Native.symbol("_ZN7Unigine6Render33setColorCorrectionSaturationIndexEif");
+    private static final MemorySegment F1102 = Native.symbol("_ZN7Unigine6Render33getColorCorrectionSaturationIndexEi");
+    private static final MemorySegment F1103 = Native.symbol("_ZN7Unigine6Render31setColorCorrectionHueShiftIndexEif");
+    private static final MemorySegment F1104 = Native.symbol("_ZN7Unigine6Render31getColorCorrectionHueShiftIndexEi");
+    private static final MemorySegment F1105 = Native.symbol("_ZN7Unigine6Render14setEnvironmentEb");
+    private static final MemorySegment F1106 = Native.symbol("_ZN7Unigine6Render13isEnvironmentEv");
+    private static final MemorySegment F1107 = Native.symbol("_ZN7Unigine6Render25setEnvironmentDitherScaleEf");
+    private static final MemorySegment F1108 = Native.symbol("_ZN7Unigine6Render25getEnvironmentDitherScaleEv");
+    private static final MemorySegment F1109 = Native.symbol("_ZN7Unigine6Render29setEnvironmentHazeDitherScaleEf");
+    private static final MemorySegment F1110 = Native.symbol("_ZN7Unigine6Render29getEnvironmentHazeDitherScaleEv");
+    private static final MemorySegment F1111 = Native.symbol("_ZN7Unigine6Render24setEnvironmentHemisphereEb");
+    private static final MemorySegment F1112 = Native.symbol("_ZN7Unigine6Render23isEnvironmentHemisphereEv");
+    private static final MemorySegment F1113 = Native.symbol("_ZN7Unigine6Render22setEnvironmentHazeModeEi");
+    private static final MemorySegment F1114 = Native.symbol("_ZN7Unigine6Render22getEnvironmentHazeModeEv");
+    private static final MemorySegment F1115 = Native.symbol("_ZN7Unigine6Render26setEnvironmentHazeGradientEi");
+    private static final MemorySegment F1116 = Native.symbol("_ZN7Unigine6Render26getEnvironmentHazeGradientEv");
+    private static final MemorySegment F1117 = Native.symbol("_ZN7Unigine6Render28setEnvironmentHazeResolutionEi");
+    private static final MemorySegment F1118 = Native.symbol("_ZN7Unigine6Render28getEnvironmentHazeResolutionEv");
+    private static final MemorySegment F1119 = Native.symbol("_ZN7Unigine6Render47setEnvironmentHazeScreenSpaceGlobalIlluminationEb");
+    private static final MemorySegment F1120 = Native.symbol("_ZN7Unigine6Render46isEnvironmentHazeScreenSpaceGlobalIlluminationEv");
+    private static final MemorySegment F1121 = Native.symbol("_ZN7Unigine6Render58setEnvironmentHazeScreenSpaceGlobalIlluminationDistanceMinEf");
+    private static final MemorySegment F1122 = Native.symbol("_ZN7Unigine6Render58getEnvironmentHazeScreenSpaceGlobalIlluminationDistanceMinEv");
+    private static final MemorySegment F1123 = Native.symbol("_ZN7Unigine6Render58setEnvironmentHazeScreenSpaceGlobalIlluminationDistanceMaxEf");
+    private static final MemorySegment F1124 = Native.symbol("_ZN7Unigine6Render58getEnvironmentHazeScreenSpaceGlobalIlluminationDistanceMaxEv");
+    private static final MemorySegment F1125 = Native.symbol("_ZN7Unigine6Render32setEnvironmentHazeTemporalFilterEb");
+    private static final MemorySegment F1126 = Native.symbol("_ZN7Unigine6Render31isEnvironmentHazeTemporalFilterEv");
+    private static final MemorySegment F1127 = Native.symbol("_ZN7Unigine6Render39setEnvironmentHazeColorizationThresholdEf");
+    private static final MemorySegment F1128 = Native.symbol("_ZN7Unigine6Render39getEnvironmentHazeColorizationThresholdEv");
+    private static final MemorySegment F1129 = Native.symbol("_ZN7Unigine6Render39setEnvironmentHazeColorizationIntensityEf");
+    private static final MemorySegment F1130 = Native.symbol("_ZN7Unigine6Render39getEnvironmentHazeColorizationIntensityEv");
+    private static final MemorySegment F1131 = Native.symbol("_ZN7Unigine6Render30setEnvironmentCubemapBlendModeEi");
+    private static final MemorySegment F1132 = Native.symbol("_ZN7Unigine6Render30getEnvironmentCubemapBlendModeEv");
+    private static final MemorySegment F1133 = Native.symbol("_ZN7Unigine6Render31setEnvironmentGGXMipmapsQualityENS0_19GGX_MIPMAPS_QUALITYE");
+    private static final MemorySegment F1134 = Native.symbol("_ZN7Unigine6Render31getEnvironmentGGXMipmapsQualityEv");
+    private static final MemorySegment F1135 = Native.symbol("_ZN7Unigine6Render30setScreenSpaceShadowShaftsModeEi");
+    private static final MemorySegment F1136 = Native.symbol("_ZN7Unigine6Render30getScreenSpaceShadowShaftsModeEv");
+    private static final MemorySegment F1137 = Native.symbol("_ZN7Unigine6Render36setScreenSpaceShadowShaftsResolutionEi");
+    private static final MemorySegment F1138 = Native.symbol("_ZN7Unigine6Render36getScreenSpaceShadowShaftsResolutionEv");
+    private static final MemorySegment F1139 = Native.symbol("_ZN7Unigine6Render33setScreenSpaceShadowShaftsQualityEi");
+    private static final MemorySegment F1140 = Native.symbol("_ZN7Unigine6Render33getScreenSpaceShadowShaftsQualityEv");
+    private static final MemorySegment F1141 = Native.symbol("_ZN7Unigine6Render32setScreenSpaceShadowShaftsLengthEf");
+    private static final MemorySegment F1142 = Native.symbol("_ZN7Unigine6Render32getScreenSpaceShadowShaftsLengthEv");
+    private static final MemorySegment F1143 = Native.symbol("_ZN7Unigine6Render20getEnvironmentPresetEi");
+    private static final MemorySegment F1144 = Native.symbol("_ZN7Unigine6Render23getEnvironmentHazeColorEv");
+    private static final MemorySegment F1145 = Native.symbol("_ZN7Unigine6Render29getEnvironmentHazeMaxDistanceEv");
+    private static final MemorySegment F1146 = Native.symbol("_ZN7Unigine6Render25getEnvironmentHazeDensityEv");
+    private static final MemorySegment F1147 = Native.symbol("_ZN7Unigine6Render37getEnvironmentHazePhysicalStartHeightEv");
+    private static final MemorySegment F1148 = Native.symbol("_ZN7Unigine6Render48getEnvironmentHazePhysicalHalfVisibilityDistanceEv");
+    private static final MemorySegment F1149 = Native.symbol("_ZN7Unigine6Render43getEnvironmentHazePhysicalHalfFalloffHeightEv");
+    private static final MemorySegment F1150 = Native.symbol("_ZN7Unigine6Render47getEnvironmentHazePhysicalAmbientLightIntensityEv");
+    private static final MemorySegment F1151 = Native.symbol("_ZN7Unigine6Render48getEnvironmentHazePhysicalAmbientColorSaturationEv");
+    private static final MemorySegment F1152 = Native.symbol("_ZN7Unigine6Render43getEnvironmentHazePhysicalSunLightIntensityEv");
+    private static final MemorySegment F1153 = Native.symbol("_ZN7Unigine6Render44getEnvironmentHazePhysicalSunColorSaturationEv");
+    private static final MemorySegment F1154 = Native.symbol("_ZN7Unigine6Render40getEnvironmentHazeScatteringMieIntensityEv");
+    private static final MemorySegment F1155 = Native.symbol("_ZN7Unigine6Render49getEnvironmentHazeScatteringMieFrontSideIntensityEv");
+    private static final MemorySegment F1156 = Native.symbol("_ZN7Unigine6Render43getEnvironmentHazeScatteringMieFresnelPowerEv");
+    private static final MemorySegment F1157 = Native.symbol("_ZN7Unigine6Render30getEnvironmentAmbientIntensityEv");
+    private static final MemorySegment F1158 = Native.symbol("_ZN7Unigine6Render33getEnvironmentReflectionIntensityEv");
+    private static final MemorySegment F1159 = Native.symbol("_ZN7Unigine6Render26getEnvironmentSkyIntensityEv");
+    private static final MemorySegment F1160 = Native.symbol("_ZN7Unigine6Render28getEnvironmentSunAngularSizeEv");
+    private static final MemorySegment F1161 = Native.symbol("_ZN7Unigine6Render29getEnvironmentMoonAngularSizeEv");
+    private static final MemorySegment F1162 = Native.symbol("_ZN7Unigine6Render14setSkyRotationERKNS_4Math4quatE");
+    private static final MemorySegment F1163 = Native.symbol("_ZN7Unigine6Render14getSkyRotationEv");
+    private static final MemorySegment F1164 = Native.symbol("_ZN7Unigine6Render12setSkyOffsetEf");
+    private static final MemorySegment F1165 = Native.symbol("_ZN7Unigine6Render12getSkyOffsetEv");
+    private static final MemorySegment F1166 = Native.symbol("_ZN7Unigine6Render19setOcclusionQueriesEb");
+    private static final MemorySegment F1167 = Native.symbol("_ZN7Unigine6Render18isOcclusionQueriesEv");
+    private static final MemorySegment F1168 = Native.symbol("_ZN7Unigine6Render28setOcclusionQueriesNumFramesEi");
+    private static final MemorySegment F1169 = Native.symbol("_ZN7Unigine6Render28getOcclusionQueriesNumFramesEv");
+    private static final MemorySegment F1170 = Native.symbol("_ZN7Unigine6Render12setOccludersEb");
+    private static final MemorySegment F1171 = Native.symbol("_ZN7Unigine6Render11isOccludersEv");
+    private static final MemorySegment F1172 = Native.symbol("_ZN7Unigine6Render22setOccludersResolutionERKNS_4Math4vec2E");
+    private static final MemorySegment F1173 = Native.symbol("_ZN7Unigine6Render22getOccludersResolutionEv");
+    private static final MemorySegment F1174 = Native.symbol("_ZN7Unigine6Render19setOccludersShadowsEb");
+    private static final MemorySegment F1175 = Native.symbol("_ZN7Unigine6Render18isOccludersShadowsEv");
+    private static final MemorySegment F1176 = Native.symbol("_ZN7Unigine6Render29setOccludersShadowsResolutionERKNS_4Math4vec2E");
+    private static final MemorySegment F1177 = Native.symbol("_ZN7Unigine6Render29getOccludersShadowsResolutionEv");
+    private static final MemorySegment F1178 = Native.symbol("_ZN7Unigine6Render16setLightsEnabledEb");
+    private static final MemorySegment F1179 = Native.symbol("_ZN7Unigine6Render15isLightsEnabledEv");
+    private static final MemorySegment F1180 = Native.symbol("_ZN7Unigine6Render30setLightsForwardPerObjectWorldEi");
+    private static final MemorySegment F1181 = Native.symbol("_ZN7Unigine6Render30getLightsForwardPerObjectWorldEv");
+    private static final MemorySegment F1182 = Native.symbol("_ZN7Unigine6Render29setLightsForwardPerObjectOmniEi");
+    private static final MemorySegment F1183 = Native.symbol("_ZN7Unigine6Render29getLightsForwardPerObjectOmniEv");
+    private static final MemorySegment F1184 = Native.symbol("_ZN7Unigine6Render29setLightsForwardPerObjectProjEi");
+    private static final MemorySegment F1185 = Native.symbol("_ZN7Unigine6Render29getLightsForwardPerObjectProjEv");
+    private static final MemorySegment F1186 = Native.symbol("_ZN7Unigine6Render28setLightsForwardPerObjectEnvEi");
+    private static final MemorySegment F1187 = Native.symbol("_ZN7Unigine6Render28getLightsForwardPerObjectEnvEv");
+    private static final MemorySegment F1188 = Native.symbol("_ZN7Unigine6Render31setLightsForwardPerObjectPlanarEi");
+    private static final MemorySegment F1189 = Native.symbol("_ZN7Unigine6Render31getLightsForwardPerObjectPlanarEv");
+    private static final MemorySegment F1190 = Native.symbol("_ZN7Unigine6Render30setLightsForwardPerObjectVoxelEi");
+    private static final MemorySegment F1191 = Native.symbol("_ZN7Unigine6Render30getLightsForwardPerObjectVoxelEv");
+    private static final MemorySegment F1192 = Native.symbol("_ZN7Unigine6Render19setLightsLensFlaresEb");
+    private static final MemorySegment F1193 = Native.symbol("_ZN7Unigine6Render18isLightsLensFlaresEv");
+    private static final MemorySegment F1194 = Native.symbol("_ZN7Unigine6Render20setLightsDitherScaleEf");
+    private static final MemorySegment F1195 = Native.symbol("_ZN7Unigine6Render20getLightsDitherScaleEv");
+    private static final MemorySegment F1196 = Native.symbol("_ZN7Unigine6Render28setDirectLightingInterleavedEb");
+    private static final MemorySegment F1197 = Native.symbol("_ZN7Unigine6Render27isDirectLightingInterleavedEv");
+    private static final MemorySegment F1198 = Native.symbol("_ZN7Unigine6Render45setDirectLightingInterleavedCatmullResamplingEb");
+    private static final MemorySegment F1199 = Native.symbol("_ZN7Unigine6Render44isDirectLightingInterleavedCatmullResamplingEv");
+    private static final MemorySegment F1200 = Native.symbol("_ZN7Unigine6Render41setDirectLightingInterleavedColorClampingEi");
+    private static final MemorySegment F1201 = Native.symbol("_ZN7Unigine6Render41getDirectLightingInterleavedColorClampingEv");
+    private static final MemorySegment F1202 = Native.symbol("_ZN7Unigine6Render35setDirectLightingInterleavedSamplesEi");
+    private static final MemorySegment F1203 = Native.symbol("_ZN7Unigine6Render35getDirectLightingInterleavedSamplesEv");
+    private static final MemorySegment F1204 = Native.symbol("_ZN7Unigine6Render30setIndirectLightingInterleavedEb");
+    private static final MemorySegment F1205 = Native.symbol("_ZN7Unigine6Render29isIndirectLightingInterleavedEv");
+    private static final MemorySegment F1206 = Native.symbol("_ZN7Unigine6Render47setIndirectLightingInterleavedCatmullResamplingEb");
+    private static final MemorySegment F1207 = Native.symbol("_ZN7Unigine6Render46isIndirectLightingInterleavedCatmullResamplingEv");
+    private static final MemorySegment F1208 = Native.symbol("_ZN7Unigine6Render43setIndirectLightingInterleavedColorClampingEi");
+    private static final MemorySegment F1209 = Native.symbol("_ZN7Unigine6Render43getIndirectLightingInterleavedColorClampingEv");
+    private static final MemorySegment F1210 = Native.symbol("_ZN7Unigine6Render52setIndirectLightingInterleavedColorClampingIntensityEf");
+    private static final MemorySegment F1211 = Native.symbol("_ZN7Unigine6Render52getIndirectLightingInterleavedColorClampingIntensityEv");
+    private static final MemorySegment F1212 = Native.symbol("_ZN7Unigine6Render60setIndirectLightingInterleavedColorClampingVelocityThresholdEf");
+    private static final MemorySegment F1213 = Native.symbol("_ZN7Unigine6Render60getIndirectLightingInterleavedColorClampingVelocityThresholdEv");
+    private static final MemorySegment F1214 = Native.symbol("_ZN7Unigine6Render37setIndirectLightingInterleavedSamplesEi");
+    private static final MemorySegment F1215 = Native.symbol("_ZN7Unigine6Render37getIndirectLightingInterleavedSamplesEv");
+    private static final MemorySegment F1216 = Native.symbol("_ZN7Unigine6Render32setIndirectSpecularNormalizationEb");
+    private static final MemorySegment F1217 = Native.symbol("_ZN7Unigine6Render31isIndirectSpecularNormalizationEv");
+    private static final MemorySegment F1218 = Native.symbol("_ZN7Unigine6Render16setLightmapColorERKNS_4Math4vec4E");
+    private static final MemorySegment F1219 = Native.symbol("_ZN7Unigine6Render16getLightmapColorEv");
+    private static final MemorySegment F1220 = Native.symbol("_ZN7Unigine6Render10setShadowsEb");
+    private static final MemorySegment F1221 = Native.symbol("_ZN7Unigine6Render9isShadowsEv");
+    private static final MemorySegment F1222 = Native.symbol("_ZN7Unigine6Render15setShadowsReuseEb");
+    private static final MemorySegment F1223 = Native.symbol("_ZN7Unigine6Render14isShadowsReuseEv");
+    private static final MemorySegment F1224 = Native.symbol("_ZN7Unigine6Render26setShadowsTranslucentDepthEf");
+    private static final MemorySegment F1225 = Native.symbol("_ZN7Unigine6Render26getShadowsTranslucentDepthEv");
+    private static final MemorySegment F1226 = Native.symbol("_ZN7Unigine6Render27setShadowsWorldLerpCascadesEb");
+    private static final MemorySegment F1227 = Native.symbol("_ZN7Unigine6Render26isShadowsWorldLerpCascadesEv");
+    private static final MemorySegment F1228 = Native.symbol("_ZN7Unigine6Render38setShadowsWorldCascadesCullingClustersEb");
+    private static final MemorySegment F1229 = Native.symbol("_ZN7Unigine6Render37isShadowsWorldCascadesCullingClustersEv");
+    private static final MemorySegment F1230 = Native.symbol("_ZN7Unigine6Render19setShadowsAlphaTestEb");
+    private static final MemorySegment F1231 = Native.symbol("_ZN7Unigine6Render18isShadowsAlphaTestEv");
+    private static final MemorySegment F1232 = Native.symbol("_ZN7Unigine6Render20setShadowsSimplifiedEb");
+    private static final MemorySegment F1233 = Native.symbol("_ZN7Unigine6Render19isShadowsSimplifiedEv");
+    private static final MemorySegment F1234 = Native.symbol("_ZN7Unigine6Render21setShadowsScreenSpaceEb");
+    private static final MemorySegment F1235 = Native.symbol("_ZN7Unigine6Render20isShadowsScreenSpaceEv");
+    private static final MemorySegment F1236 = Native.symbol("_ZN7Unigine6Render22setShadowsPenumbraModeEi");
+    private static final MemorySegment F1237 = Native.symbol("_ZN7Unigine6Render22getShadowsPenumbraModeEv");
+    private static final MemorySegment F1238 = Native.symbol("_ZN7Unigine6Render23setShadowsPenumbraNoiseEb");
+    private static final MemorySegment F1239 = Native.symbol("_ZN7Unigine6Render22isShadowsPenumbraNoiseEv");
+    private static final MemorySegment F1240 = Native.symbol("_ZN7Unigine6Render20setShadowsFilterModeEi");
+    private static final MemorySegment F1241 = Native.symbol("_ZN7Unigine6Render20getShadowsFilterModeEv");
+    private static final MemorySegment F1242 = Native.symbol("_ZN7Unigine6Render21setShadowsFilterNoiseEb");
+    private static final MemorySegment F1243 = Native.symbol("_ZN7Unigine6Render20isShadowsFilterNoiseEv");
+    private static final MemorySegment F1244 = Native.symbol("_ZN7Unigine6Render34setShadowsBlockerSearchRadiusWorldEf");
+    private static final MemorySegment F1245 = Native.symbol("_ZN7Unigine6Render34getShadowsBlockerSearchRadiusWorldEv");
+    private static final MemorySegment F1246 = Native.symbol("_ZN7Unigine6Render37setShadowsBlockerSearchRadiusOmniProjEf");
+    private static final MemorySegment F1247 = Native.symbol("_ZN7Unigine6Render37getShadowsBlockerSearchRadiusOmniProjEv");
+    private static final MemorySegment F1248 = Native.symbol("_ZN7Unigine6Render33setShadowsPenumbraMaxRadiusScreenEf");
+    private static final MemorySegment F1249 = Native.symbol("_ZN7Unigine6Render33getShadowsPenumbraMaxRadiusScreenEv");
+    private static final MemorySegment F1250 = Native.symbol("_ZN7Unigine6Render18setScreenPrecisionEb");
+    private static final MemorySegment F1251 = Native.symbol("_ZN7Unigine6Render17isScreenPrecisionEv");
+    private static final MemorySegment F1252 = Native.symbol("_ZN7Unigine6Render10setSSBevelEb");
+    private static final MemorySegment F1253 = Native.symbol("_ZN7Unigine6Render9isSSBevelEv");
+    private static final MemorySegment F1254 = Native.symbol("_ZN7Unigine6Render22setSSBevelVertexNormalEi");
+    private static final MemorySegment F1255 = Native.symbol("_ZN7Unigine6Render22getSSBevelVertexNormalEv");
+    private static final MemorySegment F1256 = Native.symbol("_ZN7Unigine6Render17setSSBevelQualityEi");
+    private static final MemorySegment F1257 = Native.symbol("_ZN7Unigine6Render17getSSBevelQualityEv");
+    private static final MemorySegment F1258 = Native.symbol("_ZN7Unigine6Render15setSSBevelNoiseEb");
+    private static final MemorySegment F1259 = Native.symbol("_ZN7Unigine6Render14isSSBevelNoiseEv");
+    private static final MemorySegment F1260 = Native.symbol("_ZN7Unigine6Render16setSSBevelRadiusEf");
+    private static final MemorySegment F1261 = Native.symbol("_ZN7Unigine6Render16getSSBevelRadiusEv");
+    private static final MemorySegment F1262 = Native.symbol("_ZN7Unigine6Render9setSSDirtEb");
+    private static final MemorySegment F1263 = Native.symbol("_ZN7Unigine6Render8isSSDirtEv");
+    private static final MemorySegment F1264 = Native.symbol("_ZN7Unigine6Render16setSSDirtQualityEi");
+    private static final MemorySegment F1265 = Native.symbol("_ZN7Unigine6Render16getSSDirtQualityEv");
+    private static final MemorySegment F1266 = Native.symbol("_ZN7Unigine6Render19setSSDirtResolutionEi");
+    private static final MemorySegment F1267 = Native.symbol("_ZN7Unigine6Render19getSSDirtResolutionEv");
+    private static final MemorySegment F1268 = Native.symbol("_ZN7Unigine6Render18setSSDirtIntensityEf");
+    private static final MemorySegment F1269 = Native.symbol("_ZN7Unigine6Render18getSSDirtIntensityEv");
+    private static final MemorySegment F1270 = Native.symbol("_ZN7Unigine6Render15setSSDirtRadiusEf");
+    private static final MemorySegment F1271 = Native.symbol("_ZN7Unigine6Render15getSSDirtRadiusEv");
+    private static final MemorySegment F1272 = Native.symbol("_ZN7Unigine6Render18setSSDirtThresholdEf");
+    private static final MemorySegment F1273 = Native.symbol("_ZN7Unigine6Render18getSSDirtThresholdEv");
+    private static final MemorySegment F1274 = Native.symbol("_ZN7Unigine6Render18setSSDirtAngleBiasEf");
+    private static final MemorySegment F1275 = Native.symbol("_ZN7Unigine6Render18getSSDirtAngleBiasEv");
+    private static final MemorySegment F1276 = Native.symbol("_ZN7Unigine6Render20setSSDirtPerspectiveEf");
+    private static final MemorySegment F1277 = Native.symbol("_ZN7Unigine6Render20getSSDirtPerspectiveEv");
+    private static final MemorySegment F1278 = Native.symbol("_ZN7Unigine6Render25setSSDirtIncreaseAccuracyEb");
+    private static final MemorySegment F1279 = Native.symbol("_ZN7Unigine6Render24isSSDirtIncreaseAccuracyEv");
+    private static final MemorySegment F1280 = Native.symbol("_ZN7Unigine6Render32setSSDirtCavityAlbedoTextureNameEPKc");
+    private static final MemorySegment F1281 = Native.symbol("_ZN7Unigine6Render32getSSDirtCavityAlbedoTextureNameEv");
+    private static final MemorySegment F1282 = Native.symbol("_ZN7Unigine6Render33setSSDirtCavityShadingTextureNameEPKc");
+    private static final MemorySegment F1283 = Native.symbol("_ZN7Unigine6Render33getSSDirtCavityShadingTextureNameEv");
+    private static final MemorySegment F1284 = Native.symbol("_ZN7Unigine6Render35setSSDirtConvexityAlbedoTextureNameEPKc");
+    private static final MemorySegment F1285 = Native.symbol("_ZN7Unigine6Render35getSSDirtConvexityAlbedoTextureNameEv");
+    private static final MemorySegment F1286 = Native.symbol("_ZN7Unigine6Render36setSSDirtConvexityShadingTextureNameEPKc");
+    private static final MemorySegment F1287 = Native.symbol("_ZN7Unigine6Render36getSSDirtConvexityShadingTextureNameEv");
+    private static final MemorySegment F1288 = Native.symbol("_ZN7Unigine6Render26setSSDirtCavityTextureSizeEf");
+    private static final MemorySegment F1289 = Native.symbol("_ZN7Unigine6Render26getSSDirtCavityTextureSizeEv");
+    private static final MemorySegment F1290 = Native.symbol("_ZN7Unigine6Render20setSSDirtCavityColorERKNS_4Math4vec4E");
+    private static final MemorySegment F1291 = Native.symbol("_ZN7Unigine6Render20getSSDirtCavityColorEv");
+    private static final MemorySegment F1292 = Native.symbol("_ZN7Unigine6Render23setSSDirtCavityExponentEf");
+    private static final MemorySegment F1293 = Native.symbol("_ZN7Unigine6Render23getSSDirtCavityExponentEv");
+    private static final MemorySegment F1294 = Native.symbol("_ZN7Unigine6Render24setSSDirtCavityMetalnessEf");
+    private static final MemorySegment F1295 = Native.symbol("_ZN7Unigine6Render24getSSDirtCavityMetalnessEv");
+    private static final MemorySegment F1296 = Native.symbol("_ZN7Unigine6Render34setSSDirtCavityMetalnessVisibilityEf");
+    private static final MemorySegment F1297 = Native.symbol("_ZN7Unigine6Render34getSSDirtCavityMetalnessVisibilityEv");
+    private static final MemorySegment F1298 = Native.symbol("_ZN7Unigine6Render29setSSDirtConvexityTextureSizeEf");
+    private static final MemorySegment F1299 = Native.symbol("_ZN7Unigine6Render29getSSDirtConvexityTextureSizeEv");
+    private static final MemorySegment F1300 = Native.symbol("_ZN7Unigine6Render23setSSDirtConvexityColorERKNS_4Math4vec4E");
+    private static final MemorySegment F1301 = Native.symbol("_ZN7Unigine6Render23getSSDirtConvexityColorEv");
+    private static final MemorySegment F1302 = Native.symbol("_ZN7Unigine6Render26setSSDirtConvexityExponentEf");
+    private static final MemorySegment F1303 = Native.symbol("_ZN7Unigine6Render26getSSDirtConvexityExponentEv");
+    private static final MemorySegment F1304 = Native.symbol("_ZN7Unigine6Render27setSSDirtConvexityMetalnessEf");
+    private static final MemorySegment F1305 = Native.symbol("_ZN7Unigine6Render27getSSDirtConvexityMetalnessEv");
+    private static final MemorySegment F1306 = Native.symbol("_ZN7Unigine6Render37setSSDirtConvexityMetalnessVisibilityEf");
+    private static final MemorySegment F1307 = Native.symbol("_ZN7Unigine6Render37getSSDirtConvexityMetalnessVisibilityEv");
+    private static final MemorySegment F1308 = Native.symbol("_ZN7Unigine6Render33setLandscapeTerrainGeometryPresetEi");
+    private static final MemorySegment F1309 = Native.symbol("_ZN7Unigine6Render33getLandscapeTerrainGeometryPresetEv");
+    private static final MemorySegment F1310 = Native.symbol("_ZN7Unigine6Render41getLandscapeTerrainGeometryPresetNumNamesEv");
+    private static final MemorySegment F1311 = Native.symbol("_ZN7Unigine6Render37getLandscapeTerrainGeometryPresetNameEi");
+    private static final MemorySegment F1312 = Native.symbol("_ZN7Unigine6Render34setLandscapeTerrainStreamingPresetEi");
+    private static final MemorySegment F1313 = Native.symbol("_ZN7Unigine6Render34getLandscapeTerrainStreamingPresetEv");
+    private static final MemorySegment F1314 = Native.symbol("_ZN7Unigine6Render42getLandscapeTerrainStreamingPresetNumNamesEv");
+    private static final MemorySegment F1315 = Native.symbol("_ZN7Unigine6Render38getLandscapeTerrainStreamingPresetNameEi");
+    private static final MemorySegment F1316 = Native.symbol("_ZN7Unigine6Render34setLandscapeTerrainVisibleDistanceEf");
+    private static final MemorySegment F1317 = Native.symbol("_ZN7Unigine6Render34getLandscapeTerrainVisibleDistanceEv");
+    private static final MemorySegment F1318 = Native.symbol("_ZN7Unigine6Render28setLandscapeTerrainTexelSizeEf");
+    private static final MemorySegment F1319 = Native.symbol("_ZN7Unigine6Render28getLandscapeTerrainTexelSizeEv");
+    private static final MemorySegment F1320 = Native.symbol("_ZN7Unigine6Render31setLandscapeTerrainVTMemorySizeEf");
+    private static final MemorySegment F1321 = Native.symbol("_ZN7Unigine6Render31getLandscapeTerrainVTMemorySizeEv");
+    private static final MemorySegment F1322 = Native.symbol("_ZN7Unigine6Render37setLandscapeTerrainVTTargetResolutionERKNS_4Math4vec2E");
+    private static final MemorySegment F1323 = Native.symbol("_ZN7Unigine6Render37getLandscapeTerrainVTTargetResolutionEv");
+    private static final MemorySegment F1324 = Native.symbol("_ZN7Unigine6Render39setLandscapeTerrainVTDetailLevelByAngleEf");
+    private static final MemorySegment F1325 = Native.symbol("_ZN7Unigine6Render39getLandscapeTerrainVTDetailLevelByAngleEv");
+    private static final MemorySegment F1326 = Native.symbol("_ZN7Unigine6Render30setLandscapeTerrainVTFilteringEi");
+    private static final MemorySegment F1327 = Native.symbol("_ZN7Unigine6Render30getLandscapeTerrainVTFilteringEv");
+    private static final MemorySegment F1328 = Native.symbol("_ZN7Unigine6Render40setLandscapeTerrainVTTilesUpdatePerFrameEi");
+    private static final MemorySegment F1329 = Native.symbol("_ZN7Unigine6Render40getLandscapeTerrainVTTilesUpdatePerFrameEv");
+    private static final MemorySegment F1330 = Native.symbol("_ZN7Unigine6Render38setLandscapeTerrainVTTilesLoadPerFrameEi");
+    private static final MemorySegment F1331 = Native.symbol("_ZN7Unigine6Render38getLandscapeTerrainVTTilesLoadPerFrameEv");
+    private static final MemorySegment F1332 = Native.symbol("_ZN7Unigine6Render40setLandscapeTerrainVTTilesReloadPerFrameEi");
+    private static final MemorySegment F1333 = Native.symbol("_ZN7Unigine6Render40getLandscapeTerrainVTTilesReloadPerFrameEv");
+    private static final MemorySegment F1334 = Native.symbol("_ZN7Unigine6Render52setLandscapeTerrainVTSamplerFeedbackScreenResolutionEi");
+    private static final MemorySegment F1335 = Native.symbol("_ZN7Unigine6Render52getLandscapeTerrainVTSamplerFeedbackScreenResolutionEv");
+    private static final MemorySegment F1336 = Native.symbol("_ZN7Unigine6Render52setLandscapeTerrainVTSamplerFeedbackBufferResolutionERKNS_4Math4vec2E");
+    private static final MemorySegment F1337 = Native.symbol("_ZN7Unigine6Render52getLandscapeTerrainVTSamplerFeedbackBufferResolutionEv");
+    private static final MemorySegment F1338 = Native.symbol("_ZN7Unigine6Render29setLandscapeTerrainVTHashSizeEi");
+    private static final MemorySegment F1339 = Native.symbol("_ZN7Unigine6Render29getLandscapeTerrainVTHashSizeEv");
+    private static final MemorySegment F1340 = Native.symbol("_ZN7Unigine6Render43setLandscapeTerrainVTHashSizeNumberMistakesEi");
+    private static final MemorySegment F1341 = Native.symbol("_ZN7Unigine6Render43getLandscapeTerrainVTHashSizeNumberMistakesEv");
+    private static final MemorySegment F1342 = Native.symbol("_ZN7Unigine6Render35setLandscapeTerrainStreamingThreadsEi");
+    private static final MemorySegment F1343 = Native.symbol("_ZN7Unigine6Render35getLandscapeTerrainStreamingThreadsEv");
+    private static final MemorySegment F1344 = Native.symbol("_ZN7Unigine6Render35setLandscapeTerrainStreamingPerLodsEb");
+    private static final MemorySegment F1345 = Native.symbol("_ZN7Unigine6Render34isLandscapeTerrainStreamingPerLodsEv");
+    private static final MemorySegment F1346 = Native.symbol("_ZN7Unigine6Render41setLandscapeTerrainDetailResolutionAlbedoEi");
+    private static final MemorySegment F1347 = Native.symbol("_ZN7Unigine6Render41getLandscapeTerrainDetailResolutionAlbedoEv");
+    private static final MemorySegment F1348 = Native.symbol("_ZN7Unigine6Render41setLandscapeTerrainDetailResolutionHeightEi");
+    private static final MemorySegment F1349 = Native.symbol("_ZN7Unigine6Render41getLandscapeTerrainDetailResolutionHeightEv");
+    private static final MemorySegment F1350 = Native.symbol("_ZN7Unigine6Render49setLandscapeTerrainDetailResolutionAdditionalMaskEi");
+    private static final MemorySegment F1351 = Native.symbol("_ZN7Unigine6Render49getLandscapeTerrainDetailResolutionAdditionalMaskEv");
+    private static final MemorySegment F1352 = Native.symbol("_ZN7Unigine6Render36setLandscapeTerrainDetailCompressionEi");
+    private static final MemorySegment F1353 = Native.symbol("_ZN7Unigine6Render36getLandscapeTerrainDetailCompressionEv");
+    private static final MemorySegment F1354 = Native.symbol("_ZN7Unigine6Render32setLandscapeTerrainGeometryHolesEb");
+    private static final MemorySegment F1355 = Native.symbol("_ZN7Unigine6Render31isLandscapeTerrainGeometryHolesEv");
+    private static final MemorySegment F1356 = Native.symbol("_ZN7Unigine6Render38setLandscapeTerrainGeometryPolygonSizeEf");
+    private static final MemorySegment F1357 = Native.symbol("_ZN7Unigine6Render38getLandscapeTerrainGeometryPolygonSizeEv");
+    private static final MemorySegment F1358 = Native.symbol("_ZN7Unigine6Render38setLandscapeTerrainGeometryProgressionEf");
+    private static final MemorySegment F1359 = Native.symbol("_ZN7Unigine6Render38getLandscapeTerrainGeometryProgressionEv");
+    private static final MemorySegment F1360 = Native.symbol("_ZN7Unigine6Render44setLandscapeTerrainGeometrySubpixelReductionEf");
+    private static final MemorySegment F1361 = Native.symbol("_ZN7Unigine6Render44getLandscapeTerrainGeometrySubpixelReductionEv");
+    private static final MemorySegment F1362 = Native.symbol("_ZN7Unigine6Render42setLandscapeTerrainGeometryDetailMaxHeightEf");
+    private static final MemorySegment F1363 = Native.symbol("_ZN7Unigine6Render42getLandscapeTerrainGeometryDetailMaxHeightEv");
+    private static final MemorySegment F1364 = Native.symbol("_ZN7Unigine6Render43setLandscapeTerrainCullingFrustumAggressiveEb");
+    private static final MemorySegment F1365 = Native.symbol("_ZN7Unigine6Render42isLandscapeTerrainCullingFrustumAggressiveEv");
+    private static final MemorySegment F1366 = Native.symbol("_ZN7Unigine6Render40setLandscapeTerrainCullingObliqueFrustumEf");
+    private static final MemorySegment F1367 = Native.symbol("_ZN7Unigine6Render40getLandscapeTerrainCullingObliqueFrustumEv");
+    private static final MemorySegment F1368 = Native.symbol("_ZN7Unigine6Render33setLandscapeTerrainCullingByDepthEb");
+    private static final MemorySegment F1369 = Native.symbol("_ZN7Unigine6Render32isLandscapeTerrainCullingByDepthEv");
+    private static final MemorySegment F1370 = Native.symbol("_ZN7Unigine6Render41setLandscapeTerrainCullingDepthResolutionEi");
+    private static final MemorySegment F1371 = Native.symbol("_ZN7Unigine6Render41getLandscapeTerrainCullingDepthResolutionEv");
+    private static final MemorySegment F1372 = Native.symbol("_ZN7Unigine6Render44setLandscapeTerrainCullingPatchResolutionGPUEi");
+    private static final MemorySegment F1373 = Native.symbol("_ZN7Unigine6Render44getLandscapeTerrainCullingPatchResolutionGPUEv");
+    private static final MemorySegment F1374 = Native.symbol("_ZN7Unigine6Render44setLandscapeTerrainCullingPatchResolutionCPUEi");
+    private static final MemorySegment F1375 = Native.symbol("_ZN7Unigine6Render44getLandscapeTerrainCullingPatchResolutionCPUEv");
+    private static final MemorySegment F1376 = Native.symbol("_ZN7Unigine6Render39setLandscapeTerrainCullingPatchBatchingEi");
+    private static final MemorySegment F1377 = Native.symbol("_ZN7Unigine6Render39getLandscapeTerrainCullingPatchBatchingEv");
+    private static final MemorySegment F1378 = Native.symbol("_ZN7Unigine6Render42setLandscapeTerrainCullingPaddingTrianglesEf");
+    private static final MemorySegment F1379 = Native.symbol("_ZN7Unigine6Render42getLandscapeTerrainCullingPaddingTrianglesEv");
+    private static final MemorySegment F1380 = Native.symbol("_ZN7Unigine6Render41setLandscapeTerrainCullingPaddingPatchGPUEf");
+    private static final MemorySegment F1381 = Native.symbol("_ZN7Unigine6Render41getLandscapeTerrainCullingPaddingPatchGPUEv");
+    private static final MemorySegment F1382 = Native.symbol("_ZN7Unigine6Render41setLandscapeTerrainCullingPaddingPatchCPUEf");
+    private static final MemorySegment F1383 = Native.symbol("_ZN7Unigine6Render41getLandscapeTerrainCullingPaddingPatchCPUEv");
+    private static final MemorySegment F1384 = Native.symbol("_ZN7Unigine6Render29setLandscapeTerrainCullingMapEf");
+    private static final MemorySegment F1385 = Native.symbol("_ZN7Unigine6Render29getLandscapeTerrainCullingMapEv");
+    private static final MemorySegment F1386 = Native.symbol("_ZN7Unigine6Render32setLandscapeTerrainMaskDitheringEf");
+    private static final MemorySegment F1387 = Native.symbol("_ZN7Unigine6Render32getLandscapeTerrainMaskDitheringEv");
+    private static final MemorySegment F1388 = Native.symbol("_ZN7Unigine6Render24setLandscapeCacheCPUSizeEi");
+    private static final MemorySegment F1389 = Native.symbol("_ZN7Unigine6Render24getLandscapeCacheCPUSizeEv");
+    private static final MemorySegment F1390 = Native.symbol("_ZN7Unigine6Render34setLandscapeCacheCPUPrefetchRadiusEf");
+    private static final MemorySegment F1391 = Native.symbol("_ZN7Unigine6Render34getLandscapeCacheCPUPrefetchRadiusEv");
+    private static final MemorySegment F1392 = Native.symbol("_ZN7Unigine6Render24setLandscapeCacheGPUSizeEi");
+    private static final MemorySegment F1393 = Native.symbol("_ZN7Unigine6Render24getLandscapeCacheGPUSizeEv");
+    private static final MemorySegment F1394 = Native.symbol("_ZN7Unigine6Render28setLandscapeCacheGPULifeTimeEi");
+    private static final MemorySegment F1395 = Native.symbol("_ZN7Unigine6Render28getLandscapeCacheGPULifeTimeEv");
+    private static final MemorySegment F1396 = Native.symbol("_ZN7Unigine6Render30setLandscapeOperationsPerFrameEi");
+    private static final MemorySegment F1397 = Native.symbol("_ZN7Unigine6Render30getLandscapeOperationsPerFrameEv");
+    private static final MemorySegment F1398 = Native.symbol("_ZN7Unigine6Render25setTerrainGlobalTriplanarEb");
+    private static final MemorySegment F1399 = Native.symbol("_ZN7Unigine6Render24isTerrainGlobalTriplanarEv");
+    private static final MemorySegment F1400 = Native.symbol("_ZN7Unigine6Render28setTerrainGlobalDisplacementEb");
+    private static final MemorySegment F1401 = Native.symbol("_ZN7Unigine6Render27isTerrainGlobalDisplacementEv");
+    private static final MemorySegment F1402 = Native.symbol("_ZN7Unigine6Render34setTerrainGlobalDisplacementNormalEb");
+    private static final MemorySegment F1403 = Native.symbol("_ZN7Unigine6Render33isTerrainGlobalDisplacementNormalEv");
+    private static final MemorySegment F1404 = Native.symbol("_ZN7Unigine6Render26setTerrainGlobalAnisotropyEi");
+    private static final MemorySegment F1405 = Native.symbol("_ZN7Unigine6Render26getTerrainGlobalAnisotropyEv");
+    private static final MemorySegment F1406 = Native.symbol("_ZN7Unigine6Render21setTerrainGlobalHolesEb");
+    private static final MemorySegment F1407 = Native.symbol("_ZN7Unigine6Render20isTerrainGlobalHolesEv");
+    private static final MemorySegment F1408 = Native.symbol("_ZN7Unigine6Render22setWaterGeometryPresetEi");
+    private static final MemorySegment F1409 = Native.symbol("_ZN7Unigine6Render22getWaterGeometryPresetEv");
+    private static final MemorySegment F1410 = Native.symbol("_ZN7Unigine6Render30getWaterGeometryPresetNumNamesEv");
+    private static final MemorySegment F1411 = Native.symbol("_ZN7Unigine6Render26getWaterGeometryPresetNameEi");
+    private static final MemorySegment F1412 = Native.symbol("_ZN7Unigine6Render23setWaterVisibleDistanceEf");
+    private static final MemorySegment F1413 = Native.symbol("_ZN7Unigine6Render23getWaterVisibleDistanceEv");
+    private static final MemorySegment F1414 = Native.symbol("_ZN7Unigine6Render27setWaterGeometryPolygonSizeEf");
+    private static final MemorySegment F1415 = Native.symbol("_ZN7Unigine6Render27getWaterGeometryPolygonSizeEv");
+    private static final MemorySegment F1416 = Native.symbol("_ZN7Unigine6Render27setWaterGeometryProgressionEf");
+    private static final MemorySegment F1417 = Native.symbol("_ZN7Unigine6Render27getWaterGeometryProgressionEv");
+    private static final MemorySegment F1418 = Native.symbol("_ZN7Unigine6Render33setWaterGeometryProgressionFovMinEf");
+    private static final MemorySegment F1419 = Native.symbol("_ZN7Unigine6Render33getWaterGeometryProgressionFovMinEv");
+    private static final MemorySegment F1420 = Native.symbol("_ZN7Unigine6Render35setWaterGeometryProgressionFovScaleEf");
+    private static final MemorySegment F1421 = Native.symbol("_ZN7Unigine6Render35getWaterGeometryProgressionFovScaleEv");
+    private static final MemorySegment F1422 = Native.symbol("_ZN7Unigine6Render24setWaterGeometryFadeLodsEf");
+    private static final MemorySegment F1423 = Native.symbol("_ZN7Unigine6Render24getWaterGeometryFadeLodsEv");
+    private static final MemorySegment F1424 = Native.symbol("_ZN7Unigine6Render33setWaterGeometrySubpixelReductionEf");
+    private static final MemorySegment F1425 = Native.symbol("_ZN7Unigine6Render33getWaterGeometrySubpixelReductionEv");
+    private static final MemorySegment F1426 = Native.symbol("_ZN7Unigine6Render25setWaterCullingAggressiveEb");
+    private static final MemorySegment F1427 = Native.symbol("_ZN7Unigine6Render24isWaterCullingAggressiveEv");
+    private static final MemorySegment F1428 = Native.symbol("_ZN7Unigine6Render29setWaterCullingFrustumPaddingEf");
+    private static final MemorySegment F1429 = Native.symbol("_ZN7Unigine6Render29getWaterCullingFrustumPaddingEv");
+    private static final MemorySegment F1430 = Native.symbol("_ZN7Unigine6Render29setWaterCullingObliqueFrustumEf");
+    private static final MemorySegment F1431 = Native.symbol("_ZN7Unigine6Render29getWaterCullingObliqueFrustumEv");
+    private static final MemorySegment F1432 = Native.symbol("_ZN7Unigine6Render15setWaterEnabledEb");
+    private static final MemorySegment F1433 = Native.symbol("_ZN7Unigine6Render14isWaterEnabledEv");
+    private static final MemorySegment F1434 = Native.symbol("_ZN7Unigine6Render11setWaterSSREb");
+    private static final MemorySegment F1435 = Native.symbol("_ZN7Unigine6Render10isWaterSSREv");
+    private static final MemorySegment F1436 = Native.symbol("_ZN7Unigine6Render28setWaterSSRIncreasedAccuracyEb");
+    private static final MemorySegment F1437 = Native.symbol("_ZN7Unigine6Render27isWaterSSRIncreasedAccuracyEv");
+    private static final MemorySegment F1438 = Native.symbol("_ZN7Unigine6Render24setWaterShorelineWetnessEb");
+    private static final MemorySegment F1439 = Native.symbol("_ZN7Unigine6Render23isWaterShorelineWetnessEv");
+    private static final MemorySegment F1440 = Native.symbol("_ZN7Unigine6Render14setWaterShaftsEb");
+    private static final MemorySegment F1441 = Native.symbol("_ZN7Unigine6Render13isWaterShaftsEv");
+    private static final MemorySegment F1442 = Native.symbol("_ZN7Unigine6Render20setWaterOpacityDepthEb");
+    private static final MemorySegment F1443 = Native.symbol("_ZN7Unigine6Render19isWaterOpacityDepthEv");
+    private static final MemorySegment F1444 = Native.symbol("_ZN7Unigine6Render25setWaterEnvironmentProbesEb");
+    private static final MemorySegment F1445 = Native.symbol("_ZN7Unigine6Render24isWaterEnvironmentProbesEv");
+    private static final MemorySegment F1446 = Native.symbol("_ZN7Unigine6Render20setWaterPlanarProbesEb");
+    private static final MemorySegment F1447 = Native.symbol("_ZN7Unigine6Render19isWaterPlanarProbesEv");
+    private static final MemorySegment F1448 = Native.symbol("_ZN7Unigine6Render19setWaterVoxelProbesEb");
+    private static final MemorySegment F1449 = Native.symbol("_ZN7Unigine6Render18isWaterVoxelProbesEv");
+    private static final MemorySegment F1450 = Native.symbol("_ZN7Unigine6Render14setWaterLightsEb");
+    private static final MemorySegment F1451 = Native.symbol("_ZN7Unigine6Render13isWaterLightsEv");
+    private static final MemorySegment F1452 = Native.symbol("_ZN7Unigine6Render18setWaterSSRQualityEi");
+    private static final MemorySegment F1453 = Native.symbol("_ZN7Unigine6Render18getWaterSSRQualityEv");
+    private static final MemorySegment F1454 = Native.symbol("_ZN7Unigine6Render25setWaterRefractionQualityEi");
+    private static final MemorySegment F1455 = Native.symbol("_ZN7Unigine6Render25getWaterRefractionQualityEv");
+    private static final MemorySegment F1456 = Native.symbol("_ZN7Unigine6Render25setWaterWaterlineAccuracyEi");
+    private static final MemorySegment F1457 = Native.symbol("_ZN7Unigine6Render25getWaterWaterlineAccuracyEv");
+    private static final MemorySegment F1458 = Native.symbol("_ZN7Unigine6Render18setWaterAnisotropyEi");
+    private static final MemorySegment F1459 = Native.symbol("_ZN7Unigine6Render18getWaterAnisotropyEv");
+    private static final MemorySegment F1460 = Native.symbol("_ZN7Unigine6Render16setCloudsEnabledEb");
+    private static final MemorySegment F1461 = Native.symbol("_ZN7Unigine6Render15isCloudsEnabledEv");
+    private static final MemorySegment F1462 = Native.symbol("_ZN7Unigine6Render13setCloudsModeEi");
+    private static final MemorySegment F1463 = Native.symbol("_ZN7Unigine6Render13getCloudsModeEv");
+    private static final MemorySegment F1464 = Native.symbol("_ZN7Unigine6Render27setCloudsPanoramaResolutionEi");
+    private static final MemorySegment F1465 = Native.symbol("_ZN7Unigine6Render27getCloudsPanoramaResolutionEv");
+    private static final MemorySegment F1466 = Native.symbol("_ZN7Unigine6Render22setCloudsPanoramaReuseEb");
+    private static final MemorySegment F1467 = Native.symbol("_ZN7Unigine6Render21isCloudsPanoramaReuseEv");
+    private static final MemorySegment F1468 = Native.symbol("_ZN7Unigine6Render22setCloudsQualityPresetEi");
+    private static final MemorySegment F1469 = Native.symbol("_ZN7Unigine6Render22getCloudsQualityPresetEv");
+    private static final MemorySegment F1470 = Native.symbol("_ZN7Unigine6Render30getCloudsQualityPresetNumNamesEv");
+    private static final MemorySegment F1471 = Native.symbol("_ZN7Unigine6Render26getCloudsQualityPresetNameEi");
+    private static final MemorySegment F1472 = Native.symbol("_ZN7Unigine6Render22setCloudsGroundShadowsEb");
+    private static final MemorySegment F1473 = Native.symbol("_ZN7Unigine6Render21isCloudsGroundShadowsEv");
+    private static final MemorySegment F1474 = Native.symbol("_ZN7Unigine6Render25setCloudsTransparentOrderEi");
+    private static final MemorySegment F1475 = Native.symbol("_ZN7Unigine6Render25getCloudsTransparentOrderEv");
+    private static final MemorySegment F1476 = Native.symbol("_ZN7Unigine6Render30setCloudsAccurateLayersSortingEb");
+    private static final MemorySegment F1477 = Native.symbol("_ZN7Unigine6Render29isCloudsAccurateLayersSortingEv");
+    private static final MemorySegment F1478 = Native.symbol("_ZN7Unigine6Render24setCloudsLightingQualityEi");
+    private static final MemorySegment F1479 = Native.symbol("_ZN7Unigine6Render24getCloudsLightingQualityEv");
+    private static final MemorySegment F1480 = Native.symbol("_ZN7Unigine6Render24setCloudsSamplingQualityEi");
+    private static final MemorySegment F1481 = Native.symbol("_ZN7Unigine6Render24getCloudsSamplingQualityEv");
+    private static final MemorySegment F1482 = Native.symbol("_ZN7Unigine6Render28setCloudsLightingTraceLengthEf");
+    private static final MemorySegment F1483 = Native.symbol("_ZN7Unigine6Render28getCloudsLightingTraceLengthEv");
+    private static final MemorySegment F1484 = Native.symbol("_ZN7Unigine6Render27setCloudsLightingConeRadiusEf");
+    private static final MemorySegment F1485 = Native.symbol("_ZN7Unigine6Render27getCloudsLightingConeRadiusEv");
+    private static final MemorySegment F1486 = Native.symbol("_ZN7Unigine6Render36setCloudsLightingSamplesDistributionEf");
+    private static final MemorySegment F1487 = Native.symbol("_ZN7Unigine6Render36getCloudsLightingSamplesDistributionEv");
+    private static final MemorySegment F1488 = Native.symbol("_ZN7Unigine6Render28setCloudsDynamicCoverageAreaEf");
+    private static final MemorySegment F1489 = Native.symbol("_ZN7Unigine6Render28getCloudsDynamicCoverageAreaEv");
+    private static final MemorySegment F1490 = Native.symbol("_ZN7Unigine6Render34setCloudsDynamicCoverageResolutionEi");
+    private static final MemorySegment F1491 = Native.symbol("_ZN7Unigine6Render34getCloudsDynamicCoverageResolutionEv");
+    private static final MemorySegment F1492 = Native.symbol("_ZN7Unigine6Render29setCloudsInterleavedRenderingEi");
+    private static final MemorySegment F1493 = Native.symbol("_ZN7Unigine6Render29getCloudsInterleavedRenderingEv");
+    private static final MemorySegment F1494 = Native.symbol("_ZN7Unigine6Render30setCloudsDownsamplingRenderingEi");
+    private static final MemorySegment F1495 = Native.symbol("_ZN7Unigine6Render30getCloudsDownsamplingRenderingEv");
+    private static final MemorySegment F1496 = Native.symbol("_ZN7Unigine6Render33setCloudsDepthBasedReconstructionEb");
+    private static final MemorySegment F1497 = Native.symbol("_ZN7Unigine6Render32isCloudsDepthBasedReconstructionEv");
+    private static final MemorySegment F1498 = Native.symbol("_ZN7Unigine6Render42setCloudsDepthBasedReconstructionThresholdEf");
+    private static final MemorySegment F1499 = Native.symbol("_ZN7Unigine6Render42getCloudsDepthBasedReconstructionThresholdEv");
+    private static final MemorySegment F1500 = Native.symbol("_ZN7Unigine6Render37setCloudsInterleavedRenderingTemporalEb");
+    private static final MemorySegment F1501 = Native.symbol("_ZN7Unigine6Render36isCloudsInterleavedRenderingTemporalEv");
+    private static final MemorySegment F1502 = Native.symbol("_ZN7Unigine6Render21setCloudsSamplesCountEi");
+    private static final MemorySegment F1503 = Native.symbol("_ZN7Unigine6Render21getCloudsSamplesCountEv");
+    private static final MemorySegment F1504 = Native.symbol("_ZN7Unigine6Render25setCloudDistortionTextureEi");
+    private static final MemorySegment F1505 = Native.symbol("_ZN7Unigine6Render25getCloudDistortionTextureEv");
+    private static final MemorySegment F1506 = Native.symbol("_ZN7Unigine6Render25setCloudsSoftIntersectionEf");
+    private static final MemorySegment F1507 = Native.symbol("_ZN7Unigine6Render25getCloudsSoftIntersectionEv");
+    private static final MemorySegment F1508 = Native.symbol("_ZN7Unigine6Render18setCloudsNoiseStepEf");
+    private static final MemorySegment F1509 = Native.symbol("_ZN7Unigine6Render18getCloudsNoiseStepEv");
+    private static final MemorySegment F1510 = Native.symbol("_ZN7Unigine6Render24setCloudsNoiseIterationsEf");
+    private static final MemorySegment F1511 = Native.symbol("_ZN7Unigine6Render24getCloudsNoiseIterationsEv");
+    private static final MemorySegment F1512 = Native.symbol("_ZN7Unigine6Render22setCloudsNoiseLightingEf");
+    private static final MemorySegment F1513 = Native.symbol("_ZN7Unigine6Render22getCloudsNoiseLightingEv");
+    private static final MemorySegment F1514 = Native.symbol("_ZN7Unigine6Render22setCloudsNoiseStepSkipEf");
+    private static final MemorySegment F1515 = Native.symbol("_ZN7Unigine6Render22getCloudsNoiseStepSkipEv");
+    private static final MemorySegment F1516 = Native.symbol("_ZN7Unigine6Render21setCloudsStepAccuracyEf");
+    private static final MemorySegment F1517 = Native.symbol("_ZN7Unigine6Render21getCloudsStepAccuracyEv");
+    private static final MemorySegment F1518 = Native.symbol("_ZN7Unigine6Render16setCloudsRoundedEb");
+    private static final MemorySegment F1519 = Native.symbol("_ZN7Unigine6Render15isCloudsRoundedEv");
+    private static final MemorySegment F1520 = Native.symbol("_ZN7Unigine6Render28setCloudsRoundedPlanetRadiusEf");
+    private static final MemorySegment F1521 = Native.symbol("_ZN7Unigine6Render28getCloudsRoundedPlanetRadiusEv");
+    private static final MemorySegment F1522 = Native.symbol("_ZN7Unigine6Render38setClouds3dTextureHorizontalResolutionEi");
+    private static final MemorySegment F1523 = Native.symbol("_ZN7Unigine6Render38getClouds3dTextureHorizontalResolutionEv");
+    private static final MemorySegment F1524 = Native.symbol("_ZN7Unigine6Render36setClouds3dTextureVerticalResolutionEi");
+    private static final MemorySegment F1525 = Native.symbol("_ZN7Unigine6Render36getClouds3dTextureVerticalResolutionEv");
+    private static final MemorySegment F1526 = Native.symbol("_ZN7Unigine6Render20setCloudsFarClippingEb");
+    private static final MemorySegment F1527 = Native.symbol("_ZN7Unigine6Render19isCloudsFarClippingEv");
+    private static final MemorySegment F1528 = Native.symbol("_ZN7Unigine6Render31setCloudsEnvironmentTexturePathEPKc");
+    private static final MemorySegment F1529 = Native.symbol("_ZN7Unigine6Render31getCloudsEnvironmentTexturePathEv");
+    private static final MemorySegment F1530 = Native.symbol("_ZN7Unigine6Render23setCloudsEnvironmentSkyEb");
+    private static final MemorySegment F1531 = Native.symbol("_ZN7Unigine6Render22isCloudsEnvironmentSkyEv");
+    private static final MemorySegment F1532 = Native.symbol("_ZN7Unigine6Render28setCloudsEnvironmentSkyColorERKNS_4Math4vec4E");
+    private static final MemorySegment F1533 = Native.symbol("_ZN7Unigine6Render28getCloudsEnvironmentSkyColorEv");
+    private static final MemorySegment F1534 = Native.symbol("_ZN7Unigine6Render25setCloudsEnvironmentColorERKNS_4Math4vec4E");
+    private static final MemorySegment F1535 = Native.symbol("_ZN7Unigine6Render25getCloudsEnvironmentColorEv");
+    private static final MemorySegment F1536 = Native.symbol("_ZN7Unigine6Render32setTessellationDensityMultiplierEf");
+    private static final MemorySegment F1537 = Native.symbol("_ZN7Unigine6Render32getTessellationDensityMultiplierEv");
+    private static final MemorySegment F1538 = Native.symbol("_ZN7Unigine6Render38setTessellationShadowDensityMultiplierEf");
+    private static final MemorySegment F1539 = Native.symbol("_ZN7Unigine6Render38getTessellationShadowDensityMultiplierEv");
+    private static final MemorySegment F1540 = Native.symbol("_ZN7Unigine6Render33setTessellationDistanceMultiplierEf");
+    private static final MemorySegment F1541 = Native.symbol("_ZN7Unigine6Render33getTessellationDistanceMultiplierEv");
+    private static final MemorySegment F1542 = Native.symbol("_ZN7Unigine6Render24setFieldHeightResolutionEi");
+    private static final MemorySegment F1543 = Native.symbol("_ZN7Unigine6Render24getFieldHeightResolutionEv");
+    private static final MemorySegment F1544 = Native.symbol("_ZN7Unigine6Render17setFieldPrecisionEb");
+    private static final MemorySegment F1545 = Native.symbol("_ZN7Unigine6Render16isFieldPrecisionEv");
+    private static final MemorySegment F1546 = Native.symbol("_ZN7Unigine6Render27setFieldShorelineResolutionEi");
+    private static final MemorySegment F1547 = Native.symbol("_ZN7Unigine6Render27getFieldShorelineResolutionEv");
+    private static final MemorySegment F1548 = Native.symbol("_ZN7Unigine6Render21setScreenSpaceEffectsEb");
+    private static final MemorySegment F1549 = Native.symbol("_ZN7Unigine6Render20isScreenSpaceEffectsEv");
+    private static final MemorySegment F1550 = Native.symbol("_ZN7Unigine6Render21setTransparentEnabledEb");
+    private static final MemorySegment F1551 = Native.symbol("_ZN7Unigine6Render20isTransparentEnabledEv");
+    private static final MemorySegment F1552 = Native.symbol("_ZN7Unigine6Render22setTransparentDeferredEb");
+    private static final MemorySegment F1553 = Native.symbol("_ZN7Unigine6Render21isTransparentDeferredEv");
+    private static final MemorySegment F1554 = Native.symbol("_ZN7Unigine6Render31setTransparentMultipleEnvProbesEb");
+    private static final MemorySegment F1555 = Native.symbol("_ZN7Unigine6Render30isTransparentMultipleEnvProbesEv");
+    private static final MemorySegment F1556 = Native.symbol("_ZN7Unigine6Render16setShowFieldMaskEb");
+    private static final MemorySegment F1557 = Native.symbol("_ZN7Unigine6Render15isShowFieldMaskEv");
+    private static final MemorySegment F1558 = Native.symbol("_ZN7Unigine6Render20setShowFieldMaskBitsEi");
+    private static final MemorySegment F1559 = Native.symbol("_ZN7Unigine6Render20getShowFieldMaskBitsEv");
+    private static final MemorySegment F1560 = Native.symbol("_ZN7Unigine6Render17setShowShadowMaskEb");
+    private static final MemorySegment F1561 = Native.symbol("_ZN7Unigine6Render16isShowShadowMaskEv");
+    private static final MemorySegment F1562 = Native.symbol("_ZN7Unigine6Render21setShowShadowMaskBitsEi");
+    private static final MemorySegment F1563 = Native.symbol("_ZN7Unigine6Render21getShowShadowMaskBitsEv");
+    private static final MemorySegment F1564 = Native.symbol("_ZN7Unigine6Render19setShowObstacleMaskEb");
+    private static final MemorySegment F1565 = Native.symbol("_ZN7Unigine6Render18isShowObstacleMaskEv");
+    private static final MemorySegment F1566 = Native.symbol("_ZN7Unigine6Render23setShowObstacleMaskBitsEi");
+    private static final MemorySegment F1567 = Native.symbol("_ZN7Unigine6Render23getShowObstacleMaskBitsEv");
+    private static final MemorySegment F1568 = Native.symbol("_ZN7Unigine6Render19setShowMaterialMaskEb");
+    private static final MemorySegment F1569 = Native.symbol("_ZN7Unigine6Render18isShowMaterialMaskEv");
+    private static final MemorySegment F1570 = Native.symbol("_ZN7Unigine6Render23setShowMaterialMaskBitsEi");
+    private static final MemorySegment F1571 = Native.symbol("_ZN7Unigine6Render23getShowMaterialMaskBitsEv");
+    private static final MemorySegment F1572 = Native.symbol("_ZN7Unigine6Render19setShowViewportMaskEb");
+    private static final MemorySegment F1573 = Native.symbol("_ZN7Unigine6Render18isShowViewportMaskEv");
+    private static final MemorySegment F1574 = Native.symbol("_ZN7Unigine6Render23setShowViewportMaskBitsEi");
+    private static final MemorySegment F1575 = Native.symbol("_ZN7Unigine6Render23getShowViewportMaskBitsEv");
+    private static final MemorySegment F1576 = Native.symbol("_ZN7Unigine6Render19setShowPhysicalMaskEb");
+    private static final MemorySegment F1577 = Native.symbol("_ZN7Unigine6Render18isShowPhysicalMaskEv");
+    private static final MemorySegment F1578 = Native.symbol("_ZN7Unigine6Render23setShowPhysicalMaskBitsEi");
+    private static final MemorySegment F1579 = Native.symbol("_ZN7Unigine6Render23getShowPhysicalMaskBitsEv");
+    private static final MemorySegment F1580 = Native.symbol("_ZN7Unigine6Render20setShowCollisionMaskEb");
+    private static final MemorySegment F1581 = Native.symbol("_ZN7Unigine6Render19isShowCollisionMaskEv");
+    private static final MemorySegment F1582 = Native.symbol("_ZN7Unigine6Render24setShowCollisionMaskBitsEi");
+    private static final MemorySegment F1583 = Native.symbol("_ZN7Unigine6Render24getShowCollisionMaskBitsEv");
+    private static final MemorySegment F1584 = Native.symbol("_ZN7Unigine6Render21setShowNavigationMaskEb");
+    private static final MemorySegment F1585 = Native.symbol("_ZN7Unigine6Render20isShowNavigationMaskEv");
+    private static final MemorySegment F1586 = Native.symbol("_ZN7Unigine6Render25setShowNavigationMaskBitsEi");
+    private static final MemorySegment F1587 = Native.symbol("_ZN7Unigine6Render25getShowNavigationMaskBitsEv");
+    private static final MemorySegment F1588 = Native.symbol("_ZN7Unigine6Render23setShowIntersectionMaskEb");
+    private static final MemorySegment F1589 = Native.symbol("_ZN7Unigine6Render22isShowIntersectionMaskEv");
+    private static final MemorySegment F1590 = Native.symbol("_ZN7Unigine6Render27setShowIntersectionMaskBitsEi");
+    private static final MemorySegment F1591 = Native.symbol("_ZN7Unigine6Render27getShowIntersectionMaskBitsEv");
+    private static final MemorySegment F1592 = Native.symbol("_ZN7Unigine6Render22setShowSoundReverbMaskEb");
+    private static final MemorySegment F1593 = Native.symbol("_ZN7Unigine6Render21isShowSoundReverbMaskEv");
+    private static final MemorySegment F1594 = Native.symbol("_ZN7Unigine6Render26setShowSoundReverbMaskBitsEi");
+    private static final MemorySegment F1595 = Native.symbol("_ZN7Unigine6Render26getShowSoundReverbMaskBitsEv");
+    private static final MemorySegment F1596 = Native.symbol("_ZN7Unigine6Render22setShowSoundSourceMaskEb");
+    private static final MemorySegment F1597 = Native.symbol("_ZN7Unigine6Render21isShowSoundSourceMaskEv");
+    private static final MemorySegment F1598 = Native.symbol("_ZN7Unigine6Render26setShowSoundSourceMaskBitsEi");
+    private static final MemorySegment F1599 = Native.symbol("_ZN7Unigine6Render26getShowSoundSourceMaskBitsEv");
+    private static final MemorySegment F1600 = Native.symbol("_ZN7Unigine6Render25setShowSoundOcclusionMaskEb");
+    private static final MemorySegment F1601 = Native.symbol("_ZN7Unigine6Render24isShowSoundOcclusionMaskEv");
+    private static final MemorySegment F1602 = Native.symbol("_ZN7Unigine6Render29setShowSoundOcclusionMaskBitsEi");
+    private static final MemorySegment F1603 = Native.symbol("_ZN7Unigine6Render29getShowSoundOcclusionMaskBitsEv");
+    private static final MemorySegment F1604 = Native.symbol("_ZN7Unigine6Render28setShowPhysicalExclusionMaskEb");
+    private static final MemorySegment F1605 = Native.symbol("_ZN7Unigine6Render27isShowPhysicalExclusionMaskEv");
+    private static final MemorySegment F1606 = Native.symbol("_ZN7Unigine6Render32setShowPhysicalExclusionMaskBitsEi");
+    private static final MemorySegment F1607 = Native.symbol("_ZN7Unigine6Render32getShowPhysicalExclusionMaskBitsEv");
+    private static final MemorySegment F1608 = Native.symbol("_ZN7Unigine6Render30setShowPhysicsIntersectionMaskEb");
+    private static final MemorySegment F1609 = Native.symbol("_ZN7Unigine6Render29isShowPhysicsIntersectionMaskEv");
+    private static final MemorySegment F1610 = Native.symbol("_ZN7Unigine6Render34setShowPhysicsIntersectionMaskBitsEi");
+    private static final MemorySegment F1611 = Native.symbol("_ZN7Unigine6Render34getShowPhysicsIntersectionMaskBitsEv");
+    private static final MemorySegment F1612 = Native.symbol("_ZN7Unigine6Render14setShowQueriesEb");
+    private static final MemorySegment F1613 = Native.symbol("_ZN7Unigine6Render13isShowQueriesEv");
+    private static final MemorySegment F1614 = Native.symbol("_ZN7Unigine6Render13setShowDecalsEb");
+    private static final MemorySegment F1615 = Native.symbol("_ZN7Unigine6Render12isShowDecalsEv");
+    private static final MemorySegment F1616 = Native.symbol("_ZN7Unigine6Render15setShowScissorsEb");
+    private static final MemorySegment F1617 = Native.symbol("_ZN7Unigine6Render14isShowScissorsEv");
+    private static final MemorySegment F1618 = Native.symbol("_ZN7Unigine6Render22setShowLightmapCheckerEb");
+    private static final MemorySegment F1619 = Native.symbol("_ZN7Unigine6Render21isShowLightmapCheckerEv");
+    private static final MemorySegment F1620 = Native.symbol("_ZN7Unigine6Render15setShowOccluderEb");
+    private static final MemorySegment F1621 = Native.symbol("_ZN7Unigine6Render14isShowOccluderEv");
+    private static final MemorySegment F1622 = Native.symbol("_ZN7Unigine6Render15setShowCascadesEb");
+    private static final MemorySegment F1623 = Native.symbol("_ZN7Unigine6Render14isShowCascadesEv");
+    private static final MemorySegment F1624 = Native.symbol("_ZN7Unigine6Render19setShowLightingModeENS0_18SHOW_LIGHTING_MODEE");
+    private static final MemorySegment F1625 = Native.symbol("_ZN7Unigine6Render19getShowLightingModeEv");
+    private static final MemorySegment F1626 = Native.symbol("_ZN7Unigine6Render25setShowVisualizerDistanceEf");
+    private static final MemorySegment F1627 = Native.symbol("_ZN7Unigine6Render25getShowVisualizerDistanceEv");
+    private static final MemorySegment F1628 = Native.symbol("_ZN7Unigine6Render25setShowWorldShadowCastersEb");
+    private static final MemorySegment F1629 = Native.symbol("_ZN7Unigine6Render24isShowWorldShadowCastersEv");
+    private static final MemorySegment F1630 = Native.symbol("_ZN7Unigine6Render31setShowProjAndOmniShadowCastersEb");
+    private static final MemorySegment F1631 = Native.symbol("_ZN7Unigine6Render30isShowProjAndOmniShadowCastersEv");
+    private static final MemorySegment F1632 = Native.symbol("_ZN7Unigine6Render16setShowAlphaTestEb");
+    private static final MemorySegment F1633 = Native.symbol("_ZN7Unigine6Render15isShowAlphaTestEv");
+    private static final MemorySegment F1634 = Native.symbol("_ZN7Unigine6Render19setShowDepthPrePassEb");
+    private static final MemorySegment F1635 = Native.symbol("_ZN7Unigine6Render18isShowDepthPrePassEv");
+    private static final MemorySegment F1636 = Native.symbol("_ZN7Unigine6Render15setShowEmissionEb");
+    private static final MemorySegment F1637 = Native.symbol("_ZN7Unigine6Render14isShowEmissionEv");
+    private static final MemorySegment F1638 = Native.symbol("_ZN7Unigine6Render18setShowMeshStaticsEb");
+    private static final MemorySegment F1639 = Native.symbol("_ZN7Unigine6Render17isShowMeshStaticsEv");
+    private static final MemorySegment F1640 = Native.symbol("_ZN7Unigine6Render19setShowMeshDynamicsEb");
+    private static final MemorySegment F1641 = Native.symbol("_ZN7Unigine6Render18isShowMeshDynamicsEv");
+    private static final MemorySegment F1642 = Native.symbol("_ZN7Unigine6Render26setShowComplexShadowShaderEb");
+    private static final MemorySegment F1643 = Native.symbol("_ZN7Unigine6Render25isShowComplexShadowShaderEv");
+    private static final MemorySegment F1644 = Native.symbol("_ZN7Unigine6Render39setShowSurfaceCustomTextureNotAvailableEb");
+    private static final MemorySegment F1645 = Native.symbol("_ZN7Unigine6Render38isShowSurfaceCustomTextureNotAvailableEv");
+    private static final MemorySegment F1646 = Native.symbol("_ZN7Unigine6Render34setShowSurfaceCustomTextureNotUsedEb");
+    private static final MemorySegment F1647 = Native.symbol("_ZN7Unigine6Render33isShowSurfaceCustomTextureNotUsedEv");
+    private static final MemorySegment F1648 = Native.symbol("_ZN7Unigine6Render27setShowSurfaceCustomTextureEb");
+    private static final MemorySegment F1649 = Native.symbol("_ZN7Unigine6Render26isShowSurfaceCustomTextureEv");
+    private static final MemorySegment F1650 = Native.symbol("_ZN7Unigine6Render26setShowPhysicsIntersectionEb");
+    private static final MemorySegment F1651 = Native.symbol("_ZN7Unigine6Render25isShowPhysicsIntersectionEv");
+    private static final MemorySegment F1652 = Native.symbol("_ZN7Unigine6Render19setShowIntersectionEb");
+    private static final MemorySegment F1653 = Native.symbol("_ZN7Unigine6Render18isShowIntersectionEv");
+    private static final MemorySegment F1654 = Native.symbol("_ZN7Unigine6Render22setShowManualMaterialsEb");
+    private static final MemorySegment F1655 = Native.symbol("_ZN7Unigine6Render21isShowManualMaterialsEv");
+    private static final MemorySegment F1656 = Native.symbol("_ZN7Unigine6Render25setShowNonManualMaterialsEb");
+    private static final MemorySegment F1657 = Native.symbol("_ZN7Unigine6Render24isShowNonManualMaterialsEv");
+    private static final MemorySegment F1658 = Native.symbol("_ZN7Unigine6Render15setShowClustersEb");
+    private static final MemorySegment F1659 = Native.symbol("_ZN7Unigine6Render14isShowClustersEv");
+    private static final MemorySegment F1660 = Native.symbol("_ZN7Unigine6Render16setShowImmovableENS0_14SHOW_IMMOVABLEE");
+    private static final MemorySegment F1661 = Native.symbol("_ZN7Unigine6Render16getShowImmovableEv");
+    private static final MemorySegment F1662 = Native.symbol("_ZN7Unigine6Render14setShowDynamicEb");
+    private static final MemorySegment F1663 = Native.symbol("_ZN7Unigine6Render13isShowDynamicEv");
+    private static final MemorySegment F1664 = Native.symbol("_ZN7Unigine6Render18setShowTransparentEb");
+    private static final MemorySegment F1665 = Native.symbol("_ZN7Unigine6Render17isShowTransparentEv");
+    private static final MemorySegment F1666 = Native.symbol("_ZN7Unigine6Render25setShowTransparentGBufferEb");
+    private static final MemorySegment F1667 = Native.symbol("_ZN7Unigine6Render24isShowTransparentGBufferEv");
+    private static final MemorySegment F1668 = Native.symbol("_ZN7Unigine6Render33setShowTransparentLightingAmbientEb");
+    private static final MemorySegment F1669 = Native.symbol("_ZN7Unigine6Render32isShowTransparentLightingAmbientEv");
+    private static final MemorySegment F1670 = Native.symbol("_ZN7Unigine6Render42setShowTransparentLightingEnvironmentProbeEb");
+    private static final MemorySegment F1671 = Native.symbol("_ZN7Unigine6Render41isShowTransparentLightingEnvironmentProbeEv");
+    private static final MemorySegment F1672 = Native.symbol("_ZN7Unigine6Render36setShowTransparentLightingVoxelProbeEb");
+    private static final MemorySegment F1673 = Native.symbol("_ZN7Unigine6Render35isShowTransparentLightingVoxelProbeEv");
+    private static final MemorySegment F1674 = Native.symbol("_ZN7Unigine6Render37setShowTransparentLightingPlanarProbeEb");
+    private static final MemorySegment F1675 = Native.symbol("_ZN7Unigine6Render36isShowTransparentLightingPlanarProbeEv");
+    private static final MemorySegment F1676 = Native.symbol("_ZN7Unigine6Render35setShowTransparentLightingLightOmniEb");
+    private static final MemorySegment F1677 = Native.symbol("_ZN7Unigine6Render34isShowTransparentLightingLightOmniEv");
+    private static final MemorySegment F1678 = Native.symbol("_ZN7Unigine6Render35setShowTransparentLightingLightProjEb");
+    private static final MemorySegment F1679 = Native.symbol("_ZN7Unigine6Render34isShowTransparentLightingLightProjEv");
+    private static final MemorySegment F1680 = Native.symbol("_ZN7Unigine6Render36setShowTransparentLightingLightWorldEb");
+    private static final MemorySegment F1681 = Native.symbol("_ZN7Unigine6Render35isShowTransparentLightingLightWorldEv");
+    private static final MemorySegment F1682 = Native.symbol("_ZN7Unigine6Render14setShowAmbientEb");
+    private static final MemorySegment F1683 = Native.symbol("_ZN7Unigine6Render13isShowAmbientEv");
+    private static final MemorySegment F1684 = Native.symbol("_ZN7Unigine6Render20setShowGeodeticPivotEb");
+    private static final MemorySegment F1685 = Native.symbol("_ZN7Unigine6Render19isShowGeodeticPivotEv");
+    private static final MemorySegment F1686 = Native.symbol("_ZN7Unigine6Render20setShowLandscapeMaskEi");
+    private static final MemorySegment F1687 = Native.symbol("_ZN7Unigine6Render20getShowLandscapeMaskEv");
+    private static final MemorySegment F1688 = Native.symbol("_ZN7Unigine6Render22setShowLandscapeAlbedoEb");
+    private static final MemorySegment F1689 = Native.symbol("_ZN7Unigine6Render21isShowLandscapeAlbedoEv");
+    private static final MemorySegment F1690 = Native.symbol("_ZN7Unigine6Render34setShowLandscapeTerrainVTStreamingEb");
+    private static final MemorySegment F1691 = Native.symbol("_ZN7Unigine6Render33isShowLandscapeTerrainVTStreamingEv");
+    private static final MemorySegment F1692 = Native.symbol("_ZN7Unigine6Render27setShowVoxelProbeVisualizerEb");
+    private static final MemorySegment F1693 = Native.symbol("_ZN7Unigine6Render26isShowVoxelProbeVisualizerEv");
+    private static final MemorySegment F1694 = Native.symbol("_ZN7Unigine6Render35setShowVoxelProbeVisualizerGridSizeEi");
+    private static final MemorySegment F1695 = Native.symbol("_ZN7Unigine6Render35getShowVoxelProbeVisualizerGridSizeEv");
+    private static final MemorySegment F1696 = Native.symbol("_ZN7Unigine6Render38setShowVoxelProbeVisualizerSphereScaleEf");
+    private static final MemorySegment F1697 = Native.symbol("_ZN7Unigine6Render38getShowVoxelProbeVisualizerSphereScaleEv");
+    private static final MemorySegment F1698 = Native.symbol("_ZN7Unigine6Render30setShowNodesInteractionTriggerEb");
+    private static final MemorySegment F1699 = Native.symbol("_ZN7Unigine6Render29isShowNodesInteractionTriggerEv");
+    private static final MemorySegment F1700 = Native.symbol("_ZN7Unigine6Render30setShowNodesInteractionClutterEb");
+    private static final MemorySegment F1701 = Native.symbol("_ZN7Unigine6Render29isShowNodesInteractionClutterEv");
+    private static final MemorySegment F1702 = Native.symbol("_ZN7Unigine6Render28setShowNodesInteractionGrassEb");
+    private static final MemorySegment F1703 = Native.symbol("_ZN7Unigine6Render27isShowNodesInteractionGrassEv");
+    private static final MemorySegment F1704 = Native.symbol("_ZN7Unigine6Render15setShowTexturesEi");
+    private static final MemorySegment F1705 = Native.symbol("_ZN7Unigine6Render15getShowTexturesEv");
+    private static final MemorySegment F1706 = Native.symbol("_ZN7Unigine6Render21setShowTexturesOffsetEi");
+    private static final MemorySegment F1707 = Native.symbol("_ZN7Unigine6Render21getShowTexturesOffsetEv");
+    private static final MemorySegment F1708 = Native.symbol("_ZN7Unigine6Render21setShowTexturesNumberEi");
+    private static final MemorySegment F1709 = Native.symbol("_ZN7Unigine6Render21getShowTexturesNumberEv");
+    private static final MemorySegment F1710 = Native.symbol("_ZN7Unigine6Render16setShowTrianglesEi");
+    private static final MemorySegment F1711 = Native.symbol("_ZN7Unigine6Render16getShowTrianglesEv");
+    private static final MemorySegment F1712 = Native.symbol("_ZN7Unigine6Render18setShowVertexColorENS0_17SHOW_VERTEX_COLORE");
+    private static final MemorySegment F1713 = Native.symbol("_ZN7Unigine6Render18getShowVertexColorEv");
+    private static final MemorySegment F1714 = Native.symbol("_ZN7Unigine6Render24setShowTextureResolutionENS0_23SHOW_TEXTURE_RESOLUTIONE");
+    private static final MemorySegment F1715 = Native.symbol("_ZN7Unigine6Render24getShowTextureResolutionEv");
+    private static final MemorySegment F1716 = Native.symbol("_ZN7Unigine6Render30setShowTextureResolutionUVModeENS0_26SHOW_TEXTURE_RESOLUTION_UVE");
+    private static final MemorySegment F1717 = Native.symbol("_ZN7Unigine6Render30getShowTextureResolutionUVModeEv");
+    private static final MemorySegment F1718 = Native.symbol("_ZN7Unigine6Render47setShowTextureResolutionStreamingAccountingModeENS0_44SHOW_TEXTURE_RESOLUTION_STREAMING_ACCOUNTINGE");
+    private static final MemorySegment F1719 = Native.symbol("_ZN7Unigine6Render47getShowTextureResolutionStreamingAccountingModeEv");
+    private static final MemorySegment F1720 = Native.symbol("_ZN7Unigine6Render29setShowTextureResolutionBlendEf");
+    private static final MemorySegment F1721 = Native.symbol("_ZN7Unigine6Render29getShowTextureResolutionBlendEv");
+    private static final MemorySegment F1722 = Native.symbol("_ZN7Unigine6Render27setShowVertexDensityEnabledEb");
+    private static final MemorySegment F1723 = Native.symbol("_ZN7Unigine6Render26isShowVertexDensityEnabledEv");
+    private static final MemorySegment F1724 = Native.symbol("_ZN7Unigine6Render24setShowVertexDensityModeENS0_24SHOW_VERTEX_DENSITY_MODEE");
+    private static final MemorySegment F1725 = Native.symbol("_ZN7Unigine6Render24getShowVertexDensityModeEv");
+    private static final MemorySegment F1726 = Native.symbol("_ZN7Unigine6Render29setShowVertexDensityDepthTestEb");
+    private static final MemorySegment F1727 = Native.symbol("_ZN7Unigine6Render28isShowVertexDensityDepthTestEv");
+    private static final MemorySegment F1728 = Native.symbol("_ZN7Unigine6Render30setShowVertexDensitySearchAreaEi");
+    private static final MemorySegment F1729 = Native.symbol("_ZN7Unigine6Render30getShowVertexDensitySearchAreaEv");
+    private static final MemorySegment F1730 = Native.symbol("_ZN7Unigine6Render29setShowVertexDensityThresholdEi");
+    private static final MemorySegment F1731 = Native.symbol("_ZN7Unigine6Render29getShowVertexDensityThresholdEv");
+    private static final MemorySegment F1732 = Native.symbol("_ZN7Unigine6Render25setShowVertexDensityBlendEf");
+    private static final MemorySegment F1733 = Native.symbol("_ZN7Unigine6Render25getShowVertexDensityBlendEv");
+    private static final MemorySegment F1734 = Native.symbol("_ZN7Unigine6Render26setShowQuadOverdrawEnabledEb");
+    private static final MemorySegment F1735 = Native.symbol("_ZN7Unigine6Render25isShowQuadOverdrawEnabledEv");
+    private static final MemorySegment F1736 = Native.symbol("_ZN7Unigine6Render30setShowQuadOverdrawDisplayModeENS0_31SHOW_QUAD_OVERDRAW_DISPLAY_MODEE");
+    private static final MemorySegment F1737 = Native.symbol("_ZN7Unigine6Render30getShowQuadOverdrawDisplayModeEv");
+    private static final MemorySegment F1738 = Native.symbol("_ZN7Unigine6Render25setShowQuadOverdrawPassesENS0_25SHOW_QUAD_OVERDRAW_PASSESE");
+    private static final MemorySegment F1739 = Native.symbol("_ZN7Unigine6Render25getShowQuadOverdrawPassesEv");
+    private static final MemorySegment F1740 = Native.symbol("_ZN7Unigine6Render28setShowQuadOverdrawWireframeEb");
+    private static final MemorySegment F1741 = Native.symbol("_ZN7Unigine6Render27isShowQuadOverdrawWireframeEv");
+    private static final MemorySegment F1742 = Native.symbol("_ZN7Unigine6Render35setShowQuadOverdrawLandscapeTerrainEb");
+    private static final MemorySegment F1743 = Native.symbol("_ZN7Unigine6Render34isShowQuadOverdrawLandscapeTerrainEv");
+    private static final MemorySegment F1744 = Native.symbol("_ZN7Unigine6Render30setShowQuadOverdrawWaterGlobalEb");
+    private static final MemorySegment F1745 = Native.symbol("_ZN7Unigine6Render29isShowQuadOverdrawWaterGlobalEv");
+    private static final MemorySegment F1746 = Native.symbol("_ZN7Unigine6Render28setShowQuadOverdrawThresholdEi");
+    private static final MemorySegment F1747 = Native.symbol("_ZN7Unigine6Render28getShowQuadOverdrawThresholdEv");
+    private static final MemorySegment F1748 = Native.symbol("_ZN7Unigine6Render24setShowQuadOverdrawBlendEf");
+    private static final MemorySegment F1749 = Native.symbol("_ZN7Unigine6Render24getShowQuadOverdrawBlendEv");
+    private static final MemorySegment F1750 = Native.symbol("_ZN7Unigine6Render19getHDRTextureFormatEv");
+    private static final MemorySegment F1751 = Native.symbol("_ZN7Unigine6Render19getTemporaryTextureEiiiiiiPKcNS0_17TEXTURE_ACCESSORYENS0_16TEXTURE_LIFETIMEEb");
+    private static final MemorySegment F1752 = Native.symbol("_ZN7Unigine6Render19getTemporaryTextureERKNS_3PtrINS_7TextureEEEPKcNS0_17TEXTURE_ACCESSORYENS0_16TEXTURE_LIFETIMEEb");
+    private static final MemorySegment F1753 = Native.symbol("_ZN7Unigine6Render19getTemporaryTextureERKNS_3PtrINS_5ImageEEEiPKcNS0_17TEXTURE_ACCESSORYENS0_16TEXTURE_LIFETIMEEb");
+    private static final MemorySegment F1754 = Native.symbol("_ZN7Unigine6Render21getTemporaryTexture2DEiiiiPKcNS0_17TEXTURE_ACCESSORYENS0_16TEXTURE_LIFETIMEEb");
+    private static final MemorySegment F1755 = Native.symbol("_ZN7Unigine6Render26getTemporaryTexture2DArrayEiiiiiPKcNS0_17TEXTURE_ACCESSORYENS0_16TEXTURE_LIFETIMEEb");
+    private static final MemorySegment F1756 = Native.symbol("_ZN7Unigine6Render21getTemporaryTexture3DEiiiiiPKcNS0_17TEXTURE_ACCESSORYENS0_16TEXTURE_LIFETIMEEb");
+    private static final MemorySegment F1757 = Native.symbol("_ZN7Unigine6Render23getTemporaryTextureCubeEiiiiPKcNS0_17TEXTURE_ACCESSORYENS0_16TEXTURE_LIFETIMEEb");
+    private static final MemorySegment F1758 = Native.symbol("_ZN7Unigine6Render28getTemporaryTextureCubeArrayEiiiiiPKcNS0_17TEXTURE_ACCESSORYENS0_16TEXTURE_LIFETIMEEb");
+    private static final MemorySegment F1759 = Native.symbol("_ZN7Unigine6Render22getTemporaryOldTextureERKNS_3PtrINS_8MaterialEEEiiiiiiiPKcNS0_17TEXTURE_ACCESSORYE");
+    private static final MemorySegment F1760 = Native.symbol("_ZN7Unigine6Render22getTemporaryOldTextureERKNS_3PtrINS_8MaterialEEEiRKNS1_INS_7TextureEEEPKcNS0_17TEXTURE_ACCESSORYE");
+    private static final MemorySegment F1761 = Native.symbol("_ZN7Unigine6Render22getTemporaryOldTextureERKNS_3PtrINS_8MaterialEEEiRKNS1_INS_5ImageEEEiPKcNS0_17TEXTURE_ACCESSORYE");
+    private static final MemorySegment F1762 = Native.symbol("_ZN7Unigine6Render24getTemporaryOldTexture2DERKNS_3PtrINS_8MaterialEEEiiiiiPKcNS0_17TEXTURE_ACCESSORYE");
+    private static final MemorySegment F1763 = Native.symbol("_ZN7Unigine6Render29getTemporaryOldTexture2DArrayERKNS_3PtrINS_8MaterialEEEiiiiiiPKcNS0_17TEXTURE_ACCESSORYE");
+    private static final MemorySegment F1764 = Native.symbol("_ZN7Unigine6Render24getTemporaryOldTexture3DERKNS_3PtrINS_8MaterialEEEiiiiiiPKcNS0_17TEXTURE_ACCESSORYE");
+    private static final MemorySegment F1765 = Native.symbol("_ZN7Unigine6Render26getTemporaryOldTextureCubeERKNS_3PtrINS_8MaterialEEEiiiiiPKcNS0_17TEXTURE_ACCESSORYE");
+    private static final MemorySegment F1766 = Native.symbol("_ZN7Unigine6Render31getTemporaryOldTextureCubeArrayERKNS_3PtrINS_8MaterialEEEiiiiiiPKcNS0_17TEXTURE_ACCESSORYE");
+    private static final MemorySegment F1767 = Native.symbol("_ZN7Unigine6Render23releaseTemporaryTextureERKNS_3PtrINS_7TextureEEE");
+    private static final MemorySegment F1768 = Native.symbol("_ZN7Unigine6Render24releaseTemporaryTexturesERKNS_6VectorINS_3PtrINS_7TextureEEEiNS_15VectorAllocatorEEE");
+    private static final MemorySegment F1769 = Native.symbol("_ZN7Unigine6Render18isTemporaryTextureERKNS_3PtrINS_7TextureEEE");
+    private static final MemorySegment F1770 = Native.symbol("_ZN7Unigine6Render21isTemporaryOldTextureERKNS_3PtrINS_7TextureEEE");
+    private static final MemorySegment F1771 = Native.symbol("_ZN7Unigine6Render24getTemporaryRenderTargetEv");
+    private static final MemorySegment F1772 = Native.symbol("_ZN7Unigine6Render28releaseTemporaryRenderTargetERKNS_3PtrINS_12RenderTargetEEE");
+    private static final MemorySegment F1773 = Native.symbol("_ZN7Unigine6Render17getBlack2DTextureEv");
+    private static final MemorySegment F1774 = Native.symbol("_ZN7Unigine6Render21getBlack2DUIntTextureEv");
+    private static final MemorySegment F1775 = Native.symbol("_ZN7Unigine6Render22getBlack2DArrayTextureEv");
+    private static final MemorySegment F1776 = Native.symbol("_ZN7Unigine6Render19getBlackCubeTextureEv");
+    private static final MemorySegment F1777 = Native.symbol("_ZN7Unigine6Render17getBlack3DTextureEv");
+    private static final MemorySegment F1778 = Native.symbol("_ZN7Unigine6Render17getWhite2DTextureEv");
+    private static final MemorySegment F1779 = Native.symbol("_ZN7Unigine6Render21getWhite2DUIntTextureEv");
+    private static final MemorySegment F1780 = Native.symbol("_ZN7Unigine6Render22getWhite2DArrayTextureEv");
+    private static final MemorySegment F1781 = Native.symbol("_ZN7Unigine6Render19getWhiteCubeTextureEv");
+    private static final MemorySegment F1782 = Native.symbol("_ZN7Unigine6Render17getWhite3DTextureEv");
+    private static final MemorySegment F1783 = Native.symbol("_ZN7Unigine6Render16getGray2DTextureEv");
+    private static final MemorySegment F1784 = Native.symbol("_ZN7Unigine6Render20getGray2DUIntTextureEv");
+    private static final MemorySegment F1785 = Native.symbol("_ZN7Unigine6Render21getGray2DArrayTextureEv");
+    private static final MemorySegment F1786 = Native.symbol("_ZN7Unigine6Render18getGrayCubeTextureEv");
+    private static final MemorySegment F1787 = Native.symbol("_ZN7Unigine6Render16getGray3DTextureEv");
+    private static final MemorySegment F1788 = Native.symbol("_ZN7Unigine6Render12getNumDecalsEv");
+    private static final MemorySegment F1789 = Native.symbol("_ZN7Unigine6Render10getNumDipsEv");
+    private static final MemorySegment F1790 = Native.symbol("_ZN7Unigine6Render12getNumLightsEv");
+    private static final MemorySegment F1791 = Native.symbol("_ZN7Unigine6Render15getNumMaterialsEv");
+    private static final MemorySegment F1792 = Native.symbol("_ZN7Unigine6Render16getNumPrimitivesEv");
+    private static final MemorySegment F1793 = Native.symbol("_ZN7Unigine6Render17getNumReflectionsEv");
+    private static final MemorySegment F1794 = Native.symbol("_ZN7Unigine6Render13getNumShadersEv");
+    private static final MemorySegment F1795 = Native.symbol("_ZN7Unigine6Render13getNumShadowsEv");
+    private static final MemorySegment F1796 = Native.symbol("_ZN7Unigine6Render14getNumSurfacesEv");
+    private static final MemorySegment F1797 = Native.symbol("_ZN7Unigine6Render15getNumTrianglesEv");
+    private static final MemorySegment F1798 = Native.symbol("_ZN7Unigine6Render12loadSettingsEPKcb");
+    private static final MemorySegment F1799 = Native.symbol("_ZN7Unigine6Render12saveSettingsEPKc");
+    private static final MemorySegment F1800 = Native.symbol("_ZN7Unigine6Render9loadWorldERKNS_3PtrINS_3XmlEEE");
+    private static final MemorySegment F1801 = Native.symbol("_ZN7Unigine6Render9saveWorldERKNS_3PtrINS_3XmlEEE");
+    private static final MemorySegment F1802 = Native.symbol("_ZN7Unigine6Render12restoreStateERKNS_3PtrINS_6StreamEEE");
+    private static final MemorySegment F1803 = Native.symbol("_ZN7Unigine6Render9saveStateERKNS_3PtrINS_6StreamEEE");
+    private static final MemorySegment F1804 = Native.symbol("_ZN7Unigine6Render15getCacheTextureERKNS_5UGUIDEb");
+    private static final MemorySegment F1805 = Native.symbol("_ZN7Unigine6Render14reloadResourceEPKc");
+    private static final MemorySegment F1806 = Native.symbol("_ZN7Unigine6Render14reloadResourceERKNS_6VectorINS_6StringEiNS_15VectorAllocatorEEE");
 
     private Render() {}
 
@@ -7066,10 +7076,28 @@ public final class Render {
         }
     }
 
+    /** {@code void setUpscaleFixDisocclusionDepthThreshold(float threshold)} */
+    public static void setUpscaleFixDisocclusionDepthThreshold(float threshold) {
+        try {
+            Shapes.V_F.H.invokeExact(F497, threshold);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        }
+    }
+
+    /** {@code float getUpscaleFixDisocclusionDepthThreshold()} */
+    public static float getUpscaleFixDisocclusionDepthThreshold() {
+        try {
+            return (float) Shapes.F_.H.invokeExact(F498);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        }
+    }
+
     /** {@code void setDLSSMode(Render::RENDER_DLSS_MODE mode)} */
     public static void setDLSSMode(Render.RENDER_DLSS_MODE mode) {
         try {
-            Shapes.V_I.H.invokeExact(F497, mode.value());
+            Shapes.V_I.H.invokeExact(F499, mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7078,7 +7106,7 @@ public final class Render {
     /** {@code Render::RENDER_DLSS_MODE getDLSSMode()} */
     public static Render.RENDER_DLSS_MODE getDLSSMode() {
         try {
-            return Render.RENDER_DLSS_MODE.of((int) Shapes.I_.H.invokeExact(F498));
+            return Render.RENDER_DLSS_MODE.of((int) Shapes.I_.H.invokeExact(F500));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7087,7 +7115,7 @@ public final class Render {
     /** {@code void setDLSSPreset(Render::RENDER_DLSS_PRESET preset)} */
     public static void setDLSSPreset(Render.RENDER_DLSS_PRESET preset) {
         try {
-            Shapes.V_I.H.invokeExact(F499, preset.value());
+            Shapes.V_I.H.invokeExact(F501, preset.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7096,7 +7124,7 @@ public final class Render {
     /** {@code Render::RENDER_DLSS_PRESET getDLSSPreset()} */
     public static Render.RENDER_DLSS_PRESET getDLSSPreset() {
         try {
-            return Render.RENDER_DLSS_PRESET.of((int) Shapes.I_.H.invokeExact(F500));
+            return Render.RENDER_DLSS_PRESET.of((int) Shapes.I_.H.invokeExact(F502));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7105,7 +7133,7 @@ public final class Render {
     /** {@code void setDLSSResolutionScaleValue(float value)} */
     public static void setDLSSResolutionScaleValue(float value) {
         try {
-            Shapes.V_F.H.invokeExact(F501, value);
+            Shapes.V_F.H.invokeExact(F503, value);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7114,7 +7142,7 @@ public final class Render {
     /** {@code float getDLSSResolutionScaleValue()} */
     public static float getDLSSResolutionScaleValue() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F502);
+            return (float) Shapes.F_.H.invokeExact(F504);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7123,7 +7151,7 @@ public final class Render {
     /** {@code void setDLSSResolutionScaleEnabled(bool enabled)} */
     public static void setDLSSResolutionScaleEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F503, enabled);
+            Shapes.V_Z.H.invokeExact(F505, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7132,7 +7160,7 @@ public final class Render {
     /** {@code bool isDLSSResolutionScaleEnabled()} */
     public static boolean isDLSSResolutionScaleEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F504);
+            return (boolean) Shapes.Z_.H.invokeExact(F506);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7141,7 +7169,7 @@ public final class Render {
     /** {@code void setFSRMode(Render::RENDER_FSR_MODE mode)} */
     public static void setFSRMode(Render.RENDER_FSR_MODE mode) {
         try {
-            Shapes.V_I.H.invokeExact(F505, mode.value());
+            Shapes.V_I.H.invokeExact(F507, mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7150,7 +7178,7 @@ public final class Render {
     /** {@code Render::RENDER_FSR_MODE getFSRMode()} */
     public static Render.RENDER_FSR_MODE getFSRMode() {
         try {
-            return Render.RENDER_FSR_MODE.of((int) Shapes.I_.H.invokeExact(F506));
+            return Render.RENDER_FSR_MODE.of((int) Shapes.I_.H.invokeExact(F508));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7159,7 +7187,7 @@ public final class Render {
     /** {@code void setPSSRMode(Render::RENDER_PSSR_MODE mode)} */
     public static void setPSSRMode(Render.RENDER_PSSR_MODE mode) {
         try {
-            Shapes.V_I.H.invokeExact(F507, mode.value());
+            Shapes.V_I.H.invokeExact(F509, mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7168,7 +7196,7 @@ public final class Render {
     /** {@code Render::RENDER_PSSR_MODE getPSSRMode()} */
     public static Render.RENDER_PSSR_MODE getPSSRMode() {
         try {
-            return Render.RENDER_PSSR_MODE.of((int) Shapes.I_.H.invokeExact(F508));
+            return Render.RENDER_PSSR_MODE.of((int) Shapes.I_.H.invokeExact(F510));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7177,7 +7205,7 @@ public final class Render {
     /** {@code void setFSREnableSharpness(bool sharpness)} */
     public static void setFSREnableSharpness(boolean sharpness) {
         try {
-            Shapes.V_Z.H.invokeExact(F509, sharpness);
+            Shapes.V_Z.H.invokeExact(F511, sharpness);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7186,7 +7214,7 @@ public final class Render {
     /** {@code bool isFSREnableSharpness()} */
     public static boolean isFSREnableSharpness() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F510);
+            return (boolean) Shapes.Z_.H.invokeExact(F512);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7195,7 +7223,7 @@ public final class Render {
     /** {@code void setFSRSharpness(float sharpness)} */
     public static void setFSRSharpness(float sharpness) {
         try {
-            Shapes.V_F.H.invokeExact(F511, sharpness);
+            Shapes.V_F.H.invokeExact(F513, sharpness);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7204,7 +7232,7 @@ public final class Render {
     /** {@code float getFSRSharpness()} */
     public static float getFSRSharpness() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F512);
+            return (float) Shapes.F_.H.invokeExact(F514);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7213,7 +7241,7 @@ public final class Render {
     /** {@code void setFSRPreExposure(float exposure)} */
     public static void setFSRPreExposure(float exposure) {
         try {
-            Shapes.V_F.H.invokeExact(F513, exposure);
+            Shapes.V_F.H.invokeExact(F515, exposure);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7222,7 +7250,7 @@ public final class Render {
     /** {@code float getFSRPreExposure()} */
     public static float getFSRPreExposure() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F514);
+            return (float) Shapes.F_.H.invokeExact(F516);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7231,7 +7259,7 @@ public final class Render {
     /** {@code void setFSRCustomResolutionScale(float scale)} */
     public static void setFSRCustomResolutionScale(float scale) {
         try {
-            Shapes.V_F.H.invokeExact(F515, scale);
+            Shapes.V_F.H.invokeExact(F517, scale);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7240,7 +7268,7 @@ public final class Render {
     /** {@code float getFSRCustomResolutionScale()} */
     public static float getFSRCustomResolutionScale() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F516);
+            return (float) Shapes.F_.H.invokeExact(F518);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7249,7 +7277,7 @@ public final class Render {
     /** {@code void setFSRShowDebugView(bool view)} */
     public static void setFSRShowDebugView(boolean view) {
         try {
-            Shapes.V_Z.H.invokeExact(F517, view);
+            Shapes.V_Z.H.invokeExact(F519, view);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7258,7 +7286,7 @@ public final class Render {
     /** {@code bool isFSRShowDebugView()} */
     public static boolean isFSRShowDebugView() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F518);
+            return (boolean) Shapes.Z_.H.invokeExact(F520);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7267,7 +7295,7 @@ public final class Render {
     /** {@code void setDynamicResolutionEnabled(bool enabled)} */
     public static void setDynamicResolutionEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F519, enabled);
+            Shapes.V_Z.H.invokeExact(F521, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7276,7 +7304,7 @@ public final class Render {
     /** {@code bool isDynamicResolutionEnabled()} */
     public static boolean isDynamicResolutionEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F520);
+            return (boolean) Shapes.Z_.H.invokeExact(F522);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7285,7 +7313,7 @@ public final class Render {
     /** {@code void setDynamicResolutionScaleMin(float val)} */
     public static void setDynamicResolutionScaleMin(float val) {
         try {
-            Shapes.V_F.H.invokeExact(F521, val);
+            Shapes.V_F.H.invokeExact(F523, val);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7294,7 +7322,7 @@ public final class Render {
     /** {@code float getDynamicResolutionScaleMin()} */
     public static float getDynamicResolutionScaleMin() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F522);
+            return (float) Shapes.F_.H.invokeExact(F524);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7303,7 +7331,7 @@ public final class Render {
     /** {@code void setDynamicResolutionScaleMax(float val)} */
     public static void setDynamicResolutionScaleMax(float val) {
         try {
-            Shapes.V_F.H.invokeExact(F523, val);
+            Shapes.V_F.H.invokeExact(F525, val);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7312,7 +7340,7 @@ public final class Render {
     /** {@code float getDynamicResolutionScaleMax()} */
     public static float getDynamicResolutionScaleMax() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F524);
+            return (float) Shapes.F_.H.invokeExact(F526);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7321,7 +7349,7 @@ public final class Render {
     /** {@code void setDynamicResolutionDimension(Render::RENDER_DYNAMIC_RESOLUTION_DIMENSION dimension)} */
     public static void setDynamicResolutionDimension(Render.RENDER_DYNAMIC_RESOLUTION_DIMENSION dimension) {
         try {
-            Shapes.V_I.H.invokeExact(F525, dimension.value());
+            Shapes.V_I.H.invokeExact(F527, dimension.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7330,7 +7358,7 @@ public final class Render {
     /** {@code Render::RENDER_DYNAMIC_RESOLUTION_DIMENSION getDynamicResolutionDimension()} */
     public static Render.RENDER_DYNAMIC_RESOLUTION_DIMENSION getDynamicResolutionDimension() {
         try {
-            return Render.RENDER_DYNAMIC_RESOLUTION_DIMENSION.of((int) Shapes.I_.H.invokeExact(F526));
+            return Render.RENDER_DYNAMIC_RESOLUTION_DIMENSION.of((int) Shapes.I_.H.invokeExact(F528));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7339,7 +7367,7 @@ public final class Render {
     /** {@code void setDynamicResolutionStep(float step)} */
     public static void setDynamicResolutionStep(float step) {
         try {
-            Shapes.V_F.H.invokeExact(F527, step);
+            Shapes.V_F.H.invokeExact(F529, step);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7348,7 +7376,7 @@ public final class Render {
     /** {@code float getDynamicResolutionStep()} */
     public static float getDynamicResolutionStep() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F528);
+            return (float) Shapes.F_.H.invokeExact(F530);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7357,7 +7385,7 @@ public final class Render {
     /** {@code void setDynamicResolutionDownThreshold(float threshold)} */
     public static void setDynamicResolutionDownThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F529, threshold);
+            Shapes.V_F.H.invokeExact(F531, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7366,7 +7394,7 @@ public final class Render {
     /** {@code float getDynamicResolutionDownThreshold()} */
     public static float getDynamicResolutionDownThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F530);
+            return (float) Shapes.F_.H.invokeExact(F532);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7375,7 +7403,7 @@ public final class Render {
     /** {@code void setDynamicResolutionUpThreshold(float threshold)} */
     public static void setDynamicResolutionUpThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F531, threshold);
+            Shapes.V_F.H.invokeExact(F533, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7384,7 +7412,7 @@ public final class Render {
     /** {@code float getDynamicResolutionUpThreshold()} */
     public static float getDynamicResolutionUpThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F532);
+            return (float) Shapes.F_.H.invokeExact(F534);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7393,7 +7421,7 @@ public final class Render {
     /** {@code void setDynamicResolutionWarmupFrames(int frames)} */
     public static void setDynamicResolutionWarmupFrames(int frames) {
         try {
-            Shapes.V_I.H.invokeExact(F533, frames);
+            Shapes.V_I.H.invokeExact(F535, frames);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7402,7 +7430,7 @@ public final class Render {
     /** {@code int getDynamicResolutionWarmupFrames()} */
     public static int getDynamicResolutionWarmupFrames() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F534);
+            return (int) Shapes.I_.H.invokeExact(F536);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7411,7 +7439,7 @@ public final class Render {
     /** {@code void setDynamicResolutionDownFrames(int frames)} */
     public static void setDynamicResolutionDownFrames(int frames) {
         try {
-            Shapes.V_I.H.invokeExact(F535, frames);
+            Shapes.V_I.H.invokeExact(F537, frames);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7420,7 +7448,7 @@ public final class Render {
     /** {@code int getDynamicResolutionDownFrames()} */
     public static int getDynamicResolutionDownFrames() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F536);
+            return (int) Shapes.I_.H.invokeExact(F538);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7429,7 +7457,7 @@ public final class Render {
     /** {@code void setDynamicResolutionUpFrames(int frames)} */
     public static void setDynamicResolutionUpFrames(int frames) {
         try {
-            Shapes.V_I.H.invokeExact(F537, frames);
+            Shapes.V_I.H.invokeExact(F539, frames);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7438,7 +7466,7 @@ public final class Render {
     /** {@code int getDynamicResolutionUpFrames()} */
     public static int getDynamicResolutionUpFrames() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F538);
+            return (int) Shapes.I_.H.invokeExact(F540);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7447,7 +7475,7 @@ public final class Render {
     /** {@code void setDynamicResolutionCooldownFrames(int frames)} */
     public static void setDynamicResolutionCooldownFrames(int frames) {
         try {
-            Shapes.V_I.H.invokeExact(F539, frames);
+            Shapes.V_I.H.invokeExact(F541, frames);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7456,7 +7484,7 @@ public final class Render {
     /** {@code int getDynamicResolutionCooldownFrames()} */
     public static int getDynamicResolutionCooldownFrames() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F540);
+            return (int) Shapes.I_.H.invokeExact(F542);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7465,7 +7493,7 @@ public final class Render {
     /** {@code void setDynamicResolutionTargetFPS(int dynamicresolutiontargetfps)} */
     public static void setDynamicResolutionTargetFPS(int dynamicresolutiontargetfps) {
         try {
-            Shapes.V_I.H.invokeExact(F541, dynamicresolutiontargetfps);
+            Shapes.V_I.H.invokeExact(F543, dynamicresolutiontargetfps);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7474,7 +7502,7 @@ public final class Render {
     /** {@code int getDynamicResolutionTargetFPS()} */
     public static int getDynamicResolutionTargetFPS() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F542);
+            return (int) Shapes.I_.H.invokeExact(F544);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7483,7 +7511,7 @@ public final class Render {
     /** {@code void setDynamicResolutionAlignmentEnabled(bool enabled)} */
     public static void setDynamicResolutionAlignmentEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F543, enabled);
+            Shapes.V_Z.H.invokeExact(F545, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7492,7 +7520,7 @@ public final class Render {
     /** {@code bool isDynamicResolutionAlignmentEnabled()} */
     public static boolean isDynamicResolutionAlignmentEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F544);
+            return (boolean) Shapes.Z_.H.invokeExact(F546);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7501,7 +7529,7 @@ public final class Render {
     /** {@code void setSurfaceIDMultilayered(bool multilayered)} */
     public static void setSurfaceIDMultilayered(boolean multilayered) {
         try {
-            Shapes.V_Z.H.invokeExact(F545, multilayered);
+            Shapes.V_Z.H.invokeExact(F547, multilayered);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7510,7 +7538,7 @@ public final class Render {
     /** {@code bool isSurfaceIDMultilayered()} */
     public static boolean isSurfaceIDMultilayered() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F546);
+            return (boolean) Shapes.Z_.H.invokeExact(F548);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7519,7 +7547,7 @@ public final class Render {
     /** {@code void setAlphaFade(bool fade)} */
     public static void setAlphaFade(boolean fade) {
         try {
-            Shapes.V_Z.H.invokeExact(F547, fade);
+            Shapes.V_Z.H.invokeExact(F549, fade);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7528,7 +7556,7 @@ public final class Render {
     /** {@code bool isAlphaFade()} */
     public static boolean isAlphaFade() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F548);
+            return (boolean) Shapes.Z_.H.invokeExact(F550);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7537,7 +7565,7 @@ public final class Render {
     /** {@code void setAuxiliary(bool auxiliary)} */
     public static void setAuxiliary(boolean auxiliary) {
         try {
-            Shapes.V_Z.H.invokeExact(F549, auxiliary);
+            Shapes.V_Z.H.invokeExact(F551, auxiliary);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7546,7 +7574,7 @@ public final class Render {
     /** {@code bool isAuxiliary()} */
     public static boolean isAuxiliary() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F550);
+            return (boolean) Shapes.Z_.H.invokeExact(F552);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7555,7 +7583,7 @@ public final class Render {
     /** {@code void setDecals(bool decals)} */
     public static void setDecals(boolean decals) {
         try {
-            Shapes.V_Z.H.invokeExact(F551, decals);
+            Shapes.V_Z.H.invokeExact(F553, decals);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7564,7 +7592,7 @@ public final class Render {
     /** {@code bool isDecals()} */
     public static boolean isDecals() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F552);
+            return (boolean) Shapes.Z_.H.invokeExact(F554);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7573,7 +7601,7 @@ public final class Render {
     /** {@code void setRefraction(bool refraction)} */
     public static void setRefraction(boolean refraction) {
         try {
-            Shapes.V_Z.H.invokeExact(F553, refraction);
+            Shapes.V_Z.H.invokeExact(F555, refraction);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7582,7 +7610,7 @@ public final class Render {
     /** {@code bool isRefraction()} */
     public static boolean isRefraction() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F554);
+            return (boolean) Shapes.Z_.H.invokeExact(F556);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7591,7 +7619,7 @@ public final class Render {
     /** {@code void setRefractionDispersion(const Math::vec3 & dispersion)} */
     public static void setRefractionDispersion(Vec3f dispersion) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F555, s.in(Vec3f.CODEC, dispersion));
+            Shapes.V_A.H.invokeExact(F557, s.in(Vec3f.CODEC, dispersion));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7600,7 +7628,7 @@ public final class Render {
     /** {@code Math::vec3 getRefractionDispersion()} */
     public static Vec3f getRefractionDispersion() {
         try (Scratch s = Scratch.push()) {
-            return Vec3f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F556, (SegmentAllocator) s), 0);
+            return Vec3f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F558, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7609,7 +7637,7 @@ public final class Render {
     /** {@code void setRefractionWarpBackgroundTransparentSurfaces(int surfaces)} */
     public static void setRefractionWarpBackgroundTransparentSurfaces(int surfaces) {
         try {
-            Shapes.V_I.H.invokeExact(F557, surfaces);
+            Shapes.V_I.H.invokeExact(F559, surfaces);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7618,7 +7646,7 @@ public final class Render {
     /** {@code int getRefractionWarpBackgroundTransparentSurfaces()} */
     public static int getRefractionWarpBackgroundTransparentSurfaces() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F558);
+            return (int) Shapes.I_.H.invokeExact(F560);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7627,7 +7655,7 @@ public final class Render {
     /** {@code void setTransparentBlur(bool blur)} */
     public static void setTransparentBlur(boolean blur) {
         try {
-            Shapes.V_Z.H.invokeExact(F559, blur);
+            Shapes.V_Z.H.invokeExact(F561, blur);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7636,7 +7664,7 @@ public final class Render {
     /** {@code bool isTransparentBlur()} */
     public static boolean isTransparentBlur() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F560);
+            return (boolean) Shapes.Z_.H.invokeExact(F562);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7645,7 +7673,7 @@ public final class Render {
     /** {@code void setReflectionDynamic(bool dynamic)} */
     public static void setReflectionDynamic(boolean dynamic) {
         try {
-            Shapes.V_Z.H.invokeExact(F561, dynamic);
+            Shapes.V_Z.H.invokeExact(F563, dynamic);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7654,7 +7682,7 @@ public final class Render {
     /** {@code bool isReflectionDynamic()} */
     public static boolean isReflectionDynamic() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F562);
+            return (boolean) Shapes.Z_.H.invokeExact(F564);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7663,7 +7691,7 @@ public final class Render {
     /** {@code void setReflectionLods(bool lods)} */
     public static void setReflectionLods(boolean lods) {
         try {
-            Shapes.V_Z.H.invokeExact(F563, lods);
+            Shapes.V_Z.H.invokeExact(F565, lods);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7672,7 +7700,7 @@ public final class Render {
     /** {@code bool isReflectionLods()} */
     public static boolean isReflectionLods() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F564);
+            return (boolean) Shapes.Z_.H.invokeExact(F566);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7681,7 +7709,7 @@ public final class Render {
     /** {@code void setReflectionDynamicRoughnessOffset(bool offset)} */
     public static void setReflectionDynamicRoughnessOffset(boolean offset) {
         try {
-            Shapes.V_Z.H.invokeExact(F565, offset);
+            Shapes.V_Z.H.invokeExact(F567, offset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7690,7 +7718,7 @@ public final class Render {
     /** {@code bool isReflectionDynamicRoughnessOffset()} */
     public static boolean isReflectionDynamicRoughnessOffset() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F566);
+            return (boolean) Shapes.Z_.H.invokeExact(F568);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7699,7 +7727,7 @@ public final class Render {
     /** {@code void setReflectionDynamicAlphaFade(bool fade)} */
     public static void setReflectionDynamicAlphaFade(boolean fade) {
         try {
-            Shapes.V_Z.H.invokeExact(F567, fade);
+            Shapes.V_Z.H.invokeExact(F569, fade);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7708,7 +7736,7 @@ public final class Render {
     /** {@code bool isReflectionDynamicAlphaFade()} */
     public static boolean isReflectionDynamicAlphaFade() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F568);
+            return (boolean) Shapes.Z_.H.invokeExact(F570);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7717,7 +7745,7 @@ public final class Render {
     /** {@code void setSSRTGIPreset(int preset)} */
     public static void setSSRTGIPreset(int preset) {
         try {
-            Shapes.V_I.H.invokeExact(F569, preset);
+            Shapes.V_I.H.invokeExact(F571, preset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7726,7 +7754,7 @@ public final class Render {
     /** {@code int getSSRTGIPreset()} */
     public static int getSSRTGIPreset() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F570);
+            return (int) Shapes.I_.H.invokeExact(F572);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7735,7 +7763,7 @@ public final class Render {
     /** {@code int getSSRTGIPresetNumNames()} */
     public static int getSSRTGIPresetNumNames() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F571);
+            return (int) Shapes.I_.H.invokeExact(F573);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7744,7 +7772,7 @@ public final class Render {
     /** {@code const char * getSSRTGIPresetName(int num)} */
     public static String getSSRTGIPresetName(int num) {
         try {
-            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F572, num));
+            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F574, num));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7753,7 +7781,7 @@ public final class Render {
     /** {@code void setSSRTGIFastTracing(bool tracing)} */
     public static void setSSRTGIFastTracing(boolean tracing) {
         try {
-            Shapes.V_Z.H.invokeExact(F573, tracing);
+            Shapes.V_Z.H.invokeExact(F575, tracing);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7762,7 +7790,7 @@ public final class Render {
     /** {@code bool isSSRTGIFastTracing()} */
     public static boolean isSSRTGIFastTracing() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F574);
+            return (boolean) Shapes.Z_.H.invokeExact(F576);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7771,7 +7799,7 @@ public final class Render {
     /** {@code void setSSRTGIIncreasedAccuracy(bool accuracy)} */
     public static void setSSRTGIIncreasedAccuracy(boolean accuracy) {
         try {
-            Shapes.V_Z.H.invokeExact(F575, accuracy);
+            Shapes.V_Z.H.invokeExact(F577, accuracy);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7780,7 +7808,7 @@ public final class Render {
     /** {@code bool isSSRTGIIncreasedAccuracy()} */
     public static boolean isSSRTGIIncreasedAccuracy() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F576);
+            return (boolean) Shapes.Z_.H.invokeExact(F578);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7789,7 +7817,7 @@ public final class Render {
     /** {@code void setSSRTGIUpscaling(bool upscaling)} */
     public static void setSSRTGIUpscaling(boolean upscaling) {
         try {
-            Shapes.V_Z.H.invokeExact(F577, upscaling);
+            Shapes.V_Z.H.invokeExact(F579, upscaling);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7798,7 +7826,7 @@ public final class Render {
     /** {@code bool isSSRTGIUpscaling()} */
     public static boolean isSSRTGIUpscaling() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F578);
+            return (boolean) Shapes.Z_.H.invokeExact(F580);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7807,7 +7835,7 @@ public final class Render {
     /** {@code void setSSRTGIResolution(int resolution)} */
     public static void setSSRTGIResolution(int resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F579, resolution);
+            Shapes.V_I.H.invokeExact(F581, resolution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7816,7 +7844,7 @@ public final class Render {
     /** {@code int getSSRTGIResolution()} */
     public static int getSSRTGIResolution() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F580);
+            return (int) Shapes.I_.H.invokeExact(F582);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7825,7 +7853,7 @@ public final class Render {
     /** {@code void setSSRTGIResolutionDepth(int depth)} */
     public static void setSSRTGIResolutionDepth(int depth) {
         try {
-            Shapes.V_I.H.invokeExact(F581, depth);
+            Shapes.V_I.H.invokeExact(F583, depth);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7834,7 +7862,7 @@ public final class Render {
     /** {@code int getSSRTGIResolutionDepth()} */
     public static int getSSRTGIResolutionDepth() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F582);
+            return (int) Shapes.I_.H.invokeExact(F584);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7843,7 +7871,7 @@ public final class Render {
     /** {@code void setSSRTGINumRays(int rays)} */
     public static void setSSRTGINumRays(int rays) {
         try {
-            Shapes.V_I.H.invokeExact(F583, rays);
+            Shapes.V_I.H.invokeExact(F585, rays);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7852,7 +7880,7 @@ public final class Render {
     /** {@code int getSSRTGINumRays()} */
     public static int getSSRTGINumRays() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F584);
+            return (int) Shapes.I_.H.invokeExact(F586);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7861,7 +7889,7 @@ public final class Render {
     /** {@code void setSSRTGINumSteps(int steps)} */
     public static void setSSRTGINumSteps(int steps) {
         try {
-            Shapes.V_I.H.invokeExact(F585, steps);
+            Shapes.V_I.H.invokeExact(F587, steps);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7870,7 +7898,7 @@ public final class Render {
     /** {@code int getSSRTGINumSteps()} */
     public static int getSSRTGINumSteps() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F586);
+            return (int) Shapes.I_.H.invokeExact(F588);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7879,7 +7907,7 @@ public final class Render {
     /** {@code void setSSRTGIStepSize(float size)} */
     public static void setSSRTGIStepSize(float size) {
         try {
-            Shapes.V_F.H.invokeExact(F587, size);
+            Shapes.V_F.H.invokeExact(F589, size);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7888,7 +7916,7 @@ public final class Render {
     /** {@code float getSSRTGIStepSize()} */
     public static float getSSRTGIStepSize() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F588);
+            return (float) Shapes.F_.H.invokeExact(F590);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7897,7 +7925,7 @@ public final class Render {
     /** {@code void setSSAO(bool ssao)} */
     public static void setSSAO(boolean ssao) {
         try {
-            Shapes.V_Z.H.invokeExact(F589, ssao);
+            Shapes.V_Z.H.invokeExact(F591, ssao);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7906,7 +7934,7 @@ public final class Render {
     /** {@code bool isSSAO()} */
     public static boolean isSSAO() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F590);
+            return (boolean) Shapes.Z_.H.invokeExact(F592);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7915,7 +7943,7 @@ public final class Render {
     /** {@code void setSSAOCavity(bool cavity)} */
     public static void setSSAOCavity(boolean cavity) {
         try {
-            Shapes.V_Z.H.invokeExact(F591, cavity);
+            Shapes.V_Z.H.invokeExact(F593, cavity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7924,7 +7952,7 @@ public final class Render {
     /** {@code bool isSSAOCavity()} */
     public static boolean isSSAOCavity() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F592);
+            return (boolean) Shapes.Z_.H.invokeExact(F594);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7933,7 +7961,7 @@ public final class Render {
     /** {@code void setSSAOIntensity(float intensity)} */
     public static void setSSAOIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F593, intensity);
+            Shapes.V_F.H.invokeExact(F595, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7942,7 +7970,7 @@ public final class Render {
     /** {@code float getSSAOIntensity()} */
     public static float getSSAOIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F594);
+            return (float) Shapes.F_.H.invokeExact(F596);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7951,7 +7979,7 @@ public final class Render {
     /** {@code void setSSAOIntensityReflection(float reflection)} */
     public static void setSSAOIntensityReflection(float reflection) {
         try {
-            Shapes.V_F.H.invokeExact(F595, reflection);
+            Shapes.V_F.H.invokeExact(F597, reflection);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7960,7 +7988,7 @@ public final class Render {
     /** {@code float getSSAOIntensityReflection()} */
     public static float getSSAOIntensityReflection() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F596);
+            return (float) Shapes.F_.H.invokeExact(F598);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7969,7 +7997,7 @@ public final class Render {
     /** {@code void setSSAOCavityIntensity(float intensity)} */
     public static void setSSAOCavityIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F597, intensity);
+            Shapes.V_F.H.invokeExact(F599, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7978,7 +8006,7 @@ public final class Render {
     /** {@code float getSSAOCavityIntensity()} */
     public static float getSSAOCavityIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F598);
+            return (float) Shapes.F_.H.invokeExact(F600);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7987,7 +8015,7 @@ public final class Render {
     /** {@code void setSSAOCavityRadius(float radius)} */
     public static void setSSAOCavityRadius(float radius) {
         try {
-            Shapes.V_F.H.invokeExact(F599, radius);
+            Shapes.V_F.H.invokeExact(F601, radius);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -7996,7 +8024,7 @@ public final class Render {
     /** {@code float getSSAOCavityRadius()} */
     public static float getSSAOCavityRadius() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F600);
+            return (float) Shapes.F_.H.invokeExact(F602);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8005,7 +8033,7 @@ public final class Render {
     /** {@code void setSSAOThreshold(float threshold)} */
     public static void setSSAOThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F601, threshold);
+            Shapes.V_F.H.invokeExact(F603, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8014,7 +8042,7 @@ public final class Render {
     /** {@code float getSSAOThreshold()} */
     public static float getSSAOThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F602);
+            return (float) Shapes.F_.H.invokeExact(F604);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8023,7 +8051,7 @@ public final class Render {
     /** {@code void setSSGI(bool ssgi)} */
     public static void setSSGI(boolean ssgi) {
         try {
-            Shapes.V_Z.H.invokeExact(F603, ssgi);
+            Shapes.V_Z.H.invokeExact(F605, ssgi);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8032,7 +8060,7 @@ public final class Render {
     /** {@code bool isSSGI()} */
     public static boolean isSSGI() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F604);
+            return (boolean) Shapes.Z_.H.invokeExact(F606);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8041,7 +8069,7 @@ public final class Render {
     /** {@code void setSSGIIntensity(float intensity)} */
     public static void setSSGIIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F605, intensity);
+            Shapes.V_F.H.invokeExact(F607, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8050,7 +8078,7 @@ public final class Render {
     /** {@code float getSSGIIntensity()} */
     public static float getSSGIIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F606);
+            return (float) Shapes.F_.H.invokeExact(F608);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8059,7 +8087,7 @@ public final class Render {
     /** {@code void setSSGIThreshold(float threshold)} */
     public static void setSSGIThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F607, threshold);
+            Shapes.V_F.H.invokeExact(F609, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8068,7 +8096,7 @@ public final class Render {
     /** {@code float getSSGIThreshold()} */
     public static float getSSGIThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F608);
+            return (float) Shapes.F_.H.invokeExact(F610);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8077,7 +8105,7 @@ public final class Render {
     /** {@code void setSSGIIntensityBoost(int boost)} */
     public static void setSSGIIntensityBoost(int boost) {
         try {
-            Shapes.V_I.H.invokeExact(F609, boost);
+            Shapes.V_I.H.invokeExact(F611, boost);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8086,7 +8114,7 @@ public final class Render {
     /** {@code int getSSGIIntensityBoost()} */
     public static int getSSGIIntensityBoost() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F610);
+            return (int) Shapes.I_.H.invokeExact(F612);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8095,7 +8123,7 @@ public final class Render {
     /** {@code void setSSGIInformationLostFix(bool fix)} */
     public static void setSSGIInformationLostFix(boolean fix) {
         try {
-            Shapes.V_Z.H.invokeExact(F611, fix);
+            Shapes.V_Z.H.invokeExact(F613, fix);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8104,7 +8132,7 @@ public final class Render {
     /** {@code bool isSSGIInformationLostFix()} */
     public static boolean isSSGIInformationLostFix() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F612);
+            return (boolean) Shapes.Z_.H.invokeExact(F614);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8113,7 +8141,7 @@ public final class Render {
     /** {@code void setBentNormal(bool normal)} */
     public static void setBentNormal(boolean normal) {
         try {
-            Shapes.V_Z.H.invokeExact(F613, normal);
+            Shapes.V_Z.H.invokeExact(F615, normal);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8122,7 +8150,7 @@ public final class Render {
     /** {@code bool isBentNormal()} */
     public static boolean isBentNormal() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F614);
+            return (boolean) Shapes.Z_.H.invokeExact(F616);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8131,7 +8159,7 @@ public final class Render {
     /** {@code void setBentNormalFixOverlitAreas(bool areas)} */
     public static void setBentNormalFixOverlitAreas(boolean areas) {
         try {
-            Shapes.V_Z.H.invokeExact(F615, areas);
+            Shapes.V_Z.H.invokeExact(F617, areas);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8140,7 +8168,7 @@ public final class Render {
     /** {@code bool isBentNormalFixOverlitAreas()} */
     public static boolean isBentNormalFixOverlitAreas() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F616);
+            return (boolean) Shapes.Z_.H.invokeExact(F618);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8149,7 +8177,7 @@ public final class Render {
     /** {@code void setBentNormalThreshold(float threshold)} */
     public static void setBentNormalThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F617, threshold);
+            Shapes.V_F.H.invokeExact(F619, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8158,7 +8186,7 @@ public final class Render {
     /** {@code float getBentNormalThreshold()} */
     public static float getBentNormalThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F618);
+            return (float) Shapes.F_.H.invokeExact(F620);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8167,7 +8195,7 @@ public final class Render {
     /** {@code void setSSR(bool ssr)} */
     public static void setSSR(boolean ssr) {
         try {
-            Shapes.V_Z.H.invokeExact(F619, ssr);
+            Shapes.V_Z.H.invokeExact(F621, ssr);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8176,7 +8204,7 @@ public final class Render {
     /** {@code bool isSSR()} */
     public static boolean isSSR() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F620);
+            return (boolean) Shapes.Z_.H.invokeExact(F622);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8185,7 +8213,7 @@ public final class Render {
     /** {@code void setSSRPreset(int preset)} */
     public static void setSSRPreset(int preset) {
         try {
-            Shapes.V_I.H.invokeExact(F621, preset);
+            Shapes.V_I.H.invokeExact(F623, preset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8194,7 +8222,7 @@ public final class Render {
     /** {@code int getSSRPreset()} */
     public static int getSSRPreset() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F622);
+            return (int) Shapes.I_.H.invokeExact(F624);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8203,7 +8231,7 @@ public final class Render {
     /** {@code int getSSRPresetNumNames()} */
     public static int getSSRPresetNumNames() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F623);
+            return (int) Shapes.I_.H.invokeExact(F625);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8212,7 +8240,25 @@ public final class Render {
     /** {@code const char * getSSRPresetName(int num)} */
     public static String getSSRPresetName(int num) {
         try {
-            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F624, num));
+            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F626, num));
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        }
+    }
+
+    /** {@code void setSSRInfiniteRay(bool ray)} */
+    public static void setSSRInfiniteRay(boolean ray) {
+        try {
+            Shapes.V_Z.H.invokeExact(F627, ray);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        }
+    }
+
+    /** {@code bool isSSRInfiniteRay()} */
+    public static boolean isSSRInfiniteRay() {
+        try {
+            return (boolean) Shapes.Z_.H.invokeExact(F628);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8221,7 +8267,7 @@ public final class Render {
     /** {@code void setSSRIncreasedAccuracy(bool accuracy)} */
     public static void setSSRIncreasedAccuracy(boolean accuracy) {
         try {
-            Shapes.V_Z.H.invokeExact(F625, accuracy);
+            Shapes.V_Z.H.invokeExact(F629, accuracy);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8230,7 +8276,7 @@ public final class Render {
     /** {@code bool isSSRIncreasedAccuracy()} */
     public static boolean isSSRIncreasedAccuracy() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F626);
+            return (boolean) Shapes.Z_.H.invokeExact(F630);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8239,7 +8285,7 @@ public final class Render {
     /** {@code void setSSRResolution(int resolution)} */
     public static void setSSRResolution(int resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F627, resolution);
+            Shapes.V_I.H.invokeExact(F631, resolution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8248,7 +8294,7 @@ public final class Render {
     /** {@code int getSSRResolution()} */
     public static int getSSRResolution() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F628);
+            return (int) Shapes.I_.H.invokeExact(F632);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8257,7 +8303,7 @@ public final class Render {
     /** {@code void setSSRResolutionDepth(int depth)} */
     public static void setSSRResolutionDepth(int depth) {
         try {
-            Shapes.V_I.H.invokeExact(F629, depth);
+            Shapes.V_I.H.invokeExact(F633, depth);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8266,7 +8312,7 @@ public final class Render {
     /** {@code int getSSRResolutionDepth()} */
     public static int getSSRResolutionDepth() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F630);
+            return (int) Shapes.I_.H.invokeExact(F634);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8275,7 +8321,7 @@ public final class Render {
     /** {@code void setSSRResolutionColor(int color)} */
     public static void setSSRResolutionColor(int color) {
         try {
-            Shapes.V_I.H.invokeExact(F631, color);
+            Shapes.V_I.H.invokeExact(F635, color);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8284,7 +8330,7 @@ public final class Render {
     /** {@code int getSSRResolutionColor()} */
     public static int getSSRResolutionColor() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F632);
+            return (int) Shapes.I_.H.invokeExact(F636);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8293,7 +8339,7 @@ public final class Render {
     /** {@code void setSSRAlphaAccumulationMode(int mode)} */
     public static void setSSRAlphaAccumulationMode(int mode) {
         try {
-            Shapes.V_I.H.invokeExact(F633, mode);
+            Shapes.V_I.H.invokeExact(F637, mode);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8302,7 +8348,7 @@ public final class Render {
     /** {@code int getSSRAlphaAccumulationMode()} */
     public static int getSSRAlphaAccumulationMode() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F634);
+            return (int) Shapes.I_.H.invokeExact(F638);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8311,7 +8357,7 @@ public final class Render {
     /** {@code void setSSRInformationLostFix(bool fix)} */
     public static void setSSRInformationLostFix(boolean fix) {
         try {
-            Shapes.V_Z.H.invokeExact(F635, fix);
+            Shapes.V_Z.H.invokeExact(F639, fix);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8320,7 +8366,7 @@ public final class Render {
     /** {@code bool isSSRInformationLostFix()} */
     public static boolean isSSRInformationLostFix() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F636);
+            return (boolean) Shapes.Z_.H.invokeExact(F640);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8329,7 +8375,7 @@ public final class Render {
     /** {@code void setSSRNumRays(int rays)} */
     public static void setSSRNumRays(int rays) {
         try {
-            Shapes.V_I.H.invokeExact(F637, rays);
+            Shapes.V_I.H.invokeExact(F641, rays);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8338,7 +8384,7 @@ public final class Render {
     /** {@code int getSSRNumRays()} */
     public static int getSSRNumRays() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F638);
+            return (int) Shapes.I_.H.invokeExact(F642);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8347,7 +8393,7 @@ public final class Render {
     /** {@code void setSSRNumSteps(int steps)} */
     public static void setSSRNumSteps(int steps) {
         try {
-            Shapes.V_I.H.invokeExact(F639, steps);
+            Shapes.V_I.H.invokeExact(F643, steps);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8356,7 +8402,7 @@ public final class Render {
     /** {@code int getSSRNumSteps()} */
     public static int getSSRNumSteps() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F640);
+            return (int) Shapes.I_.H.invokeExact(F644);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8365,7 +8411,7 @@ public final class Render {
     /** {@code void setSSRNonLinearStepSize(float size)} */
     public static void setSSRNonLinearStepSize(float size) {
         try {
-            Shapes.V_F.H.invokeExact(F641, size);
+            Shapes.V_F.H.invokeExact(F645, size);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8374,7 +8420,7 @@ public final class Render {
     /** {@code float getSSRNonLinearStepSize()} */
     public static float getSSRNonLinearStepSize() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F642);
+            return (float) Shapes.F_.H.invokeExact(F646);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8383,7 +8429,7 @@ public final class Render {
     /** {@code void setSSRPerspectiveCompensation(float compensation)} */
     public static void setSSRPerspectiveCompensation(float compensation) {
         try {
-            Shapes.V_F.H.invokeExact(F643, compensation);
+            Shapes.V_F.H.invokeExact(F647, compensation);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8392,7 +8438,7 @@ public final class Render {
     /** {@code float getSSRPerspectiveCompensation()} */
     public static float getSSRPerspectiveCompensation() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F644);
+            return (float) Shapes.F_.H.invokeExact(F648);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8401,7 +8447,7 @@ public final class Render {
     /** {@code void setSSRStepSize(float size)} */
     public static void setSSRStepSize(float size) {
         try {
-            Shapes.V_F.H.invokeExact(F645, size);
+            Shapes.V_F.H.invokeExact(F649, size);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8410,7 +8456,7 @@ public final class Render {
     /** {@code float getSSRStepSize()} */
     public static float getSSRStepSize() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F646);
+            return (float) Shapes.F_.H.invokeExact(F650);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8419,7 +8465,7 @@ public final class Render {
     /** {@code void setSSRVisibilityRoughnessMin(float val)} */
     public static void setSSRVisibilityRoughnessMin(float val) {
         try {
-            Shapes.V_F.H.invokeExact(F647, val);
+            Shapes.V_F.H.invokeExact(F651, val);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8428,7 +8474,7 @@ public final class Render {
     /** {@code float getSSRVisibilityRoughnessMin()} */
     public static float getSSRVisibilityRoughnessMin() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F648);
+            return (float) Shapes.F_.H.invokeExact(F652);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8437,7 +8483,7 @@ public final class Render {
     /** {@code void setSSRVisibilityRoughnessMax(float val)} */
     public static void setSSRVisibilityRoughnessMax(float val) {
         try {
-            Shapes.V_F.H.invokeExact(F649, val);
+            Shapes.V_F.H.invokeExact(F653, val);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8446,7 +8492,7 @@ public final class Render {
     /** {@code float getSSRVisibilityRoughnessMax()} */
     public static float getSSRVisibilityRoughnessMax() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F650);
+            return (float) Shapes.F_.H.invokeExact(F654);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8455,7 +8501,7 @@ public final class Render {
     /** {@code void setSSRRoughnessMipOffset(float offset)} */
     public static void setSSRRoughnessMipOffset(float offset) {
         try {
-            Shapes.V_F.H.invokeExact(F651, offset);
+            Shapes.V_F.H.invokeExact(F655, offset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8464,7 +8510,7 @@ public final class Render {
     /** {@code float getSSRRoughnessMipOffset()} */
     public static float getSSRRoughnessMipOffset() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F652);
+            return (float) Shapes.F_.H.invokeExact(F656);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8473,7 +8519,7 @@ public final class Render {
     /** {@code void setSSRThreshold(float threshold)} */
     public static void setSSRThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F653, threshold);
+            Shapes.V_F.H.invokeExact(F657, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8482,7 +8528,7 @@ public final class Render {
     /** {@code float getSSRThreshold()} */
     public static float getSSRThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F654);
+            return (float) Shapes.F_.H.invokeExact(F658);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8491,7 +8537,7 @@ public final class Render {
     /** {@code void setSSRThresholdOcclusion(float occlusion)} */
     public static void setSSRThresholdOcclusion(float occlusion) {
         try {
-            Shapes.V_F.H.invokeExact(F655, occlusion);
+            Shapes.V_F.H.invokeExact(F659, occlusion);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8500,7 +8546,7 @@ public final class Render {
     /** {@code float getSSRThresholdOcclusion()} */
     public static float getSSRThresholdOcclusion() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F656);
+            return (float) Shapes.F_.H.invokeExact(F660);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8509,7 +8555,7 @@ public final class Render {
     /** {@code void setSSRNormalBias(float bias)} */
     public static void setSSRNormalBias(float bias) {
         try {
-            Shapes.V_F.H.invokeExact(F657, bias);
+            Shapes.V_F.H.invokeExact(F661, bias);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8518,7 +8564,7 @@ public final class Render {
     /** {@code float getSSRNormalBias()} */
     public static float getSSRNormalBias() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F658);
+            return (float) Shapes.F_.H.invokeExact(F662);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8527,7 +8573,7 @@ public final class Render {
     /** {@code void setSSRViewBias(float bias)} */
     public static void setSSRViewBias(float bias) {
         try {
-            Shapes.V_F.H.invokeExact(F659, bias);
+            Shapes.V_F.H.invokeExact(F663, bias);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8536,7 +8582,7 @@ public final class Render {
     /** {@code float getSSRViewBias()} */
     public static float getSSRViewBias() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F660);
+            return (float) Shapes.F_.H.invokeExact(F664);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8545,7 +8591,7 @@ public final class Render {
     /** {@code void setSSRTonemappingGamma(float gamma)} */
     public static void setSSRTonemappingGamma(float gamma) {
         try {
-            Shapes.V_F.H.invokeExact(F661, gamma);
+            Shapes.V_F.H.invokeExact(F665, gamma);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8554,7 +8600,7 @@ public final class Render {
     /** {@code float getSSRTonemappingGamma()} */
     public static float getSSRTonemappingGamma() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F662);
+            return (float) Shapes.F_.H.invokeExact(F666);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8563,7 +8609,7 @@ public final class Render {
     /** {@code void setIndirectDiffuseTemporalFilteringEnabled(bool enabled)} */
     public static void setIndirectDiffuseTemporalFilteringEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F663, enabled);
+            Shapes.V_Z.H.invokeExact(F667, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8572,7 +8618,7 @@ public final class Render {
     /** {@code bool isIndirectDiffuseTemporalFilteringEnabled()} */
     public static boolean isIndirectDiffuseTemporalFilteringEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F664);
+            return (boolean) Shapes.Z_.H.invokeExact(F668);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8581,7 +8627,7 @@ public final class Render {
     /** {@code void setIndirectDiffuseTemporalFilteringFrameCount(float count)} */
     public static void setIndirectDiffuseTemporalFilteringFrameCount(float count) {
         try {
-            Shapes.V_F.H.invokeExact(F665, count);
+            Shapes.V_F.H.invokeExact(F669, count);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8590,7 +8636,7 @@ public final class Render {
     /** {@code float getIndirectDiffuseTemporalFilteringFrameCount()} */
     public static float getIndirectDiffuseTemporalFilteringFrameCount() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F666);
+            return (float) Shapes.F_.H.invokeExact(F670);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8599,7 +8645,7 @@ public final class Render {
     /** {@code void setIndirectDiffuseTemporalFilteringFrameCountMin(float val)} */
     public static void setIndirectDiffuseTemporalFilteringFrameCountMin(float val) {
         try {
-            Shapes.V_F.H.invokeExact(F667, val);
+            Shapes.V_F.H.invokeExact(F671, val);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8608,7 +8654,7 @@ public final class Render {
     /** {@code float getIndirectDiffuseTemporalFilteringFrameCountMin()} */
     public static float getIndirectDiffuseTemporalFilteringFrameCountMin() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F668);
+            return (float) Shapes.F_.H.invokeExact(F672);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8617,7 +8663,7 @@ public final class Render {
     /** {@code void setIndirectDiffuseTemporalFilteringColorClampingIntensity(float intensity)} */
     public static void setIndirectDiffuseTemporalFilteringColorClampingIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F669, intensity);
+            Shapes.V_F.H.invokeExact(F673, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8626,7 +8672,7 @@ public final class Render {
     /** {@code float getIndirectDiffuseTemporalFilteringColorClampingIntensity()} */
     public static float getIndirectDiffuseTemporalFilteringColorClampingIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F670);
+            return (float) Shapes.F_.H.invokeExact(F674);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8635,7 +8681,7 @@ public final class Render {
     /** {@code void setIndirectDiffuseTemporalFilteringColorClampingIntensityAO(float indirectdiffusetemporalfilteringcolorclampingintensityao)} */
     public static void setIndirectDiffuseTemporalFilteringColorClampingIntensityAO(float indirectdiffusetemporalfilteringcolorclampingintensityao) {
         try {
-            Shapes.V_F.H.invokeExact(F671, indirectdiffusetemporalfilteringcolorclampingintensityao);
+            Shapes.V_F.H.invokeExact(F675, indirectdiffusetemporalfilteringcolorclampingintensityao);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8644,7 +8690,7 @@ public final class Render {
     /** {@code float getIndirectDiffuseTemporalFilteringColorClampingIntensityAO()} */
     public static float getIndirectDiffuseTemporalFilteringColorClampingIntensityAO() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F672);
+            return (float) Shapes.F_.H.invokeExact(F676);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8653,7 +8699,7 @@ public final class Render {
     /** {@code void setIndirectDiffuseTemporalFilteringColorClampingVelocityThreshold(float threshold)} */
     public static void setIndirectDiffuseTemporalFilteringColorClampingVelocityThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F673, threshold);
+            Shapes.V_F.H.invokeExact(F677, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8662,7 +8708,7 @@ public final class Render {
     /** {@code float getIndirectDiffuseTemporalFilteringColorClampingVelocityThreshold()} */
     public static float getIndirectDiffuseTemporalFilteringColorClampingVelocityThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F674);
+            return (float) Shapes.F_.H.invokeExact(F678);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8671,7 +8717,7 @@ public final class Render {
     /** {@code void setIndirectDiffuseTemporalFilteringFramesClampingVelocityThreshold(float threshold)} */
     public static void setIndirectDiffuseTemporalFilteringFramesClampingVelocityThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F675, threshold);
+            Shapes.V_F.H.invokeExact(F679, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8680,7 +8726,7 @@ public final class Render {
     /** {@code float getIndirectDiffuseTemporalFilteringFramesClampingVelocityThreshold()} */
     public static float getIndirectDiffuseTemporalFilteringFramesClampingVelocityThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F676);
+            return (float) Shapes.F_.H.invokeExact(F680);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8689,7 +8735,7 @@ public final class Render {
     /** {@code void setIndirectDiffuseDenoiseEnabled(bool enabled)} */
     public static void setIndirectDiffuseDenoiseEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F677, enabled);
+            Shapes.V_Z.H.invokeExact(F681, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8698,7 +8744,7 @@ public final class Render {
     /** {@code bool isIndirectDiffuseDenoiseEnabled()} */
     public static boolean isIndirectDiffuseDenoiseEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F678);
+            return (boolean) Shapes.Z_.H.invokeExact(F682);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8707,7 +8753,7 @@ public final class Render {
     /** {@code void setIndirectDiffuseDenoiseMaskEnabled(bool enabled)} */
     public static void setIndirectDiffuseDenoiseMaskEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F679, enabled);
+            Shapes.V_Z.H.invokeExact(F683, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8716,7 +8762,7 @@ public final class Render {
     /** {@code bool isIndirectDiffuseDenoiseMaskEnabled()} */
     public static boolean isIndirectDiffuseDenoiseMaskEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F680);
+            return (boolean) Shapes.Z_.H.invokeExact(F684);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8725,7 +8771,7 @@ public final class Render {
     /** {@code void setIndirectDiffuseDenoiseThreshold(float threshold)} */
     public static void setIndirectDiffuseDenoiseThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F681, threshold);
+            Shapes.V_F.H.invokeExact(F685, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8734,7 +8780,7 @@ public final class Render {
     /** {@code float getIndirectDiffuseDenoiseThreshold()} */
     public static float getIndirectDiffuseDenoiseThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F682);
+            return (float) Shapes.F_.H.invokeExact(F686);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8743,7 +8789,7 @@ public final class Render {
     /** {@code void setIndirectDiffuseDenoiseThresholdAO(float indirectdiffusedenoisethresholdao)} */
     public static void setIndirectDiffuseDenoiseThresholdAO(float indirectdiffusedenoisethresholdao) {
         try {
-            Shapes.V_F.H.invokeExact(F683, indirectdiffusedenoisethresholdao);
+            Shapes.V_F.H.invokeExact(F687, indirectdiffusedenoisethresholdao);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8752,7 +8798,7 @@ public final class Render {
     /** {@code float getIndirectDiffuseDenoiseThresholdAO()} */
     public static float getIndirectDiffuseDenoiseThresholdAO() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F684);
+            return (float) Shapes.F_.H.invokeExact(F688);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8761,7 +8807,7 @@ public final class Render {
     /** {@code void setIndirectSpecularTemporalFilteringEnabled(bool enabled)} */
     public static void setIndirectSpecularTemporalFilteringEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F685, enabled);
+            Shapes.V_Z.H.invokeExact(F689, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8770,7 +8816,7 @@ public final class Render {
     /** {@code bool isIndirectSpecularTemporalFilteringEnabled()} */
     public static boolean isIndirectSpecularTemporalFilteringEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F686);
+            return (boolean) Shapes.Z_.H.invokeExact(F690);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8779,7 +8825,7 @@ public final class Render {
     /** {@code void setIndirectSpecularTemporalFilteringFrameCount(float count)} */
     public static void setIndirectSpecularTemporalFilteringFrameCount(float count) {
         try {
-            Shapes.V_F.H.invokeExact(F687, count);
+            Shapes.V_F.H.invokeExact(F691, count);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8788,7 +8834,7 @@ public final class Render {
     /** {@code float getIndirectSpecularTemporalFilteringFrameCount()} */
     public static float getIndirectSpecularTemporalFilteringFrameCount() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F688);
+            return (float) Shapes.F_.H.invokeExact(F692);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8797,7 +8843,7 @@ public final class Render {
     /** {@code void setIndirectSpecularTemporalFilteringFrameCountMin(float val)} */
     public static void setIndirectSpecularTemporalFilteringFrameCountMin(float val) {
         try {
-            Shapes.V_F.H.invokeExact(F689, val);
+            Shapes.V_F.H.invokeExact(F693, val);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8806,7 +8852,7 @@ public final class Render {
     /** {@code float getIndirectSpecularTemporalFilteringFrameCountMin()} */
     public static float getIndirectSpecularTemporalFilteringFrameCountMin() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F690);
+            return (float) Shapes.F_.H.invokeExact(F694);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8815,7 +8861,7 @@ public final class Render {
     /** {@code void setIndirectSpecularTemporalFilteringColorClampingIntensity(float intensity)} */
     public static void setIndirectSpecularTemporalFilteringColorClampingIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F691, intensity);
+            Shapes.V_F.H.invokeExact(F695, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8824,7 +8870,7 @@ public final class Render {
     /** {@code float getIndirectSpecularTemporalFilteringColorClampingIntensity()} */
     public static float getIndirectSpecularTemporalFilteringColorClampingIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F692);
+            return (float) Shapes.F_.H.invokeExact(F696);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8833,7 +8879,7 @@ public final class Render {
     /** {@code void setIndirectSpecularTemporalFilteringColorClampingIntensityAO(float indirectspeculartemporalfilteringcolorclampingintensityao)} */
     public static void setIndirectSpecularTemporalFilteringColorClampingIntensityAO(float indirectspeculartemporalfilteringcolorclampingintensityao) {
         try {
-            Shapes.V_F.H.invokeExact(F693, indirectspeculartemporalfilteringcolorclampingintensityao);
+            Shapes.V_F.H.invokeExact(F697, indirectspeculartemporalfilteringcolorclampingintensityao);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8842,7 +8888,7 @@ public final class Render {
     /** {@code float getIndirectSpecularTemporalFilteringColorClampingIntensityAO()} */
     public static float getIndirectSpecularTemporalFilteringColorClampingIntensityAO() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F694);
+            return (float) Shapes.F_.H.invokeExact(F698);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8851,7 +8897,7 @@ public final class Render {
     /** {@code void setIndirectSpecularTemporalFilteringColorClampingVelocityThreshold(float threshold)} */
     public static void setIndirectSpecularTemporalFilteringColorClampingVelocityThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F695, threshold);
+            Shapes.V_F.H.invokeExact(F699, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8860,7 +8906,7 @@ public final class Render {
     /** {@code float getIndirectSpecularTemporalFilteringColorClampingVelocityThreshold()} */
     public static float getIndirectSpecularTemporalFilteringColorClampingVelocityThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F696);
+            return (float) Shapes.F_.H.invokeExact(F700);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8869,7 +8915,7 @@ public final class Render {
     /** {@code void setIndirectSpecularTemporalFilteringFramesClampingVelocityThreshold(float threshold)} */
     public static void setIndirectSpecularTemporalFilteringFramesClampingVelocityThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F697, threshold);
+            Shapes.V_F.H.invokeExact(F701, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8878,7 +8924,7 @@ public final class Render {
     /** {@code float getIndirectSpecularTemporalFilteringFramesClampingVelocityThreshold()} */
     public static float getIndirectSpecularTemporalFilteringFramesClampingVelocityThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F698);
+            return (float) Shapes.F_.H.invokeExact(F702);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8887,7 +8933,7 @@ public final class Render {
     /** {@code void setIndirectSpecularTemporalFilteringAngleDependence(bool dependence)} */
     public static void setIndirectSpecularTemporalFilteringAngleDependence(boolean dependence) {
         try {
-            Shapes.V_Z.H.invokeExact(F699, dependence);
+            Shapes.V_Z.H.invokeExact(F703, dependence);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8896,7 +8942,7 @@ public final class Render {
     /** {@code bool isIndirectSpecularTemporalFilteringAngleDependence()} */
     public static boolean isIndirectSpecularTemporalFilteringAngleDependence() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F700);
+            return (boolean) Shapes.Z_.H.invokeExact(F704);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8905,7 +8951,7 @@ public final class Render {
     /** {@code void setIndirectSpecularTemporalFilteringColorClampingGrazing(float grazing)} */
     public static void setIndirectSpecularTemporalFilteringColorClampingGrazing(float grazing) {
         try {
-            Shapes.V_F.H.invokeExact(F701, grazing);
+            Shapes.V_F.H.invokeExact(F705, grazing);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8914,7 +8960,7 @@ public final class Render {
     /** {@code float getIndirectSpecularTemporalFilteringColorClampingGrazing()} */
     public static float getIndirectSpecularTemporalFilteringColorClampingGrazing() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F702);
+            return (float) Shapes.F_.H.invokeExact(F706);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8923,7 +8969,7 @@ public final class Render {
     /** {@code void setIndirectSpecularTemporalFilteringFrameCountGrazing(float grazing)} */
     public static void setIndirectSpecularTemporalFilteringFrameCountGrazing(float grazing) {
         try {
-            Shapes.V_F.H.invokeExact(F703, grazing);
+            Shapes.V_F.H.invokeExact(F707, grazing);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8932,7 +8978,7 @@ public final class Render {
     /** {@code float getIndirectSpecularTemporalFilteringFrameCountGrazing()} */
     public static float getIndirectSpecularTemporalFilteringFrameCountGrazing() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F704);
+            return (float) Shapes.F_.H.invokeExact(F708);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8941,7 +8987,7 @@ public final class Render {
     /** {@code void setIndirectSpecularDenoiseEnabled(bool enabled)} */
     public static void setIndirectSpecularDenoiseEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F705, enabled);
+            Shapes.V_Z.H.invokeExact(F709, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8950,7 +8996,7 @@ public final class Render {
     /** {@code bool isIndirectSpecularDenoiseEnabled()} */
     public static boolean isIndirectSpecularDenoiseEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F706);
+            return (boolean) Shapes.Z_.H.invokeExact(F710);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8959,7 +9005,7 @@ public final class Render {
     /** {@code void setIndirectSpecularDenoiseMaskEnabled(bool enabled)} */
     public static void setIndirectSpecularDenoiseMaskEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F707, enabled);
+            Shapes.V_Z.H.invokeExact(F711, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8968,7 +9014,7 @@ public final class Render {
     /** {@code bool isIndirectSpecularDenoiseMaskEnabled()} */
     public static boolean isIndirectSpecularDenoiseMaskEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F708);
+            return (boolean) Shapes.Z_.H.invokeExact(F712);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8977,7 +9023,7 @@ public final class Render {
     /** {@code void setIndirectSpecularDenoiseThreshold(float threshold)} */
     public static void setIndirectSpecularDenoiseThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F709, threshold);
+            Shapes.V_F.H.invokeExact(F713, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8986,7 +9032,7 @@ public final class Render {
     /** {@code float getIndirectSpecularDenoiseThreshold()} */
     public static float getIndirectSpecularDenoiseThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F710);
+            return (float) Shapes.F_.H.invokeExact(F714);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -8995,7 +9041,7 @@ public final class Render {
     /** {@code void setIndirectSpecularDenoiseThresholdAO(float indirectspeculardenoisethresholdao)} */
     public static void setIndirectSpecularDenoiseThresholdAO(float indirectspeculardenoisethresholdao) {
         try {
-            Shapes.V_F.H.invokeExact(F711, indirectspeculardenoisethresholdao);
+            Shapes.V_F.H.invokeExact(F715, indirectspeculardenoisethresholdao);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9004,7 +9050,7 @@ public final class Render {
     /** {@code float getIndirectSpecularDenoiseThresholdAO()} */
     public static float getIndirectSpecularDenoiseThresholdAO() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F712);
+            return (float) Shapes.F_.H.invokeExact(F716);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9013,7 +9059,7 @@ public final class Render {
     /** {@code void setDenoisePreset(int preset)} */
     public static void setDenoisePreset(int preset) {
         try {
-            Shapes.V_I.H.invokeExact(F713, preset);
+            Shapes.V_I.H.invokeExact(F717, preset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9022,7 +9068,7 @@ public final class Render {
     /** {@code int getDenoisePreset()} */
     public static int getDenoisePreset() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F714);
+            return (int) Shapes.I_.H.invokeExact(F718);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9031,7 +9077,7 @@ public final class Render {
     /** {@code int getDenoisePresetNumNames()} */
     public static int getDenoisePresetNumNames() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F715);
+            return (int) Shapes.I_.H.invokeExact(F719);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9040,7 +9086,7 @@ public final class Render {
     /** {@code const char * getDenoisePresetName(int num)} */
     public static String getDenoisePresetName(int num) {
         try {
-            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F716, num));
+            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F720, num));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9049,7 +9095,7 @@ public final class Render {
     /** {@code void setDenoiseInterleaved(bool interleaved)} */
     public static void setDenoiseInterleaved(boolean interleaved) {
         try {
-            Shapes.V_Z.H.invokeExact(F717, interleaved);
+            Shapes.V_Z.H.invokeExact(F721, interleaved);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9058,7 +9104,7 @@ public final class Render {
     /** {@code bool isDenoiseInterleaved()} */
     public static boolean isDenoiseInterleaved() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F718);
+            return (boolean) Shapes.Z_.H.invokeExact(F722);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9067,7 +9113,7 @@ public final class Render {
     /** {@code void setDenoiseRadius(int radius)} */
     public static void setDenoiseRadius(int radius) {
         try {
-            Shapes.V_I.H.invokeExact(F719, radius);
+            Shapes.V_I.H.invokeExact(F723, radius);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9076,7 +9122,7 @@ public final class Render {
     /** {@code int getDenoiseRadius()} */
     public static int getDenoiseRadius() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F720);
+            return (int) Shapes.I_.H.invokeExact(F724);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9085,7 +9131,7 @@ public final class Render {
     /** {@code void setDenoiseNumBlurIterations(int iterations)} */
     public static void setDenoiseNumBlurIterations(int iterations) {
         try {
-            Shapes.V_I.H.invokeExact(F721, iterations);
+            Shapes.V_I.H.invokeExact(F725, iterations);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9094,7 +9140,7 @@ public final class Render {
     /** {@code int getDenoiseNumBlurIterations()} */
     public static int getDenoiseNumBlurIterations() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F722);
+            return (int) Shapes.I_.H.invokeExact(F726);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9103,7 +9149,7 @@ public final class Render {
     /** {@code void setDenoiseInformationLostDepthThreshold(float threshold)} */
     public static void setDenoiseInformationLostDepthThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F723, threshold);
+            Shapes.V_F.H.invokeExact(F727, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9112,7 +9158,7 @@ public final class Render {
     /** {@code float getDenoiseInformationLostDepthThreshold()} */
     public static float getDenoiseInformationLostDepthThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F724);
+            return (float) Shapes.F_.H.invokeExact(F728);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9121,7 +9167,7 @@ public final class Render {
     /** {@code void setDenoiseWrongVelocityFixByDepthEnabled(bool enabled)} */
     public static void setDenoiseWrongVelocityFixByDepthEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F725, enabled);
+            Shapes.V_Z.H.invokeExact(F729, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9130,7 +9176,7 @@ public final class Render {
     /** {@code bool isDenoiseWrongVelocityFixByDepthEnabled()} */
     public static boolean isDenoiseWrongVelocityFixByDepthEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F726);
+            return (boolean) Shapes.Z_.H.invokeExact(F730);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9139,7 +9185,7 @@ public final class Render {
     /** {@code void setDenoiseWrongVelocityFixByDepthThreshold(float threshold)} */
     public static void setDenoiseWrongVelocityFixByDepthThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F727, threshold);
+            Shapes.V_F.H.invokeExact(F731, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9148,7 +9194,43 @@ public final class Render {
     /** {@code float getDenoiseWrongVelocityFixByDepthThreshold()} */
     public static float getDenoiseWrongVelocityFixByDepthThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F728);
+            return (float) Shapes.F_.H.invokeExact(F732);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        }
+    }
+
+    /** {@code void setDenoiseAntialiasingFixByEdgeDetectionEnabled(bool enabled)} */
+    public static void setDenoiseAntialiasingFixByEdgeDetectionEnabled(boolean enabled) {
+        try {
+            Shapes.V_Z.H.invokeExact(F733, enabled);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        }
+    }
+
+    /** {@code bool isDenoiseAntialiasingFixByEdgeDetectionEnabled()} */
+    public static boolean isDenoiseAntialiasingFixByEdgeDetectionEnabled() {
+        try {
+            return (boolean) Shapes.Z_.H.invokeExact(F734);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        }
+    }
+
+    /** {@code void setDenoiseAntialiasingFixByEdgeDetectionThreshold(float threshold)} */
+    public static void setDenoiseAntialiasingFixByEdgeDetectionThreshold(float threshold) {
+        try {
+            Shapes.V_F.H.invokeExact(F735, threshold);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        }
+    }
+
+    /** {@code float getDenoiseAntialiasingFixByEdgeDetectionThreshold()} */
+    public static float getDenoiseAntialiasingFixByEdgeDetectionThreshold() {
+        try {
+            return (float) Shapes.F_.H.invokeExact(F736);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9157,7 +9239,7 @@ public final class Render {
     /** {@code void setDenoiseAOMaskRadius(float radius)} */
     public static void setDenoiseAOMaskRadius(float radius) {
         try {
-            Shapes.V_F.H.invokeExact(F729, radius);
+            Shapes.V_F.H.invokeExact(F737, radius);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9166,7 +9248,7 @@ public final class Render {
     /** {@code float getDenoiseAOMaskRadius()} */
     public static float getDenoiseAOMaskRadius() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F730);
+            return (float) Shapes.F_.H.invokeExact(F738);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9175,7 +9257,7 @@ public final class Render {
     /** {@code void setDenoiseColorClampingBlurResolution(int resolution)} */
     public static void setDenoiseColorClampingBlurResolution(int resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F731, resolution);
+            Shapes.V_I.H.invokeExact(F739, resolution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9184,7 +9266,7 @@ public final class Render {
     /** {@code int getDenoiseColorClampingBlurResolution()} */
     public static int getDenoiseColorClampingBlurResolution() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F732);
+            return (int) Shapes.I_.H.invokeExact(F740);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9193,7 +9275,7 @@ public final class Render {
     /** {@code void setDenoiseColorClampingBlurRadius(float radius)} */
     public static void setDenoiseColorClampingBlurRadius(float radius) {
         try {
-            Shapes.V_F.H.invokeExact(F733, radius);
+            Shapes.V_F.H.invokeExact(F741, radius);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9202,7 +9284,7 @@ public final class Render {
     /** {@code float getDenoiseColorClampingBlurRadius()} */
     public static float getDenoiseColorClampingBlurRadius() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F734);
+            return (float) Shapes.F_.H.invokeExact(F742);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9211,7 +9293,7 @@ public final class Render {
     /** {@code void setDenoiseColorClampingBlurIntensity(float intensity)} */
     public static void setDenoiseColorClampingBlurIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F735, intensity);
+            Shapes.V_F.H.invokeExact(F743, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9220,7 +9302,7 @@ public final class Render {
     /** {@code float getDenoiseColorClampingBlurIntensity()} */
     public static float getDenoiseColorClampingBlurIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F736);
+            return (float) Shapes.F_.H.invokeExact(F744);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9229,7 +9311,7 @@ public final class Render {
     /** {@code void setDenoiseColorClampingBlurIntensityAO(float denoisecolorclampingblurintensityao)} */
     public static void setDenoiseColorClampingBlurIntensityAO(float denoisecolorclampingblurintensityao) {
         try {
-            Shapes.V_F.H.invokeExact(F737, denoisecolorclampingblurintensityao);
+            Shapes.V_F.H.invokeExact(F745, denoisecolorclampingblurintensityao);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9238,7 +9320,7 @@ public final class Render {
     /** {@code float getDenoiseColorClampingBlurIntensityAO()} */
     public static float getDenoiseColorClampingBlurIntensityAO() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F738);
+            return (float) Shapes.F_.H.invokeExact(F746);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9247,7 +9329,7 @@ public final class Render {
     /** {@code void setDenoiseInformationLostFixFlicker(float flicker)} */
     public static void setDenoiseInformationLostFixFlicker(float flicker) {
         try {
-            Shapes.V_F.H.invokeExact(F739, flicker);
+            Shapes.V_F.H.invokeExact(F747, flicker);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9256,7 +9338,7 @@ public final class Render {
     /** {@code float getDenoiseInformationLostFixFlicker()} */
     public static float getDenoiseInformationLostFixFlicker() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F740);
+            return (float) Shapes.F_.H.invokeExact(F748);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9265,7 +9347,7 @@ public final class Render {
     /** {@code void setDenoiseHotPixelsFixIntensity(float intensity)} */
     public static void setDenoiseHotPixelsFixIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F741, intensity);
+            Shapes.V_F.H.invokeExact(F749, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9274,7 +9356,7 @@ public final class Render {
     /** {@code float getDenoiseHotPixelsFixIntensity()} */
     public static float getDenoiseHotPixelsFixIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F742);
+            return (float) Shapes.F_.H.invokeExact(F750);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9283,7 +9365,7 @@ public final class Render {
     /** {@code void setDenoiseDenoiseMaskFrameCount(float count)} */
     public static void setDenoiseDenoiseMaskFrameCount(float count) {
         try {
-            Shapes.V_F.H.invokeExact(F743, count);
+            Shapes.V_F.H.invokeExact(F751, count);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9292,7 +9374,7 @@ public final class Render {
     /** {@code float getDenoiseDenoiseMaskFrameCount()} */
     public static float getDenoiseDenoiseMaskFrameCount() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F744);
+            return (float) Shapes.F_.H.invokeExact(F752);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9301,7 +9383,7 @@ public final class Render {
     /** {@code void setDenoiseDenoiseMaskVelocityThreshold(float threshold)} */
     public static void setDenoiseDenoiseMaskVelocityThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F745, threshold);
+            Shapes.V_F.H.invokeExact(F753, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9310,7 +9392,7 @@ public final class Render {
     /** {@code float getDenoiseDenoiseMaskVelocityThreshold()} */
     public static float getDenoiseDenoiseMaskVelocityThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F746);
+            return (float) Shapes.F_.H.invokeExact(F754);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9319,7 +9401,7 @@ public final class Render {
     /** {@code void setDenoiseDenoiseMaskInformationLostBoost(float boost)} */
     public static void setDenoiseDenoiseMaskInformationLostBoost(float boost) {
         try {
-            Shapes.V_F.H.invokeExact(F747, boost);
+            Shapes.V_F.H.invokeExact(F755, boost);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9328,7 +9410,7 @@ public final class Render {
     /** {@code float getDenoiseDenoiseMaskInformationLostBoost()} */
     public static float getDenoiseDenoiseMaskInformationLostBoost() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F748);
+            return (float) Shapes.F_.H.invokeExact(F756);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9337,7 +9419,7 @@ public final class Render {
     /** {@code void setDenoiseDenoiseMaskBias(float bias)} */
     public static void setDenoiseDenoiseMaskBias(float bias) {
         try {
-            Shapes.V_F.H.invokeExact(F749, bias);
+            Shapes.V_F.H.invokeExact(F757, bias);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9346,7 +9428,7 @@ public final class Render {
     /** {@code float getDenoiseDenoiseMaskBias()} */
     public static float getDenoiseDenoiseMaskBias() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F750);
+            return (float) Shapes.F_.H.invokeExact(F758);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9355,7 +9437,7 @@ public final class Render {
     /** {@code void setDenoiseDenoiseMaskDenoiseThreshold(float threshold)} */
     public static void setDenoiseDenoiseMaskDenoiseThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F751, threshold);
+            Shapes.V_F.H.invokeExact(F759, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9364,7 +9446,7 @@ public final class Render {
     /** {@code float getDenoiseDenoiseMaskDenoiseThreshold()} */
     public static float getDenoiseDenoiseMaskDenoiseThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F752);
+            return (float) Shapes.F_.H.invokeExact(F760);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9373,7 +9455,7 @@ public final class Render {
     /** {@code void setSSSSS(bool sssss)} */
     public static void setSSSSS(boolean sssss) {
         try {
-            Shapes.V_Z.H.invokeExact(F753, sssss);
+            Shapes.V_Z.H.invokeExact(F761, sssss);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9382,7 +9464,7 @@ public final class Render {
     /** {@code bool isSSSSS()} */
     public static boolean isSSSSS() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F754);
+            return (boolean) Shapes.Z_.H.invokeExact(F762);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9391,7 +9473,7 @@ public final class Render {
     /** {@code void setSSSSSPreset(int preset)} */
     public static void setSSSSSPreset(int preset) {
         try {
-            Shapes.V_I.H.invokeExact(F755, preset);
+            Shapes.V_I.H.invokeExact(F763, preset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9400,7 +9482,7 @@ public final class Render {
     /** {@code int getSSSSSPreset()} */
     public static int getSSSSSPreset() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F756);
+            return (int) Shapes.I_.H.invokeExact(F764);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9409,7 +9491,7 @@ public final class Render {
     /** {@code int getSSSSSPresetNumNames()} */
     public static int getSSSSSPresetNumNames() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F757);
+            return (int) Shapes.I_.H.invokeExact(F765);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9418,7 +9500,7 @@ public final class Render {
     /** {@code const char * getSSSSSPresetName(int num)} */
     public static String getSSSSSPresetName(int num) {
         try {
-            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F758, num));
+            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F766, num));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9427,7 +9509,7 @@ public final class Render {
     /** {@code void setSSSSSQuality(int quality)} */
     public static void setSSSSSQuality(int quality) {
         try {
-            Shapes.V_I.H.invokeExact(F759, quality);
+            Shapes.V_I.H.invokeExact(F767, quality);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9436,7 +9518,7 @@ public final class Render {
     /** {@code int getSSSSSQuality()} */
     public static int getSSSSSQuality() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F760);
+            return (int) Shapes.I_.H.invokeExact(F768);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9445,7 +9527,7 @@ public final class Render {
     /** {@code void setSSSSSResolution(int resolution)} */
     public static void setSSSSSResolution(int resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F761, resolution);
+            Shapes.V_I.H.invokeExact(F769, resolution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9454,7 +9536,7 @@ public final class Render {
     /** {@code int getSSSSSResolution()} */
     public static int getSSSSSResolution() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F762);
+            return (int) Shapes.I_.H.invokeExact(F770);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9463,7 +9545,7 @@ public final class Render {
     /** {@code void setSSSSSRadius(float radius)} */
     public static void setSSSSSRadius(float radius) {
         try {
-            Shapes.V_F.H.invokeExact(F763, radius);
+            Shapes.V_F.H.invokeExact(F771, radius);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9472,7 +9554,7 @@ public final class Render {
     /** {@code float getSSSSSRadius()} */
     public static float getSSSSSRadius() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F764);
+            return (float) Shapes.F_.H.invokeExact(F772);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9481,7 +9563,7 @@ public final class Render {
     /** {@code void setSSSSSColor(const Math::vec4 & color)} */
     public static void setSSSSSColor(Vec4f color) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F765, s.in(Vec4f.CODEC, color));
+            Shapes.V_A.H.invokeExact(F773, s.in(Vec4f.CODEC, color));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9490,7 +9572,7 @@ public final class Render {
     /** {@code Math::vec4 getSSSSSColor()} */
     public static Vec4f getSSSSSColor() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F766, (SegmentAllocator) s), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F774, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9499,7 +9581,7 @@ public final class Render {
     /** {@code void setSSSSSDiffuse(bool diffuse)} */
     public static void setSSSSSDiffuse(boolean diffuse) {
         try {
-            Shapes.V_Z.H.invokeExact(F767, diffuse);
+            Shapes.V_Z.H.invokeExact(F775, diffuse);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9508,7 +9590,7 @@ public final class Render {
     /** {@code bool isSSSSSDiffuse()} */
     public static boolean isSSSSSDiffuse() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F768);
+            return (boolean) Shapes.Z_.H.invokeExact(F776);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9517,7 +9599,7 @@ public final class Render {
     /** {@code void setSSSSSAmbient(bool ambient)} */
     public static void setSSSSSAmbient(boolean ambient) {
         try {
-            Shapes.V_Z.H.invokeExact(F769, ambient);
+            Shapes.V_Z.H.invokeExact(F777, ambient);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9526,7 +9608,7 @@ public final class Render {
     /** {@code bool isSSSSSAmbient()} */
     public static boolean isSSSSSAmbient() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F770);
+            return (boolean) Shapes.Z_.H.invokeExact(F778);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9535,7 +9617,7 @@ public final class Render {
     /** {@code void setSSSSSMinThreshold(float threshold)} */
     public static void setSSSSSMinThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F771, threshold);
+            Shapes.V_F.H.invokeExact(F779, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9544,7 +9626,7 @@ public final class Render {
     /** {@code float getSSSSSMinThreshold()} */
     public static float getSSSSSMinThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F772);
+            return (float) Shapes.F_.H.invokeExact(F780);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9553,7 +9635,7 @@ public final class Render {
     /** {@code void setSSSSSMaxThreshold(float threshold)} */
     public static void setSSSSSMaxThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F773, threshold);
+            Shapes.V_F.H.invokeExact(F781, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9562,7 +9644,7 @@ public final class Render {
     /** {@code float getSSSSSMaxThreshold()} */
     public static float getSSSSSMaxThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F774);
+            return (float) Shapes.F_.H.invokeExact(F782);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9571,7 +9653,7 @@ public final class Render {
     /** {@code void setSSSSSNoiseStep(float step)} */
     public static void setSSSSSNoiseStep(float step) {
         try {
-            Shapes.V_F.H.invokeExact(F775, step);
+            Shapes.V_F.H.invokeExact(F783, step);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9580,7 +9662,7 @@ public final class Render {
     /** {@code float getSSSSSNoiseStep()} */
     public static float getSSSSSNoiseStep() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F776);
+            return (float) Shapes.F_.H.invokeExact(F784);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9589,7 +9671,7 @@ public final class Render {
     /** {@code void setSSSSSNoiseRay(float ray)} */
     public static void setSSSSSNoiseRay(float ray) {
         try {
-            Shapes.V_F.H.invokeExact(F777, ray);
+            Shapes.V_F.H.invokeExact(F785, ray);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9598,7 +9680,7 @@ public final class Render {
     /** {@code float getSSSSSNoiseRay()} */
     public static float getSSSSSNoiseRay() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F778);
+            return (float) Shapes.F_.H.invokeExact(F786);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9607,7 +9689,7 @@ public final class Render {
     /** {@code void setSSSSSInterleaved(bool interleaved)} */
     public static void setSSSSSInterleaved(boolean interleaved) {
         try {
-            Shapes.V_Z.H.invokeExact(F779, interleaved);
+            Shapes.V_Z.H.invokeExact(F787, interleaved);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9616,7 +9698,7 @@ public final class Render {
     /** {@code bool isSSSSSInterleaved()} */
     public static boolean isSSSSSInterleaved() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F780);
+            return (boolean) Shapes.Z_.H.invokeExact(F788);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9625,7 +9707,7 @@ public final class Render {
     /** {@code void setSSSSSInterleavedColorClamping(int clamping)} */
     public static void setSSSSSInterleavedColorClamping(int clamping) {
         try {
-            Shapes.V_I.H.invokeExact(F781, clamping);
+            Shapes.V_I.H.invokeExact(F789, clamping);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9634,7 +9716,7 @@ public final class Render {
     /** {@code int getSSSSSInterleavedColorClamping()} */
     public static int getSSSSSInterleavedColorClamping() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F782);
+            return (int) Shapes.I_.H.invokeExact(F790);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9643,7 +9725,7 @@ public final class Render {
     /** {@code void setSSSSSInterleavedSamples(int samples)} */
     public static void setSSSSSInterleavedSamples(int samples) {
         try {
-            Shapes.V_I.H.invokeExact(F783, samples);
+            Shapes.V_I.H.invokeExact(F791, samples);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9652,7 +9734,7 @@ public final class Render {
     /** {@code int getSSSSSInterleavedSamples()} */
     public static int getSSSSSInterleavedSamples() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F784);
+            return (int) Shapes.I_.H.invokeExact(F792);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9661,7 +9743,7 @@ public final class Render {
     /** {@code void setSSSSSTAA(bool ssssstaa)} */
     public static void setSSSSSTAA(boolean ssssstaa) {
         try {
-            Shapes.V_Z.H.invokeExact(F785, ssssstaa);
+            Shapes.V_Z.H.invokeExact(F793, ssssstaa);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9670,7 +9752,7 @@ public final class Render {
     /** {@code bool isSSSSSTAA()} */
     public static boolean isSSSSSTAA() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F786);
+            return (boolean) Shapes.Z_.H.invokeExact(F794);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9679,7 +9761,7 @@ public final class Render {
     /** {@code void setSSSSSTAAFixFlicker(bool flicker)} */
     public static void setSSSSSTAAFixFlicker(boolean flicker) {
         try {
-            Shapes.V_Z.H.invokeExact(F787, flicker);
+            Shapes.V_Z.H.invokeExact(F795, flicker);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9688,7 +9770,7 @@ public final class Render {
     /** {@code bool isSSSSSTAAFixFlicker()} */
     public static boolean isSSSSSTAAFixFlicker() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F788);
+            return (boolean) Shapes.Z_.H.invokeExact(F796);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9697,7 +9779,7 @@ public final class Render {
     /** {@code void setSSSSSTAAAntialiasingInMotion(bool motion)} */
     public static void setSSSSSTAAAntialiasingInMotion(boolean motion) {
         try {
-            Shapes.V_Z.H.invokeExact(F789, motion);
+            Shapes.V_Z.H.invokeExact(F797, motion);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9706,7 +9788,7 @@ public final class Render {
     /** {@code bool isSSSSSTAAAntialiasingInMotion()} */
     public static boolean isSSSSSTAAAntialiasingInMotion() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F790);
+            return (boolean) Shapes.Z_.H.invokeExact(F798);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9715,7 +9797,7 @@ public final class Render {
     /** {@code void setSSSSSTAAFramesByColor(bool color)} */
     public static void setSSSSSTAAFramesByColor(boolean color) {
         try {
-            Shapes.V_Z.H.invokeExact(F791, color);
+            Shapes.V_Z.H.invokeExact(F799, color);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9724,7 +9806,7 @@ public final class Render {
     /** {@code bool isSSSSSTAAFramesByColor()} */
     public static boolean isSSSSSTAAFramesByColor() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F792);
+            return (boolean) Shapes.Z_.H.invokeExact(F800);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9733,7 +9815,7 @@ public final class Render {
     /** {@code void setSSSSSTAAFramesByVelocity(bool velocity)} */
     public static void setSSSSSTAAFramesByVelocity(boolean velocity) {
         try {
-            Shapes.V_Z.H.invokeExact(F793, velocity);
+            Shapes.V_Z.H.invokeExact(F801, velocity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9742,7 +9824,7 @@ public final class Render {
     /** {@code bool isSSSSSTAAFramesByVelocity()} */
     public static boolean isSSSSSTAAFramesByVelocity() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F794);
+            return (boolean) Shapes.Z_.H.invokeExact(F802);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9751,7 +9833,7 @@ public final class Render {
     /** {@code void setSSSSSTAAPreserveDetails(float details)} */
     public static void setSSSSSTAAPreserveDetails(float details) {
         try {
-            Shapes.V_F.H.invokeExact(F795, details);
+            Shapes.V_F.H.invokeExact(F803, details);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9760,7 +9842,7 @@ public final class Render {
     /** {@code float getSSSSSTAAPreserveDetails()} */
     public static float getSSSSSTAAPreserveDetails() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F796);
+            return (float) Shapes.F_.H.invokeExact(F804);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9769,7 +9851,7 @@ public final class Render {
     /** {@code void setSSSSSTAAFrameCount(float count)} */
     public static void setSSSSSTAAFrameCount(float count) {
         try {
-            Shapes.V_F.H.invokeExact(F797, count);
+            Shapes.V_F.H.invokeExact(F805, count);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9778,7 +9860,7 @@ public final class Render {
     /** {@code float getSSSSSTAAFrameCount()} */
     public static float getSSSSSTAAFrameCount() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F798);
+            return (float) Shapes.F_.H.invokeExact(F806);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9787,7 +9869,7 @@ public final class Render {
     /** {@code void setSSSSSTAAFramesVelocityThreshold(float threshold)} */
     public static void setSSSSSTAAFramesVelocityThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F799, threshold);
+            Shapes.V_F.H.invokeExact(F807, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9796,7 +9878,7 @@ public final class Render {
     /** {@code float getSSSSSTAAFramesVelocityThreshold()} */
     public static float getSSSSSTAAFramesVelocityThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F800);
+            return (float) Shapes.F_.H.invokeExact(F808);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9805,7 +9887,7 @@ public final class Render {
     /** {@code void setSSSSSTAAPixelOffset(float offset)} */
     public static void setSSSSSTAAPixelOffset(float offset) {
         try {
-            Shapes.V_F.H.invokeExact(F801, offset);
+            Shapes.V_F.H.invokeExact(F809, offset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9814,7 +9896,7 @@ public final class Render {
     /** {@code float getSSSSSTAAPixelOffset()} */
     public static float getSSSSSTAAPixelOffset() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F802);
+            return (float) Shapes.F_.H.invokeExact(F810);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9823,7 +9905,7 @@ public final class Render {
     /** {@code void setSSSSSTAACatmullResampling(bool resampling)} */
     public static void setSSSSSTAACatmullResampling(boolean resampling) {
         try {
-            Shapes.V_Z.H.invokeExact(F803, resampling);
+            Shapes.V_Z.H.invokeExact(F811, resampling);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9832,7 +9914,7 @@ public final class Render {
     /** {@code bool isSSSSSTAACatmullResampling()} */
     public static boolean isSSSSSTAACatmullResampling() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F804);
+            return (boolean) Shapes.Z_.H.invokeExact(F812);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9841,7 +9923,7 @@ public final class Render {
     /** {@code void setSSSSSTAASamples(int samples)} */
     public static void setSSSSSTAASamples(int samples) {
         try {
-            Shapes.V_I.H.invokeExact(F805, samples);
+            Shapes.V_I.H.invokeExact(F813, samples);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9850,7 +9932,7 @@ public final class Render {
     /** {@code int getSSSSSTAASamples()} */
     public static int getSSSSSTAASamples() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F806);
+            return (int) Shapes.I_.H.invokeExact(F814);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9859,7 +9941,7 @@ public final class Render {
     /** {@code void setTranslucentColor(const Math::vec4 & color)} */
     public static void setTranslucentColor(Vec4f color) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F807, s.in(Vec4f.CODEC, color));
+            Shapes.V_A.H.invokeExact(F815, s.in(Vec4f.CODEC, color));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9868,7 +9950,7 @@ public final class Render {
     /** {@code Math::vec4 getTranslucentColor()} */
     public static Vec4f getTranslucentColor() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F808, (SegmentAllocator) s), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F816, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9877,7 +9959,7 @@ public final class Render {
     /** {@code void setCameraEffectsThreshold(float threshold)} */
     public static void setCameraEffectsThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F809, threshold);
+            Shapes.V_F.H.invokeExact(F817, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9886,7 +9968,7 @@ public final class Render {
     /** {@code float getCameraEffectsThreshold()} */
     public static float getCameraEffectsThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F810);
+            return (float) Shapes.F_.H.invokeExact(F818);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9895,7 +9977,7 @@ public final class Render {
     /** {@code void setCameraEffectsTemporalFiltering(bool filtering)} */
     public static void setCameraEffectsTemporalFiltering(boolean filtering) {
         try {
-            Shapes.V_Z.H.invokeExact(F811, filtering);
+            Shapes.V_Z.H.invokeExact(F819, filtering);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9904,7 +9986,7 @@ public final class Render {
     /** {@code bool isCameraEffectsTemporalFiltering()} */
     public static boolean isCameraEffectsTemporalFiltering() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F812);
+            return (boolean) Shapes.Z_.H.invokeExact(F820);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9913,7 +9995,7 @@ public final class Render {
     /** {@code void setCameraEffectsTemporalFilteringColorClampingIntensity(float intensity)} */
     public static void setCameraEffectsTemporalFilteringColorClampingIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F813, intensity);
+            Shapes.V_F.H.invokeExact(F821, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9922,7 +10004,7 @@ public final class Render {
     /** {@code float getCameraEffectsTemporalFilteringColorClampingIntensity()} */
     public static float getCameraEffectsTemporalFilteringColorClampingIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F814);
+            return (float) Shapes.F_.H.invokeExact(F822);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9931,7 +10013,7 @@ public final class Render {
     /** {@code void setCameraEffectsTemporalFilteringMinVelocityClamping(float clamping)} */
     public static void setCameraEffectsTemporalFilteringMinVelocityClamping(float clamping) {
         try {
-            Shapes.V_F.H.invokeExact(F815, clamping);
+            Shapes.V_F.H.invokeExact(F823, clamping);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9940,7 +10022,7 @@ public final class Render {
     /** {@code float getCameraEffectsTemporalFilteringMinVelocityClamping()} */
     public static float getCameraEffectsTemporalFilteringMinVelocityClamping() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F816);
+            return (float) Shapes.F_.H.invokeExact(F824);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9949,7 +10031,7 @@ public final class Render {
     /** {@code void setCameraEffectsTemporalFilteringMaxVelocityClamping(float clamping)} */
     public static void setCameraEffectsTemporalFilteringMaxVelocityClamping(float clamping) {
         try {
-            Shapes.V_F.H.invokeExact(F817, clamping);
+            Shapes.V_F.H.invokeExact(F825, clamping);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9958,7 +10040,7 @@ public final class Render {
     /** {@code float getCameraEffectsTemporalFilteringMaxVelocityClamping()} */
     public static float getCameraEffectsTemporalFilteringMaxVelocityClamping() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F818);
+            return (float) Shapes.F_.H.invokeExact(F826);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9967,7 +10049,7 @@ public final class Render {
     /** {@code void setDirtScale(float scale)} */
     public static void setDirtScale(float scale) {
         try {
-            Shapes.V_F.H.invokeExact(F819, scale);
+            Shapes.V_F.H.invokeExact(F827, scale);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9976,7 +10058,7 @@ public final class Render {
     /** {@code float getDirtScale()} */
     public static float getDirtScale() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F820);
+            return (float) Shapes.F_.H.invokeExact(F828);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9985,7 +10067,7 @@ public final class Render {
     /** {@code void setDirtTextureName(const char * name)} */
     public static void setDirtTextureName(String name) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F821, s.utf8(name));
+            Shapes.V_A.H.invokeExact(F829, s.utf8(name));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -9994,7 +10076,7 @@ public final class Render {
     /** {@code const char * getDirtTextureName()} */
     public static String getDirtTextureName() {
         try {
-            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F822));
+            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F830));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10003,7 +10085,7 @@ public final class Render {
     /** {@code void setMeteringMaskEnabled(bool enabled)} */
     public static void setMeteringMaskEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F823, enabled);
+            Shapes.V_Z.H.invokeExact(F831, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10012,7 +10094,7 @@ public final class Render {
     /** {@code bool isMeteringMaskEnabled()} */
     public static boolean isMeteringMaskEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F824);
+            return (boolean) Shapes.Z_.H.invokeExact(F832);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10021,7 +10103,7 @@ public final class Render {
     /** {@code void setMeteringMaskTexturePath(const char * path)} */
     public static void setMeteringMaskTexturePath(String path) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F825, s.utf8(path));
+            Shapes.V_A.H.invokeExact(F833, s.utf8(path));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10030,7 +10112,7 @@ public final class Render {
     /** {@code const char * getMeteringMaskTexturePath()} */
     public static String getMeteringMaskTexturePath() {
         try {
-            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F826));
+            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F834));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10040,7 +10122,7 @@ public final class Render {
     public static Texture getMeteringMaskTexture() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F827, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F835, r);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -10050,7 +10132,7 @@ public final class Render {
     /** {@code void setCameraMode(Render::CAMERA_MODE mode)} */
     public static void setCameraMode(Render.CAMERA_MODE mode) {
         try {
-            Shapes.V_I.H.invokeExact(F828, mode.value());
+            Shapes.V_I.H.invokeExact(F836, mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10059,7 +10141,7 @@ public final class Render {
     /** {@code Render::CAMERA_MODE getCameraMode()} */
     public static Render.CAMERA_MODE getCameraMode() {
         try {
-            return Render.CAMERA_MODE.of((int) Shapes.I_.H.invokeExact(F829));
+            return Render.CAMERA_MODE.of((int) Shapes.I_.H.invokeExact(F837));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10068,7 +10150,7 @@ public final class Render {
     /** {@code void setISO(float iso)} */
     public static void setISO(float iso) {
         try {
-            Shapes.V_F.H.invokeExact(F830, iso);
+            Shapes.V_F.H.invokeExact(F838, iso);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10077,7 +10159,7 @@ public final class Render {
     /** {@code float getISO()} */
     public static float getISO() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F831);
+            return (float) Shapes.F_.H.invokeExact(F839);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10086,7 +10168,7 @@ public final class Render {
     /** {@code void setShutterSpeed(float speed)} */
     public static void setShutterSpeed(float speed) {
         try {
-            Shapes.V_F.H.invokeExact(F832, speed);
+            Shapes.V_F.H.invokeExact(F840, speed);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10095,7 +10177,7 @@ public final class Render {
     /** {@code float getShutterSpeed()} */
     public static float getShutterSpeed() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F833);
+            return (float) Shapes.F_.H.invokeExact(F841);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10104,7 +10186,7 @@ public final class Render {
     /** {@code void setFStop(float fstop)} */
     public static void setFStop(float fstop) {
         try {
-            Shapes.V_F.H.invokeExact(F834, fstop);
+            Shapes.V_F.H.invokeExact(F842, fstop);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10113,7 +10195,7 @@ public final class Render {
     /** {@code float getFStop()} */
     public static float getFStop() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F835);
+            return (float) Shapes.F_.H.invokeExact(F843);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10122,7 +10204,7 @@ public final class Render {
     /** {@code void setExposureMode(Render::EXPOSURE_MODE mode)} */
     public static void setExposureMode(Render.EXPOSURE_MODE mode) {
         try {
-            Shapes.V_I.H.invokeExact(F836, mode.value());
+            Shapes.V_I.H.invokeExact(F844, mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10131,7 +10213,7 @@ public final class Render {
     /** {@code Render::EXPOSURE_MODE getExposureMode()} */
     public static Render.EXPOSURE_MODE getExposureMode() {
         try {
-            return Render.EXPOSURE_MODE.of((int) Shapes.I_.H.invokeExact(F837));
+            return Render.EXPOSURE_MODE.of((int) Shapes.I_.H.invokeExact(F845));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10140,7 +10222,7 @@ public final class Render {
     /** {@code void setExposure(float exposure)} */
     public static void setExposure(float exposure) {
         try {
-            Shapes.V_F.H.invokeExact(F838, exposure);
+            Shapes.V_F.H.invokeExact(F846, exposure);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10149,7 +10231,7 @@ public final class Render {
     /** {@code float getExposure()} */
     public static float getExposure() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F839);
+            return (float) Shapes.F_.H.invokeExact(F847);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10158,7 +10240,7 @@ public final class Render {
     /** {@code void setExposureAdaptation(float adaptation)} */
     public static void setExposureAdaptation(float adaptation) {
         try {
-            Shapes.V_F.H.invokeExact(F840, adaptation);
+            Shapes.V_F.H.invokeExact(F848, adaptation);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10167,7 +10249,7 @@ public final class Render {
     /** {@code float getExposureAdaptation()} */
     public static float getExposureAdaptation() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F841);
+            return (float) Shapes.F_.H.invokeExact(F849);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10176,7 +10258,7 @@ public final class Render {
     /** {@code void setExposureMinLuminance(float luminance)} */
     public static void setExposureMinLuminance(float luminance) {
         try {
-            Shapes.V_F.H.invokeExact(F842, luminance);
+            Shapes.V_F.H.invokeExact(F850, luminance);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10185,7 +10267,7 @@ public final class Render {
     /** {@code float getExposureMinLuminance()} */
     public static float getExposureMinLuminance() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F843);
+            return (float) Shapes.F_.H.invokeExact(F851);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10194,7 +10276,7 @@ public final class Render {
     /** {@code void setExposureMaxLuminance(float luminance)} */
     public static void setExposureMaxLuminance(float luminance) {
         try {
-            Shapes.V_F.H.invokeExact(F844, luminance);
+            Shapes.V_F.H.invokeExact(F852, luminance);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10203,7 +10285,7 @@ public final class Render {
     /** {@code float getExposureMaxLuminance()} */
     public static float getExposureMaxLuminance() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F845);
+            return (float) Shapes.F_.H.invokeExact(F853);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10213,7 +10295,7 @@ public final class Render {
     public static TextureRamp getAutoExposureRamp() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F846, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F854, r);
             return (TextureRamp) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -10223,7 +10305,7 @@ public final class Render {
     /** {@code void resetAutoExposureRamp()} */
     public static void resetAutoExposureRamp() {
         try {
-            Shapes.V_.H.invokeExact(F847);
+            Shapes.V_.H.invokeExact(F855);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10232,7 +10314,7 @@ public final class Render {
     /** {@code void setWhiteBalance(bool balance)} */
     public static void setWhiteBalance(boolean balance) {
         try {
-            Shapes.V_Z.H.invokeExact(F848, balance);
+            Shapes.V_Z.H.invokeExact(F856, balance);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10241,7 +10323,7 @@ public final class Render {
     /** {@code bool isWhiteBalance()} */
     public static boolean isWhiteBalance() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F849);
+            return (boolean) Shapes.Z_.H.invokeExact(F857);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10250,7 +10332,7 @@ public final class Render {
     /** {@code void setWhiteBalanceIntensity(float intensity)} */
     public static void setWhiteBalanceIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F850, intensity);
+            Shapes.V_F.H.invokeExact(F858, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10259,7 +10341,7 @@ public final class Render {
     /** {@code float getWhiteBalanceIntensity()} */
     public static float getWhiteBalanceIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F851);
+            return (float) Shapes.F_.H.invokeExact(F859);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10268,7 +10350,7 @@ public final class Render {
     /** {@code void setWhiteBalanceAdaptationTime(float time)} */
     public static void setWhiteBalanceAdaptationTime(float time) {
         try {
-            Shapes.V_F.H.invokeExact(F852, time);
+            Shapes.V_F.H.invokeExact(F860, time);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10277,7 +10359,7 @@ public final class Render {
     /** {@code float getWhiteBalanceAdaptationTime()} */
     public static float getWhiteBalanceAdaptationTime() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F853);
+            return (float) Shapes.F_.H.invokeExact(F861);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10286,7 +10368,7 @@ public final class Render {
     /** {@code void setMotionBlur(bool blur)} */
     public static void setMotionBlur(boolean blur) {
         try {
-            Shapes.V_Z.H.invokeExact(F854, blur);
+            Shapes.V_Z.H.invokeExact(F862, blur);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10295,7 +10377,7 @@ public final class Render {
     /** {@code bool isMotionBlur()} */
     public static boolean isMotionBlur() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F855);
+            return (boolean) Shapes.Z_.H.invokeExact(F863);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10304,7 +10386,7 @@ public final class Render {
     /** {@code void setMotionBlurPreset(int preset)} */
     public static void setMotionBlurPreset(int preset) {
         try {
-            Shapes.V_I.H.invokeExact(F856, preset);
+            Shapes.V_I.H.invokeExact(F864, preset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10313,7 +10395,7 @@ public final class Render {
     /** {@code int getMotionBlurPreset()} */
     public static int getMotionBlurPreset() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F857);
+            return (int) Shapes.I_.H.invokeExact(F865);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10322,7 +10404,7 @@ public final class Render {
     /** {@code int getMotionBlurPresetNumNames()} */
     public static int getMotionBlurPresetNumNames() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F858);
+            return (int) Shapes.I_.H.invokeExact(F866);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10331,7 +10413,7 @@ public final class Render {
     /** {@code const char * getMotionBlurPresetName(int num)} */
     public static String getMotionBlurPresetName(int num) {
         try {
-            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F859, num));
+            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F867, num));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10340,7 +10422,7 @@ public final class Render {
     /** {@code void setMotionBlurCameraVelocity(bool velocity)} */
     public static void setMotionBlurCameraVelocity(boolean velocity) {
         try {
-            Shapes.V_Z.H.invokeExact(F860, velocity);
+            Shapes.V_Z.H.invokeExact(F868, velocity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10349,7 +10431,7 @@ public final class Render {
     /** {@code bool isMotionBlurCameraVelocity()} */
     public static boolean isMotionBlurCameraVelocity() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F861);
+            return (boolean) Shapes.Z_.H.invokeExact(F869);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10358,7 +10440,7 @@ public final class Render {
     /** {@code void setMotionBlurVelocityScale(float scale)} */
     public static void setMotionBlurVelocityScale(float scale) {
         try {
-            Shapes.V_F.H.invokeExact(F862, scale);
+            Shapes.V_F.H.invokeExact(F870, scale);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10367,7 +10449,7 @@ public final class Render {
     /** {@code float getMotionBlurVelocityScale()} */
     public static float getMotionBlurVelocityScale() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F863);
+            return (float) Shapes.F_.H.invokeExact(F871);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10376,7 +10458,7 @@ public final class Render {
     /** {@code void setMotionBlurMaxVelocity(float velocity)} */
     public static void setMotionBlurMaxVelocity(float velocity) {
         try {
-            Shapes.V_F.H.invokeExact(F864, velocity);
+            Shapes.V_F.H.invokeExact(F872, velocity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10385,7 +10467,7 @@ public final class Render {
     /** {@code float getMotionBlurMaxVelocity()} */
     public static float getMotionBlurMaxVelocity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F865);
+            return (float) Shapes.F_.H.invokeExact(F873);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10394,7 +10476,7 @@ public final class Render {
     /** {@code void setMotionBlurNoiseIntensity(float intensity)} */
     public static void setMotionBlurNoiseIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F866, intensity);
+            Shapes.V_F.H.invokeExact(F874, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10403,7 +10485,7 @@ public final class Render {
     /** {@code float getMotionBlurNoiseIntensity()} */
     public static float getMotionBlurNoiseIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F867);
+            return (float) Shapes.F_.H.invokeExact(F875);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10412,7 +10494,7 @@ public final class Render {
     /** {@code void setMotionBlurNumSteps(int steps)} */
     public static void setMotionBlurNumSteps(int steps) {
         try {
-            Shapes.V_I.H.invokeExact(F868, steps);
+            Shapes.V_I.H.invokeExact(F876, steps);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10421,7 +10503,7 @@ public final class Render {
     /** {@code int getMotionBlurNumSteps()} */
     public static int getMotionBlurNumSteps() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F869);
+            return (int) Shapes.I_.H.invokeExact(F877);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10430,7 +10512,7 @@ public final class Render {
     /** {@code void setMotionBlurVelocityBlurSamples(int samples)} */
     public static void setMotionBlurVelocityBlurSamples(int samples) {
         try {
-            Shapes.V_I.H.invokeExact(F870, samples);
+            Shapes.V_I.H.invokeExact(F878, samples);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10439,7 +10521,7 @@ public final class Render {
     /** {@code int getMotionBlurVelocityBlurSamples()} */
     public static int getMotionBlurVelocityBlurSamples() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F871);
+            return (int) Shapes.I_.H.invokeExact(F879);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10448,7 +10530,7 @@ public final class Render {
     /** {@code void setMotionBlurVelocityBlurRadius(float radius)} */
     public static void setMotionBlurVelocityBlurRadius(float radius) {
         try {
-            Shapes.V_F.H.invokeExact(F872, radius);
+            Shapes.V_F.H.invokeExact(F880, radius);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10457,7 +10539,7 @@ public final class Render {
     /** {@code float getMotionBlurVelocityBlurRadius()} */
     public static float getMotionBlurVelocityBlurRadius() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F873);
+            return (float) Shapes.F_.H.invokeExact(F881);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10466,7 +10548,7 @@ public final class Render {
     /** {@code void setMotionBlurDepthThresholdNear(float val)} */
     public static void setMotionBlurDepthThresholdNear(float val) {
         try {
-            Shapes.V_F.H.invokeExact(F874, val);
+            Shapes.V_F.H.invokeExact(F882, val);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10475,7 +10557,7 @@ public final class Render {
     /** {@code float getMotionBlurDepthThresholdNear()} */
     public static float getMotionBlurDepthThresholdNear() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F875);
+            return (float) Shapes.F_.H.invokeExact(F883);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10484,7 +10566,7 @@ public final class Render {
     /** {@code void setMotionBlurDepthThresholdFar(float val)} */
     public static void setMotionBlurDepthThresholdFar(float val) {
         try {
-            Shapes.V_F.H.invokeExact(F876, val);
+            Shapes.V_F.H.invokeExact(F884, val);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10493,7 +10575,7 @@ public final class Render {
     /** {@code float getMotionBlurDepthThresholdFar()} */
     public static float getMotionBlurDepthThresholdFar() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F877);
+            return (float) Shapes.F_.H.invokeExact(F885);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10502,7 +10584,7 @@ public final class Render {
     /** {@code void setDOF(bool dof)} */
     public static void setDOF(boolean dof) {
         try {
-            Shapes.V_Z.H.invokeExact(F878, dof);
+            Shapes.V_Z.H.invokeExact(F886, dof);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10511,7 +10593,7 @@ public final class Render {
     /** {@code bool isDOF()} */
     public static boolean isDOF() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F879);
+            return (boolean) Shapes.Z_.H.invokeExact(F887);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10520,7 +10602,7 @@ public final class Render {
     /** {@code void setDOFPreset(int preset)} */
     public static void setDOFPreset(int preset) {
         try {
-            Shapes.V_I.H.invokeExact(F880, preset);
+            Shapes.V_I.H.invokeExact(F888, preset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10529,7 +10611,7 @@ public final class Render {
     /** {@code int getDOFPreset()} */
     public static int getDOFPreset() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F881);
+            return (int) Shapes.I_.H.invokeExact(F889);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10538,7 +10620,7 @@ public final class Render {
     /** {@code int getDOFPresetNumNames()} */
     public static int getDOFPresetNumNames() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F882);
+            return (int) Shapes.I_.H.invokeExact(F890);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10547,7 +10629,7 @@ public final class Render {
     /** {@code const char * getDOFPresetName(int num)} */
     public static String getDOFPresetName(int num) {
         try {
-            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F883, num));
+            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F891, num));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10556,7 +10638,7 @@ public final class Render {
     /** {@code void setDOFIncreasedAccuracy(bool accuracy)} */
     public static void setDOFIncreasedAccuracy(boolean accuracy) {
         try {
-            Shapes.V_Z.H.invokeExact(F884, accuracy);
+            Shapes.V_Z.H.invokeExact(F892, accuracy);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10565,7 +10647,7 @@ public final class Render {
     /** {@code bool isDOFIncreasedAccuracy()} */
     public static boolean isDOFIncreasedAccuracy() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F885);
+            return (boolean) Shapes.Z_.H.invokeExact(F893);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10574,7 +10656,7 @@ public final class Render {
     /** {@code void setDOFFocusImprovement(bool improvement)} */
     public static void setDOFFocusImprovement(boolean improvement) {
         try {
-            Shapes.V_Z.H.invokeExact(F886, improvement);
+            Shapes.V_Z.H.invokeExact(F894, improvement);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10583,7 +10665,7 @@ public final class Render {
     /** {@code bool isDOFFocusImprovement()} */
     public static boolean isDOFFocusImprovement() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F887);
+            return (boolean) Shapes.Z_.H.invokeExact(F895);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10592,7 +10674,7 @@ public final class Render {
     /** {@code void setDOFQuality(int quality)} */
     public static void setDOFQuality(int quality) {
         try {
-            Shapes.V_I.H.invokeExact(F888, quality);
+            Shapes.V_I.H.invokeExact(F896, quality);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10601,7 +10683,7 @@ public final class Render {
     /** {@code int getDOFQuality()} */
     public static int getDOFQuality() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F889);
+            return (int) Shapes.I_.H.invokeExact(F897);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10610,7 +10692,7 @@ public final class Render {
     /** {@code void setDOFResolution(int resolution)} */
     public static void setDOFResolution(int resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F890, resolution);
+            Shapes.V_I.H.invokeExact(F898, resolution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10619,7 +10701,7 @@ public final class Render {
     /** {@code int getDOFResolution()} */
     public static int getDOFResolution() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F891);
+            return (int) Shapes.I_.H.invokeExact(F899);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10628,7 +10710,7 @@ public final class Render {
     /** {@code void setDOFBokehMode(int mode)} */
     public static void setDOFBokehMode(int mode) {
         try {
-            Shapes.V_I.H.invokeExact(F892, mode);
+            Shapes.V_I.H.invokeExact(F900, mode);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10637,7 +10719,7 @@ public final class Render {
     /** {@code int getDOFBokehMode()} */
     public static int getDOFBokehMode() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F893);
+            return (int) Shapes.I_.H.invokeExact(F901);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10646,7 +10728,7 @@ public final class Render {
     /** {@code void setDOFFocalDistance(float distance)} */
     public static void setDOFFocalDistance(float distance) {
         try {
-            Shapes.V_F.H.invokeExact(F894, distance);
+            Shapes.V_F.H.invokeExact(F902, distance);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10655,7 +10737,7 @@ public final class Render {
     /** {@code float getDOFFocalDistance()} */
     public static float getDOFFocalDistance() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F895);
+            return (float) Shapes.F_.H.invokeExact(F903);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10664,7 +10746,7 @@ public final class Render {
     /** {@code void setDOFChromaticAberration(float aberration)} */
     public static void setDOFChromaticAberration(float aberration) {
         try {
-            Shapes.V_F.H.invokeExact(F896, aberration);
+            Shapes.V_F.H.invokeExact(F904, aberration);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10673,7 +10755,7 @@ public final class Render {
     /** {@code float getDOFChromaticAberration()} */
     public static float getDOFChromaticAberration() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F897);
+            return (float) Shapes.F_.H.invokeExact(F905);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10682,7 +10764,7 @@ public final class Render {
     /** {@code void setDOFBlur(float blur)} */
     public static void setDOFBlur(float blur) {
         try {
-            Shapes.V_F.H.invokeExact(F898, blur);
+            Shapes.V_F.H.invokeExact(F906, blur);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10691,7 +10773,7 @@ public final class Render {
     /** {@code float getDOFBlur()} */
     public static float getDOFBlur() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F899);
+            return (float) Shapes.F_.H.invokeExact(F907);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10700,7 +10782,7 @@ public final class Render {
     /** {@code void setDOFFarDistance(float distance)} */
     public static void setDOFFarDistance(float distance) {
         try {
-            Shapes.V_F.H.invokeExact(F900, distance);
+            Shapes.V_F.H.invokeExact(F908, distance);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10709,7 +10791,7 @@ public final class Render {
     /** {@code float getDOFFarDistance()} */
     public static float getDOFFarDistance() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F901);
+            return (float) Shapes.F_.H.invokeExact(F909);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10718,7 +10800,7 @@ public final class Render {
     /** {@code void setDOFFarFocalOffset(float offset)} */
     public static void setDOFFarFocalOffset(float offset) {
         try {
-            Shapes.V_F.H.invokeExact(F902, offset);
+            Shapes.V_F.H.invokeExact(F910, offset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10727,7 +10809,7 @@ public final class Render {
     /** {@code float getDOFFarFocalOffset()} */
     public static float getDOFFarFocalOffset() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F903);
+            return (float) Shapes.F_.H.invokeExact(F911);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10736,7 +10818,7 @@ public final class Render {
     /** {@code void setDOFNearDistance(float distance)} */
     public static void setDOFNearDistance(float distance) {
         try {
-            Shapes.V_F.H.invokeExact(F904, distance);
+            Shapes.V_F.H.invokeExact(F912, distance);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10745,7 +10827,7 @@ public final class Render {
     /** {@code float getDOFNearDistance()} */
     public static float getDOFNearDistance() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F905);
+            return (float) Shapes.F_.H.invokeExact(F913);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10754,7 +10836,7 @@ public final class Render {
     /** {@code void setDOFNearFocalOffset(float offset)} */
     public static void setDOFNearFocalOffset(float offset) {
         try {
-            Shapes.V_F.H.invokeExact(F906, offset);
+            Shapes.V_F.H.invokeExact(F914, offset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10763,7 +10845,7 @@ public final class Render {
     /** {@code float getDOFNearFocalOffset()} */
     public static float getDOFNearFocalOffset() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F907);
+            return (float) Shapes.F_.H.invokeExact(F915);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10772,7 +10854,7 @@ public final class Render {
     /** {@code void setDOFSamplingMode(Render::DOF_SAMPLING_MODE mode)} */
     public static void setDOFSamplingMode(Render.DOF_SAMPLING_MODE mode) {
         try {
-            Shapes.V_I.H.invokeExact(F908, mode.value());
+            Shapes.V_I.H.invokeExact(F916, mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10781,7 +10863,7 @@ public final class Render {
     /** {@code Render::DOF_SAMPLING_MODE getDOFSamplingMode()} */
     public static Render.DOF_SAMPLING_MODE getDOFSamplingMode() {
         try {
-            return Render.DOF_SAMPLING_MODE.of((int) Shapes.I_.H.invokeExact(F909));
+            return Render.DOF_SAMPLING_MODE.of((int) Shapes.I_.H.invokeExact(F917));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10790,7 +10872,7 @@ public final class Render {
     /** {@code void setDOFJitterSamples(int samples)} */
     public static void setDOFJitterSamples(int samples) {
         try {
-            Shapes.V_I.H.invokeExact(F910, samples);
+            Shapes.V_I.H.invokeExact(F918, samples);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10799,7 +10881,7 @@ public final class Render {
     /** {@code int getDOFJitterSamples()} */
     public static int getDOFJitterSamples() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F911);
+            return (int) Shapes.I_.H.invokeExact(F919);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10808,7 +10890,7 @@ public final class Render {
     /** {@code void setDOFMipmapByBlurIntensity(float intensity)} */
     public static void setDOFMipmapByBlurIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F912, intensity);
+            Shapes.V_F.H.invokeExact(F920, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10817,7 +10899,7 @@ public final class Render {
     /** {@code float getDOFMipmapByBlurIntensity()} */
     public static float getDOFMipmapByBlurIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F913);
+            return (float) Shapes.F_.H.invokeExact(F921);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10826,7 +10908,7 @@ public final class Render {
     /** {@code void setDOFTAAFrameCount(float count)} */
     public static void setDOFTAAFrameCount(float count) {
         try {
-            Shapes.V_F.H.invokeExact(F914, count);
+            Shapes.V_F.H.invokeExact(F922, count);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10835,7 +10917,7 @@ public final class Render {
     /** {@code float getDOFTAAFrameCount()} */
     public static float getDOFTAAFrameCount() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F915);
+            return (float) Shapes.F_.H.invokeExact(F923);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10844,7 +10926,7 @@ public final class Render {
     /** {@code void setDOFTAAFramesVelocityThreshold(float threshold)} */
     public static void setDOFTAAFramesVelocityThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F916, threshold);
+            Shapes.V_F.H.invokeExact(F924, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10853,7 +10935,7 @@ public final class Render {
     /** {@code float getDOFTAAFramesVelocityThreshold()} */
     public static float getDOFTAAFramesVelocityThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F917);
+            return (float) Shapes.F_.H.invokeExact(F925);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10862,7 +10944,7 @@ public final class Render {
     /** {@code void setBloom(bool bloom)} */
     public static void setBloom(boolean bloom) {
         try {
-            Shapes.V_Z.H.invokeExact(F918, bloom);
+            Shapes.V_Z.H.invokeExact(F926, bloom);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10871,7 +10953,7 @@ public final class Render {
     /** {@code bool isBloom()} */
     public static boolean isBloom() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F919);
+            return (boolean) Shapes.Z_.H.invokeExact(F927);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10880,7 +10962,7 @@ public final class Render {
     /** {@code void setBloomResolution(int resolution)} */
     public static void setBloomResolution(int resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F920, resolution);
+            Shapes.V_I.H.invokeExact(F928, resolution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10889,7 +10971,7 @@ public final class Render {
     /** {@code int getBloomResolution()} */
     public static int getBloomResolution() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F921);
+            return (int) Shapes.I_.H.invokeExact(F929);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10898,7 +10980,7 @@ public final class Render {
     /** {@code void setBloomPasses(int passes)} */
     public static void setBloomPasses(int passes) {
         try {
-            Shapes.V_I.H.invokeExact(F922, passes);
+            Shapes.V_I.H.invokeExact(F930, passes);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10907,7 +10989,7 @@ public final class Render {
     /** {@code int getBloomPasses()} */
     public static int getBloomPasses() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F923);
+            return (int) Shapes.I_.H.invokeExact(F931);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10916,7 +10998,7 @@ public final class Render {
     /** {@code void setBloomScale(float scale)} */
     public static void setBloomScale(float scale) {
         try {
-            Shapes.V_F.H.invokeExact(F924, scale);
+            Shapes.V_F.H.invokeExact(F932, scale);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10925,7 +11007,7 @@ public final class Render {
     /** {@code float getBloomScale()} */
     public static float getBloomScale() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F925);
+            return (float) Shapes.F_.H.invokeExact(F933);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10934,7 +11016,7 @@ public final class Render {
     /** {@code void setBloomPower(float power)} */
     public static void setBloomPower(float power) {
         try {
-            Shapes.V_F.H.invokeExact(F926, power);
+            Shapes.V_F.H.invokeExact(F934, power);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10943,7 +11025,7 @@ public final class Render {
     /** {@code float getBloomPower()} */
     public static float getBloomPower() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F927);
+            return (float) Shapes.F_.H.invokeExact(F935);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10952,7 +11034,7 @@ public final class Render {
     /** {@code void setLocalTonemapper(bool tonemapper)} */
     public static void setLocalTonemapper(boolean tonemapper) {
         try {
-            Shapes.V_Z.H.invokeExact(F928, tonemapper);
+            Shapes.V_Z.H.invokeExact(F936, tonemapper);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10961,7 +11043,7 @@ public final class Render {
     /** {@code bool isLocalTonemapper()} */
     public static boolean isLocalTonemapper() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F929);
+            return (boolean) Shapes.Z_.H.invokeExact(F937);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10970,7 +11052,7 @@ public final class Render {
     /** {@code void setLocalTonemapperDebug(bool debug)} */
     public static void setLocalTonemapperDebug(boolean debug) {
         try {
-            Shapes.V_Z.H.invokeExact(F930, debug);
+            Shapes.V_Z.H.invokeExact(F938, debug);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10979,7 +11061,7 @@ public final class Render {
     /** {@code bool isLocalTonemapperDebug()} */
     public static boolean isLocalTonemapperDebug() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F931);
+            return (boolean) Shapes.Z_.H.invokeExact(F939);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10988,7 +11070,7 @@ public final class Render {
     /** {@code void setLocalTonemapperBlurResolution(int resolution)} */
     public static void setLocalTonemapperBlurResolution(int resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F932, resolution);
+            Shapes.V_I.H.invokeExact(F940, resolution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -10997,7 +11079,7 @@ public final class Render {
     /** {@code int getLocalTonemapperBlurResolution()} */
     public static int getLocalTonemapperBlurResolution() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F933);
+            return (int) Shapes.I_.H.invokeExact(F941);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11006,7 +11088,7 @@ public final class Render {
     /** {@code void setLocalTonemapperBlurUpscale(bool upscale)} */
     public static void setLocalTonemapperBlurUpscale(boolean upscale) {
         try {
-            Shapes.V_Z.H.invokeExact(F934, upscale);
+            Shapes.V_Z.H.invokeExact(F942, upscale);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11015,7 +11097,7 @@ public final class Render {
     /** {@code bool isLocalTonemapperBlurUpscale()} */
     public static boolean isLocalTonemapperBlurUpscale() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F935);
+            return (boolean) Shapes.Z_.H.invokeExact(F943);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11024,7 +11106,7 @@ public final class Render {
     /** {@code void setLocalTonemapperBlurUpscaleKernelSize(int size)} */
     public static void setLocalTonemapperBlurUpscaleKernelSize(int size) {
         try {
-            Shapes.V_I.H.invokeExact(F936, size);
+            Shapes.V_I.H.invokeExact(F944, size);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11033,7 +11115,7 @@ public final class Render {
     /** {@code int getLocalTonemapperBlurUpscaleKernelSize()} */
     public static int getLocalTonemapperBlurUpscaleKernelSize() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F937);
+            return (int) Shapes.I_.H.invokeExact(F945);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11042,7 +11124,7 @@ public final class Render {
     /** {@code void setLocalTonemapperNumBlurIterations(int iterations)} */
     public static void setLocalTonemapperNumBlurIterations(int iterations) {
         try {
-            Shapes.V_I.H.invokeExact(F938, iterations);
+            Shapes.V_I.H.invokeExact(F946, iterations);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11051,7 +11133,7 @@ public final class Render {
     /** {@code int getLocalTonemapperNumBlurIterations()} */
     public static int getLocalTonemapperNumBlurIterations() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F939);
+            return (int) Shapes.I_.H.invokeExact(F947);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11060,7 +11142,7 @@ public final class Render {
     /** {@code void setLocalTonemapperTonemappingIntensity(float intensity)} */
     public static void setLocalTonemapperTonemappingIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F940, intensity);
+            Shapes.V_F.H.invokeExact(F948, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11069,7 +11151,7 @@ public final class Render {
     /** {@code float getLocalTonemapperTonemappingIntensity()} */
     public static float getLocalTonemapperTonemappingIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F941);
+            return (float) Shapes.F_.H.invokeExact(F949);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11078,7 +11160,7 @@ public final class Render {
     /** {@code void setLocalTonemapperEffectOnDarkAreas(float areas)} */
     public static void setLocalTonemapperEffectOnDarkAreas(float areas) {
         try {
-            Shapes.V_F.H.invokeExact(F942, areas);
+            Shapes.V_F.H.invokeExact(F950, areas);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11087,7 +11169,7 @@ public final class Render {
     /** {@code float getLocalTonemapperEffectOnDarkAreas()} */
     public static float getLocalTonemapperEffectOnDarkAreas() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F943);
+            return (float) Shapes.F_.H.invokeExact(F951);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11096,7 +11178,7 @@ public final class Render {
     /** {@code void setLocalTonemapperEffectOnDarkAreasGamma(float gamma)} */
     public static void setLocalTonemapperEffectOnDarkAreasGamma(float gamma) {
         try {
-            Shapes.V_F.H.invokeExact(F944, gamma);
+            Shapes.V_F.H.invokeExact(F952, gamma);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11105,7 +11187,7 @@ public final class Render {
     /** {@code float getLocalTonemapperEffectOnDarkAreasGamma()} */
     public static float getLocalTonemapperEffectOnDarkAreasGamma() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F945);
+            return (float) Shapes.F_.H.invokeExact(F953);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11114,7 +11196,7 @@ public final class Render {
     /** {@code void setLocalTonemapperTargetMiddleGray(float gray)} */
     public static void setLocalTonemapperTargetMiddleGray(float gray) {
         try {
-            Shapes.V_F.H.invokeExact(F946, gray);
+            Shapes.V_F.H.invokeExact(F954, gray);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11123,7 +11205,7 @@ public final class Render {
     /** {@code float getLocalTonemapperTargetMiddleGray()} */
     public static float getLocalTonemapperTargetMiddleGray() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F947);
+            return (float) Shapes.F_.H.invokeExact(F955);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11132,7 +11214,7 @@ public final class Render {
     /** {@code void setLocalTonemapperLumaBlurredIntensity(float intensity)} */
     public static void setLocalTonemapperLumaBlurredIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F948, intensity);
+            Shapes.V_F.H.invokeExact(F956, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11141,7 +11223,7 @@ public final class Render {
     /** {@code float getLocalTonemapperLumaBlurredIntensity()} */
     public static float getLocalTonemapperLumaBlurredIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F949);
+            return (float) Shapes.F_.H.invokeExact(F957);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11150,7 +11232,7 @@ public final class Render {
     /** {@code void setLocalTonemapperDepthDifferenceEnabled(bool enabled)} */
     public static void setLocalTonemapperDepthDifferenceEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F950, enabled);
+            Shapes.V_Z.H.invokeExact(F958, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11159,7 +11241,7 @@ public final class Render {
     /** {@code bool isLocalTonemapperDepthDifferenceEnabled()} */
     public static boolean isLocalTonemapperDepthDifferenceEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F951);
+            return (boolean) Shapes.Z_.H.invokeExact(F959);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11168,7 +11250,7 @@ public final class Render {
     /** {@code void setLocalTonemapperDepthThreshold(float threshold)} */
     public static void setLocalTonemapperDepthThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F952, threshold);
+            Shapes.V_F.H.invokeExact(F960, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11177,7 +11259,7 @@ public final class Render {
     /** {@code float getLocalTonemapperDepthThreshold()} */
     public static float getLocalTonemapperDepthThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F953);
+            return (float) Shapes.F_.H.invokeExact(F961);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11186,7 +11268,7 @@ public final class Render {
     /** {@code void setLocalTonemapperColorDifferenceEnabled(bool enabled)} */
     public static void setLocalTonemapperColorDifferenceEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F954, enabled);
+            Shapes.V_Z.H.invokeExact(F962, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11195,7 +11277,7 @@ public final class Render {
     /** {@code bool isLocalTonemapperColorDifferenceEnabled()} */
     public static boolean isLocalTonemapperColorDifferenceEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F955);
+            return (boolean) Shapes.Z_.H.invokeExact(F963);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11204,7 +11286,7 @@ public final class Render {
     /** {@code void setLocalTonemapperColorDifferenceThreshold(float threshold)} */
     public static void setLocalTonemapperColorDifferenceThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F956, threshold);
+            Shapes.V_F.H.invokeExact(F964, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11213,7 +11295,7 @@ public final class Render {
     /** {@code float getLocalTonemapperColorDifferenceThreshold()} */
     public static float getLocalTonemapperColorDifferenceThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F957);
+            return (float) Shapes.F_.H.invokeExact(F965);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11222,7 +11304,7 @@ public final class Render {
     /** {@code void setLocalTonemapperUseDetailContrast(bool contrast)} */
     public static void setLocalTonemapperUseDetailContrast(boolean contrast) {
         try {
-            Shapes.V_Z.H.invokeExact(F958, contrast);
+            Shapes.V_Z.H.invokeExact(F966, contrast);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11231,7 +11313,7 @@ public final class Render {
     /** {@code bool isLocalTonemapperUseDetailContrast()} */
     public static boolean isLocalTonemapperUseDetailContrast() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F959);
+            return (boolean) Shapes.Z_.H.invokeExact(F967);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11240,7 +11322,7 @@ public final class Render {
     /** {@code void setLocalTonemapperDetailContrastIntensity(float intensity)} */
     public static void setLocalTonemapperDetailContrastIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F960, intensity);
+            Shapes.V_F.H.invokeExact(F968, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11249,7 +11331,7 @@ public final class Render {
     /** {@code float getLocalTonemapperDetailContrastIntensity()} */
     public static float getLocalTonemapperDetailContrastIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F961);
+            return (float) Shapes.F_.H.invokeExact(F969);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11258,7 +11340,7 @@ public final class Render {
     /** {@code void setLocalTonemapperDetailContrastRadius(int radius)} */
     public static void setLocalTonemapperDetailContrastRadius(int radius) {
         try {
-            Shapes.V_I.H.invokeExact(F962, radius);
+            Shapes.V_I.H.invokeExact(F970, radius);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11267,7 +11349,7 @@ public final class Render {
     /** {@code int getLocalTonemapperDetailContrastRadius()} */
     public static int getLocalTonemapperDetailContrastRadius() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F963);
+            return (int) Shapes.I_.H.invokeExact(F971);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11276,7 +11358,7 @@ public final class Render {
     /** {@code void setTonemapper(bool tonemapper)} */
     public static void setTonemapper(boolean tonemapper) {
         try {
-            Shapes.V_Z.H.invokeExact(F964, tonemapper);
+            Shapes.V_Z.H.invokeExact(F972, tonemapper);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11285,7 +11367,7 @@ public final class Render {
     /** {@code bool isTonemapper()} */
     public static boolean isTonemapper() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F965);
+            return (boolean) Shapes.Z_.H.invokeExact(F973);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11294,7 +11376,7 @@ public final class Render {
     /** {@code void setTonemapperMode(Render::TONEMAPPER mode)} */
     public static void setTonemapperMode(Render.TONEMAPPER mode) {
         try {
-            Shapes.V_I.H.invokeExact(F966, mode.value());
+            Shapes.V_I.H.invokeExact(F974, mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11303,7 +11385,7 @@ public final class Render {
     /** {@code Render::TONEMAPPER getTonemapperMode()} */
     public static Render.TONEMAPPER getTonemapperMode() {
         try {
-            return Render.TONEMAPPER.of((int) Shapes.I_.H.invokeExact(F967));
+            return Render.TONEMAPPER.of((int) Shapes.I_.H.invokeExact(F975));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11312,7 +11394,7 @@ public final class Render {
     /** {@code void setFilmicShoulderScale(float scale)} */
     public static void setFilmicShoulderScale(float scale) {
         try {
-            Shapes.V_F.H.invokeExact(F968, scale);
+            Shapes.V_F.H.invokeExact(F976, scale);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11321,7 +11403,7 @@ public final class Render {
     /** {@code float getFilmicShoulderScale()} */
     public static float getFilmicShoulderScale() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F969);
+            return (float) Shapes.F_.H.invokeExact(F977);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11330,7 +11412,7 @@ public final class Render {
     /** {@code void setFilmicLinearScale(float scale)} */
     public static void setFilmicLinearScale(float scale) {
         try {
-            Shapes.V_F.H.invokeExact(F970, scale);
+            Shapes.V_F.H.invokeExact(F978, scale);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11339,7 +11421,7 @@ public final class Render {
     /** {@code float getFilmicLinearScale()} */
     public static float getFilmicLinearScale() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F971);
+            return (float) Shapes.F_.H.invokeExact(F979);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11348,7 +11430,7 @@ public final class Render {
     /** {@code void setFilmicLinearAngle(float angle)} */
     public static void setFilmicLinearAngle(float angle) {
         try {
-            Shapes.V_F.H.invokeExact(F972, angle);
+            Shapes.V_F.H.invokeExact(F980, angle);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11357,7 +11439,7 @@ public final class Render {
     /** {@code float getFilmicLinearAngle()} */
     public static float getFilmicLinearAngle() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F973);
+            return (float) Shapes.F_.H.invokeExact(F981);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11366,7 +11448,7 @@ public final class Render {
     /** {@code void setFilmicToeScale(float scale)} */
     public static void setFilmicToeScale(float scale) {
         try {
-            Shapes.V_F.H.invokeExact(F974, scale);
+            Shapes.V_F.H.invokeExact(F982, scale);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11375,7 +11457,7 @@ public final class Render {
     /** {@code float getFilmicToeScale()} */
     public static float getFilmicToeScale() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F975);
+            return (float) Shapes.F_.H.invokeExact(F983);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11384,7 +11466,7 @@ public final class Render {
     /** {@code void setFilmicToeNumerator(float numerator)} */
     public static void setFilmicToeNumerator(float numerator) {
         try {
-            Shapes.V_F.H.invokeExact(F976, numerator);
+            Shapes.V_F.H.invokeExact(F984, numerator);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11393,7 +11475,7 @@ public final class Render {
     /** {@code float getFilmicToeNumerator()} */
     public static float getFilmicToeNumerator() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F977);
+            return (float) Shapes.F_.H.invokeExact(F985);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11402,7 +11484,7 @@ public final class Render {
     /** {@code void setFilmicToeDenominator(float denominator)} */
     public static void setFilmicToeDenominator(float denominator) {
         try {
-            Shapes.V_F.H.invokeExact(F978, denominator);
+            Shapes.V_F.H.invokeExact(F986, denominator);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11411,7 +11493,7 @@ public final class Render {
     /** {@code float getFilmicToeDenominator()} */
     public static float getFilmicToeDenominator() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F979);
+            return (float) Shapes.F_.H.invokeExact(F987);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11420,7 +11502,7 @@ public final class Render {
     /** {@code void setFilmicWhiteLevel(float level)} */
     public static void setFilmicWhiteLevel(float level) {
         try {
-            Shapes.V_F.H.invokeExact(F980, level);
+            Shapes.V_F.H.invokeExact(F988, level);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11429,7 +11511,7 @@ public final class Render {
     /** {@code float getFilmicWhiteLevel()} */
     public static float getFilmicWhiteLevel() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F981);
+            return (float) Shapes.F_.H.invokeExact(F989);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11438,7 +11520,7 @@ public final class Render {
     /** {@code void setFilmicSaturationRecovery(float recovery)} */
     public static void setFilmicSaturationRecovery(float recovery) {
         try {
-            Shapes.V_F.H.invokeExact(F982, recovery);
+            Shapes.V_F.H.invokeExact(F990, recovery);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11447,7 +11529,7 @@ public final class Render {
     /** {@code float getFilmicSaturationRecovery()} */
     public static float getFilmicSaturationRecovery() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F983);
+            return (float) Shapes.F_.H.invokeExact(F991);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11456,7 +11538,7 @@ public final class Render {
     /** {@code void setReinhardContribution(float contribution)} */
     public static void setReinhardContribution(float contribution) {
         try {
-            Shapes.V_F.H.invokeExact(F984, contribution);
+            Shapes.V_F.H.invokeExact(F992, contribution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11465,7 +11547,7 @@ public final class Render {
     /** {@code float getReinhardContribution()} */
     public static float getReinhardContribution() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F985);
+            return (float) Shapes.F_.H.invokeExact(F993);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11474,7 +11556,7 @@ public final class Render {
     /** {@code void setReinhardLumaBasedContribution(float contribution)} */
     public static void setReinhardLumaBasedContribution(float contribution) {
         try {
-            Shapes.V_F.H.invokeExact(F986, contribution);
+            Shapes.V_F.H.invokeExact(F994, contribution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11483,7 +11565,7 @@ public final class Render {
     /** {@code float getReinhardLumaBasedContribution()} */
     public static float getReinhardLumaBasedContribution() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F987);
+            return (float) Shapes.F_.H.invokeExact(F995);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11492,7 +11574,7 @@ public final class Render {
     /** {@code void setACESWithReinhardMix(float mix)} */
     public static void setACESWithReinhardMix(float mix) {
         try {
-            Shapes.V_F.H.invokeExact(F988, mix);
+            Shapes.V_F.H.invokeExact(F996, mix);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11501,7 +11583,7 @@ public final class Render {
     /** {@code float getACESWithReinhardMix()} */
     public static float getACESWithReinhardMix() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F989);
+            return (float) Shapes.F_.H.invokeExact(F997);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11510,7 +11592,7 @@ public final class Render {
     /** {@code void setACESWhiteClip(float clip)} */
     public static void setACESWhiteClip(float clip) {
         try {
-            Shapes.V_F.H.invokeExact(F990, clip);
+            Shapes.V_F.H.invokeExact(F998, clip);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11519,7 +11601,7 @@ public final class Render {
     /** {@code float getACESWhiteClip()} */
     public static float getACESWhiteClip() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F991);
+            return (float) Shapes.F_.H.invokeExact(F999);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11528,7 +11610,7 @@ public final class Render {
     /** {@code void setACESToe(float toe)} */
     public static void setACESToe(float toe) {
         try {
-            Shapes.V_F.H.invokeExact(F992, toe);
+            Shapes.V_F.H.invokeExact(F1000, toe);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11537,7 +11619,7 @@ public final class Render {
     /** {@code float getACESToe()} */
     public static float getACESToe() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F993);
+            return (float) Shapes.F_.H.invokeExact(F1001);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11546,7 +11628,7 @@ public final class Render {
     /** {@code void setACESShoulderAngle(float angle)} */
     public static void setACESShoulderAngle(float angle) {
         try {
-            Shapes.V_F.H.invokeExact(F994, angle);
+            Shapes.V_F.H.invokeExact(F1002, angle);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11555,7 +11637,7 @@ public final class Render {
     /** {@code float getACESShoulderAngle()} */
     public static float getACESShoulderAngle() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F995);
+            return (float) Shapes.F_.H.invokeExact(F1003);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11564,7 +11646,7 @@ public final class Render {
     /** {@code void setACESShoulderStrength(float strength)} */
     public static void setACESShoulderStrength(float strength) {
         try {
-            Shapes.V_F.H.invokeExact(F996, strength);
+            Shapes.V_F.H.invokeExact(F1004, strength);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11573,7 +11655,7 @@ public final class Render {
     /** {@code float getACESShoulderStrength()} */
     public static float getACESShoulderStrength() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F997);
+            return (float) Shapes.F_.H.invokeExact(F1005);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11582,7 +11664,7 @@ public final class Render {
     /** {@code void setACESShoulderLength(float length)} */
     public static void setACESShoulderLength(float length) {
         try {
-            Shapes.V_F.H.invokeExact(F998, length);
+            Shapes.V_F.H.invokeExact(F1006, length);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11591,7 +11673,7 @@ public final class Render {
     /** {@code float getACESShoulderLength()} */
     public static float getACESShoulderLength() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F999);
+            return (float) Shapes.F_.H.invokeExact(F1007);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11600,7 +11682,7 @@ public final class Render {
     /** {@code void setACESWithReinhardWhiteClip(float clip)} */
     public static void setACESWithReinhardWhiteClip(float clip) {
         try {
-            Shapes.V_F.H.invokeExact(F1000, clip);
+            Shapes.V_F.H.invokeExact(F1008, clip);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11609,7 +11691,7 @@ public final class Render {
     /** {@code float getACESWithReinhardWhiteClip()} */
     public static float getACESWithReinhardWhiteClip() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1001);
+            return (float) Shapes.F_.H.invokeExact(F1009);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11618,7 +11700,7 @@ public final class Render {
     /** {@code void setACESWithReinhardToe(float toe)} */
     public static void setACESWithReinhardToe(float toe) {
         try {
-            Shapes.V_F.H.invokeExact(F1002, toe);
+            Shapes.V_F.H.invokeExact(F1010, toe);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11627,7 +11709,7 @@ public final class Render {
     /** {@code float getACESWithReinhardToe()} */
     public static float getACESWithReinhardToe() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1003);
+            return (float) Shapes.F_.H.invokeExact(F1011);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11636,7 +11718,7 @@ public final class Render {
     /** {@code void setACESWithReinhardShoulderAngle(float angle)} */
     public static void setACESWithReinhardShoulderAngle(float angle) {
         try {
-            Shapes.V_F.H.invokeExact(F1004, angle);
+            Shapes.V_F.H.invokeExact(F1012, angle);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11645,7 +11727,7 @@ public final class Render {
     /** {@code float getACESWithReinhardShoulderAngle()} */
     public static float getACESWithReinhardShoulderAngle() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1005);
+            return (float) Shapes.F_.H.invokeExact(F1013);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11654,7 +11736,7 @@ public final class Render {
     /** {@code void setACESWithReinhardShoulderStrength(float strength)} */
     public static void setACESWithReinhardShoulderStrength(float strength) {
         try {
-            Shapes.V_F.H.invokeExact(F1006, strength);
+            Shapes.V_F.H.invokeExact(F1014, strength);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11663,7 +11745,7 @@ public final class Render {
     /** {@code float getACESWithReinhardShoulderStrength()} */
     public static float getACESWithReinhardShoulderStrength() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1007);
+            return (float) Shapes.F_.H.invokeExact(F1015);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11672,7 +11754,7 @@ public final class Render {
     /** {@code void setACESWithReinhardShoulderLength(float length)} */
     public static void setACESWithReinhardShoulderLength(float length) {
         try {
-            Shapes.V_F.H.invokeExact(F1008, length);
+            Shapes.V_F.H.invokeExact(F1016, length);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11681,7 +11763,7 @@ public final class Render {
     /** {@code float getACESWithReinhardShoulderLength()} */
     public static float getACESWithReinhardShoulderLength() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1009);
+            return (float) Shapes.F_.H.invokeExact(F1017);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11690,7 +11772,7 @@ public final class Render {
     /** {@code void setChromaticAberration(bool aberration)} */
     public static void setChromaticAberration(boolean aberration) {
         try {
-            Shapes.V_Z.H.invokeExact(F1010, aberration);
+            Shapes.V_Z.H.invokeExact(F1018, aberration);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11699,7 +11781,7 @@ public final class Render {
     /** {@code bool isChromaticAberration()} */
     public static boolean isChromaticAberration() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1011);
+            return (boolean) Shapes.Z_.H.invokeExact(F1019);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11708,7 +11790,7 @@ public final class Render {
     /** {@code void setChromaticAberrationIntensity(float intensity)} */
     public static void setChromaticAberrationIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F1012, intensity);
+            Shapes.V_F.H.invokeExact(F1020, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11717,7 +11799,7 @@ public final class Render {
     /** {@code float getChromaticAberrationIntensity()} */
     public static float getChromaticAberrationIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1013);
+            return (float) Shapes.F_.H.invokeExact(F1021);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11726,7 +11808,7 @@ public final class Render {
     /** {@code void setChromaticAberrationNoiseIntensity(float intensity)} */
     public static void setChromaticAberrationNoiseIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F1014, intensity);
+            Shapes.V_F.H.invokeExact(F1022, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11735,7 +11817,7 @@ public final class Render {
     /** {@code float getChromaticAberrationNoiseIntensity()} */
     public static float getChromaticAberrationNoiseIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1015);
+            return (float) Shapes.F_.H.invokeExact(F1023);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11744,7 +11826,7 @@ public final class Render {
     /** {@code void setChromaticAberrationSamples(int samples)} */
     public static void setChromaticAberrationSamples(int samples) {
         try {
-            Shapes.V_I.H.invokeExact(F1016, samples);
+            Shapes.V_I.H.invokeExact(F1024, samples);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11753,7 +11835,7 @@ public final class Render {
     /** {@code int getChromaticAberrationSamples()} */
     public static int getChromaticAberrationSamples() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1017);
+            return (int) Shapes.I_.H.invokeExact(F1025);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11762,7 +11844,7 @@ public final class Render {
     /** {@code void setNoise(bool noise)} */
     public static void setNoise(boolean noise) {
         try {
-            Shapes.V_Z.H.invokeExact(F1018, noise);
+            Shapes.V_Z.H.invokeExact(F1026, noise);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11771,7 +11853,7 @@ public final class Render {
     /** {@code bool isNoise()} */
     public static boolean isNoise() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1019);
+            return (boolean) Shapes.Z_.H.invokeExact(F1027);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11780,7 +11862,7 @@ public final class Render {
     /** {@code void setNoiseIntensity(float intensity)} */
     public static void setNoiseIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F1020, intensity);
+            Shapes.V_F.H.invokeExact(F1028, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11789,7 +11871,7 @@ public final class Render {
     /** {@code float getNoiseIntensity()} */
     public static float getNoiseIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1021);
+            return (float) Shapes.F_.H.invokeExact(F1029);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11798,7 +11880,7 @@ public final class Render {
     /** {@code void setVignetteMask(bool mask)} */
     public static void setVignetteMask(boolean mask) {
         try {
-            Shapes.V_Z.H.invokeExact(F1022, mask);
+            Shapes.V_Z.H.invokeExact(F1030, mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11807,7 +11889,7 @@ public final class Render {
     /** {@code bool isVignetteMask()} */
     public static boolean isVignetteMask() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1023);
+            return (boolean) Shapes.Z_.H.invokeExact(F1031);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11816,7 +11898,7 @@ public final class Render {
     /** {@code void setVignetteMaskIntensity(float intensity)} */
     public static void setVignetteMaskIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F1024, intensity);
+            Shapes.V_F.H.invokeExact(F1032, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11825,7 +11907,7 @@ public final class Render {
     /** {@code float getVignetteMaskIntensity()} */
     public static float getVignetteMaskIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1025);
+            return (float) Shapes.F_.H.invokeExact(F1033);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11834,7 +11916,7 @@ public final class Render {
     /** {@code void setVignetteMaskPower(float power)} */
     public static void setVignetteMaskPower(float power) {
         try {
-            Shapes.V_F.H.invokeExact(F1026, power);
+            Shapes.V_F.H.invokeExact(F1034, power);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11843,7 +11925,7 @@ public final class Render {
     /** {@code float getVignetteMaskPower()} */
     public static float getVignetteMaskPower() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1027);
+            return (float) Shapes.F_.H.invokeExact(F1035);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11852,7 +11934,7 @@ public final class Render {
     /** {@code void setVignetteMaskTexturePath(const char * path)} */
     public static void setVignetteMaskTexturePath(String path) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1028, s.utf8(path));
+            Shapes.V_A.H.invokeExact(F1036, s.utf8(path));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11861,7 +11943,7 @@ public final class Render {
     /** {@code const char * getVignetteMaskTexturePath()} */
     public static String getVignetteMaskTexturePath() {
         try {
-            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F1029));
+            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F1037));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11870,7 +11952,7 @@ public final class Render {
     /** {@code void setCross(bool cross)} */
     public static void setCross(boolean cross) {
         try {
-            Shapes.V_Z.H.invokeExact(F1030, cross);
+            Shapes.V_Z.H.invokeExact(F1038, cross);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11879,7 +11961,7 @@ public final class Render {
     /** {@code bool isCross()} */
     public static boolean isCross() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1031);
+            return (boolean) Shapes.Z_.H.invokeExact(F1039);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11888,7 +11970,7 @@ public final class Render {
     /** {@code void setCrossShafts(int shafts)} */
     public static void setCrossShafts(int shafts) {
         try {
-            Shapes.V_I.H.invokeExact(F1032, shafts);
+            Shapes.V_I.H.invokeExact(F1040, shafts);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11897,7 +11979,7 @@ public final class Render {
     /** {@code int getCrossShafts()} */
     public static int getCrossShafts() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1033);
+            return (int) Shapes.I_.H.invokeExact(F1041);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11906,7 +11988,7 @@ public final class Render {
     /** {@code void setCrossLength(float length)} */
     public static void setCrossLength(float length) {
         try {
-            Shapes.V_F.H.invokeExact(F1034, length);
+            Shapes.V_F.H.invokeExact(F1042, length);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11915,7 +11997,7 @@ public final class Render {
     /** {@code float getCrossLength()} */
     public static float getCrossLength() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1035);
+            return (float) Shapes.F_.H.invokeExact(F1043);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11924,7 +12006,7 @@ public final class Render {
     /** {@code void setCrossScale(float scale)} */
     public static void setCrossScale(float scale) {
         try {
-            Shapes.V_F.H.invokeExact(F1036, scale);
+            Shapes.V_F.H.invokeExact(F1044, scale);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11933,7 +12015,7 @@ public final class Render {
     /** {@code float getCrossScale()} */
     public static float getCrossScale() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1037);
+            return (float) Shapes.F_.H.invokeExact(F1045);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11942,7 +12024,7 @@ public final class Render {
     /** {@code void setCrossAngle(float angle)} */
     public static void setCrossAngle(float angle) {
         try {
-            Shapes.V_F.H.invokeExact(F1038, angle);
+            Shapes.V_F.H.invokeExact(F1046, angle);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11951,7 +12033,7 @@ public final class Render {
     /** {@code float getCrossAngle()} */
     public static float getCrossAngle() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1039);
+            return (float) Shapes.F_.H.invokeExact(F1047);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11960,7 +12042,7 @@ public final class Render {
     /** {@code void setCrossThreshold(float threshold)} */
     public static void setCrossThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F1040, threshold);
+            Shapes.V_F.H.invokeExact(F1048, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11969,7 +12051,7 @@ public final class Render {
     /** {@code float getCrossThreshold()} */
     public static float getCrossThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1041);
+            return (float) Shapes.F_.H.invokeExact(F1049);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11978,7 +12060,7 @@ public final class Render {
     /** {@code void setCrossColor(const Math::vec4 & color)} */
     public static void setCrossColor(Vec4f color) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1042, s.in(Vec4f.CODEC, color));
+            Shapes.V_A.H.invokeExact(F1050, s.in(Vec4f.CODEC, color));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11987,7 +12069,7 @@ public final class Render {
     /** {@code Math::vec4 getCrossColor()} */
     public static Vec4f getCrossColor() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1043, (SegmentAllocator) s), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1051, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -11996,7 +12078,7 @@ public final class Render {
     /** {@code void setLens(bool lens)} */
     public static void setLens(boolean lens) {
         try {
-            Shapes.V_Z.H.invokeExact(F1044, lens);
+            Shapes.V_Z.H.invokeExact(F1052, lens);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12005,7 +12087,7 @@ public final class Render {
     /** {@code bool isLens()} */
     public static boolean isLens() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1045);
+            return (boolean) Shapes.Z_.H.invokeExact(F1053);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12014,7 +12096,7 @@ public final class Render {
     /** {@code void setLensScale(float scale)} */
     public static void setLensScale(float scale) {
         try {
-            Shapes.V_F.H.invokeExact(F1046, scale);
+            Shapes.V_F.H.invokeExact(F1054, scale);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12023,7 +12105,7 @@ public final class Render {
     /** {@code float getLensScale()} */
     public static float getLensScale() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1047);
+            return (float) Shapes.F_.H.invokeExact(F1055);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12032,7 +12114,7 @@ public final class Render {
     /** {@code void setLensLength(float length)} */
     public static void setLensLength(float length) {
         try {
-            Shapes.V_F.H.invokeExact(F1048, length);
+            Shapes.V_F.H.invokeExact(F1056, length);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12041,7 +12123,7 @@ public final class Render {
     /** {@code float getLensLength()} */
     public static float getLensLength() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1049);
+            return (float) Shapes.F_.H.invokeExact(F1057);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12050,7 +12132,7 @@ public final class Render {
     /** {@code void setLensRadius(float radius)} */
     public static void setLensRadius(float radius) {
         try {
-            Shapes.V_F.H.invokeExact(F1050, radius);
+            Shapes.V_F.H.invokeExact(F1058, radius);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12059,7 +12141,7 @@ public final class Render {
     /** {@code float getLensRadius()} */
     public static float getLensRadius() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1051);
+            return (float) Shapes.F_.H.invokeExact(F1059);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12068,7 +12150,7 @@ public final class Render {
     /** {@code void setLensThreshold(float threshold)} */
     public static void setLensThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F1052, threshold);
+            Shapes.V_F.H.invokeExact(F1060, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12077,7 +12159,7 @@ public final class Render {
     /** {@code float getLensThreshold()} */
     public static float getLensThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1053);
+            return (float) Shapes.F_.H.invokeExact(F1061);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12086,7 +12168,7 @@ public final class Render {
     /** {@code void setLensColor(const Math::vec4 & color)} */
     public static void setLensColor(Vec4f color) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1054, s.in(Vec4f.CODEC, color));
+            Shapes.V_A.H.invokeExact(F1062, s.in(Vec4f.CODEC, color));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12095,7 +12177,7 @@ public final class Render {
     /** {@code Math::vec4 getLensColor()} */
     public static Vec4f getLensColor() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1055, (SegmentAllocator) s), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1063, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12104,7 +12186,7 @@ public final class Render {
     /** {@code void setLensDispersion(const Math::vec3 & dispersion)} */
     public static void setLensDispersion(Vec3f dispersion) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1056, s.in(Vec3f.CODEC, dispersion));
+            Shapes.V_A.H.invokeExact(F1064, s.in(Vec3f.CODEC, dispersion));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12113,7 +12195,7 @@ public final class Render {
     /** {@code Math::vec3 getLensDispersion()} */
     public static Vec3f getLensDispersion() {
         try (Scratch s = Scratch.push()) {
-            return Vec3f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1057, (SegmentAllocator) s), 0);
+            return Vec3f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1065, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12122,7 +12204,7 @@ public final class Render {
     /** {@code void setWireframeColor(const Math::vec4 & color)} */
     public static void setWireframeColor(Vec4f color) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1058, s.in(Vec4f.CODEC, color));
+            Shapes.V_A.H.invokeExact(F1066, s.in(Vec4f.CODEC, color));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12131,7 +12213,7 @@ public final class Render {
     /** {@code Math::vec4 getWireframeColor()} */
     public static Vec4f getWireframeColor() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1059, (SegmentAllocator) s), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1067, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12140,7 +12222,7 @@ public final class Render {
     /** {@code void setBackgroundColor(const Math::vec4 & color)} */
     public static void setBackgroundColor(Vec4f color) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1060, s.in(Vec4f.CODEC, color));
+            Shapes.V_A.H.invokeExact(F1068, s.in(Vec4f.CODEC, color));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12149,7 +12231,7 @@ public final class Render {
     /** {@code Math::vec4 getBackgroundColor()} */
     public static Vec4f getBackgroundColor() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1061, (SegmentAllocator) s), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1069, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12158,7 +12240,7 @@ public final class Render {
     /** {@code void setFadeColor(const Math::vec4 & color)} */
     public static void setFadeColor(Vec4f color) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1062, s.in(Vec4f.CODEC, color));
+            Shapes.V_A.H.invokeExact(F1070, s.in(Vec4f.CODEC, color));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12167,7 +12249,7 @@ public final class Render {
     /** {@code Math::vec4 getFadeColor()} */
     public static Vec4f getFadeColor() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1063, (SegmentAllocator) s), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1071, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12176,7 +12258,7 @@ public final class Render {
     /** {@code void setWireframeAntialiasing(bool antialiasing)} */
     public static void setWireframeAntialiasing(boolean antialiasing) {
         try {
-            Shapes.V_Z.H.invokeExact(F1064, antialiasing);
+            Shapes.V_Z.H.invokeExact(F1072, antialiasing);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12185,7 +12267,7 @@ public final class Render {
     /** {@code bool isWireframeAntialiasing()} */
     public static boolean isWireframeAntialiasing() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1065);
+            return (boolean) Shapes.Z_.H.invokeExact(F1073);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12194,7 +12276,7 @@ public final class Render {
     /** {@code void setFfpAntialiasingLines(bool lines)} */
     public static void setFfpAntialiasingLines(boolean lines) {
         try {
-            Shapes.V_Z.H.invokeExact(F1066, lines);
+            Shapes.V_Z.H.invokeExact(F1074, lines);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12203,7 +12285,7 @@ public final class Render {
     /** {@code bool isFfpAntialiasingLines()} */
     public static boolean isFfpAntialiasingLines() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1067);
+            return (boolean) Shapes.Z_.H.invokeExact(F1075);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12212,7 +12294,7 @@ public final class Render {
     /** {@code void setColorCorrectionBrightness(float brightness)} */
     public static void setColorCorrectionBrightness(float brightness) {
         try {
-            Shapes.V_F.H.invokeExact(F1068, brightness);
+            Shapes.V_F.H.invokeExact(F1076, brightness);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12221,7 +12303,7 @@ public final class Render {
     /** {@code float getColorCorrectionBrightness()} */
     public static float getColorCorrectionBrightness() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1069);
+            return (float) Shapes.F_.H.invokeExact(F1077);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12230,7 +12312,7 @@ public final class Render {
     /** {@code void setColorCorrectionContrast(float contrast)} */
     public static void setColorCorrectionContrast(float contrast) {
         try {
-            Shapes.V_F.H.invokeExact(F1070, contrast);
+            Shapes.V_F.H.invokeExact(F1078, contrast);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12239,7 +12321,7 @@ public final class Render {
     /** {@code float getColorCorrectionContrast()} */
     public static float getColorCorrectionContrast() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1071);
+            return (float) Shapes.F_.H.invokeExact(F1079);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12248,7 +12330,7 @@ public final class Render {
     /** {@code void setColorCorrectionGamma(float gamma)} */
     public static void setColorCorrectionGamma(float gamma) {
         try {
-            Shapes.V_F.H.invokeExact(F1072, gamma);
+            Shapes.V_F.H.invokeExact(F1080, gamma);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12257,7 +12339,7 @@ public final class Render {
     /** {@code float getColorCorrectionGamma()} */
     public static float getColorCorrectionGamma() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1073);
+            return (float) Shapes.F_.H.invokeExact(F1081);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12266,7 +12348,7 @@ public final class Render {
     /** {@code void setColorCorrectionWhite(const Math::vec4 & white)} */
     public static void setColorCorrectionWhite(Vec4f white) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1074, s.in(Vec4f.CODEC, white));
+            Shapes.V_A.H.invokeExact(F1082, s.in(Vec4f.CODEC, white));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12275,7 +12357,7 @@ public final class Render {
     /** {@code Math::vec4 getColorCorrectionWhite()} */
     public static Vec4f getColorCorrectionWhite() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1075, (SegmentAllocator) s), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1083, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12284,7 +12366,7 @@ public final class Render {
     /** {@code int setColorCorrectionLUTImage(const Ptr<Image> & image)} */
     public static int setColorCorrectionLUTImage(Image image) {
         try (Scratch s = Scratch.push()) {
-            return (int) Shapes.I_A.H.invokeExact(F1076, s.cell(image));
+            return (int) Shapes.I_A.H.invokeExact(F1084, s.cell(image));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12294,7 +12376,7 @@ public final class Render {
     public static int getColorCorrectionLUTImage(Ref<Image> image) {
         try (Scratch s = Scratch.push()) {
             MemorySegment image_ = s.inout(NativeObject.codec(), image);
-            int result = (int) Shapes.I_A.H.invokeExact(F1077, image_);
+            int result = (int) Shapes.I_A.H.invokeExact(F1085, image_);
             s.finish(NativeObject.codec(), image_, image);
             return result;
         } catch (Throwable t) {
@@ -12305,7 +12387,7 @@ public final class Render {
     /** {@code void setColorCorrectionLUTPath(const char * path)} */
     public static void setColorCorrectionLUTPath(String path) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1078, s.utf8(path));
+            Shapes.V_A.H.invokeExact(F1086, s.utf8(path));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12314,7 +12396,7 @@ public final class Render {
     /** {@code const char * getColorCorrectionLUTPath()} */
     public static String getColorCorrectionLUTPath() {
         try {
-            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F1079));
+            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F1087));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12323,7 +12405,7 @@ public final class Render {
     /** {@code void setColorCorrectionPreserveSaturation(bool saturation)} */
     public static void setColorCorrectionPreserveSaturation(boolean saturation) {
         try {
-            Shapes.V_Z.H.invokeExact(F1080, saturation);
+            Shapes.V_Z.H.invokeExact(F1088, saturation);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12332,7 +12414,7 @@ public final class Render {
     /** {@code bool isColorCorrectionPreserveSaturation()} */
     public static boolean isColorCorrectionPreserveSaturation() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1081);
+            return (boolean) Shapes.Z_.H.invokeExact(F1089);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12341,7 +12423,7 @@ public final class Render {
     /** {@code void setColorCorrectionByCurves(bool curves)} */
     public static void setColorCorrectionByCurves(boolean curves) {
         try {
-            Shapes.V_Z.H.invokeExact(F1082, curves);
+            Shapes.V_Z.H.invokeExact(F1090, curves);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12350,7 +12432,7 @@ public final class Render {
     /** {@code bool isColorCorrectionByCurves()} */
     public static boolean isColorCorrectionByCurves() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1083);
+            return (boolean) Shapes.Z_.H.invokeExact(F1091);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12359,7 +12441,7 @@ public final class Render {
     /** {@code void setColorCorrectionSaturationPerColor(bool color)} */
     public static void setColorCorrectionSaturationPerColor(boolean color) {
         try {
-            Shapes.V_Z.H.invokeExact(F1084, color);
+            Shapes.V_Z.H.invokeExact(F1092, color);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12368,7 +12450,7 @@ public final class Render {
     /** {@code bool isColorCorrectionSaturationPerColor()} */
     public static boolean isColorCorrectionSaturationPerColor() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1085);
+            return (boolean) Shapes.Z_.H.invokeExact(F1093);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12377,7 +12459,7 @@ public final class Render {
     /** {@code void setColorCorrectionHuePerColor(bool color)} */
     public static void setColorCorrectionHuePerColor(boolean color) {
         try {
-            Shapes.V_Z.H.invokeExact(F1086, color);
+            Shapes.V_Z.H.invokeExact(F1094, color);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12386,7 +12468,7 @@ public final class Render {
     /** {@code bool isColorCorrectionHuePerColor()} */
     public static boolean isColorCorrectionHuePerColor() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1087);
+            return (boolean) Shapes.Z_.H.invokeExact(F1095);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12395,7 +12477,7 @@ public final class Render {
     /** {@code void setMultithreaded(bool multithreaded)} */
     public static void setMultithreaded(boolean multithreaded) {
         try {
-            Shapes.V_Z.H.invokeExact(F1088, multithreaded);
+            Shapes.V_Z.H.invokeExact(F1096, multithreaded);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12404,7 +12486,7 @@ public final class Render {
     /** {@code bool isMultithreaded()} */
     public static boolean isMultithreaded() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1089);
+            return (boolean) Shapes.Z_.H.invokeExact(F1097);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12414,7 +12496,7 @@ public final class Render {
     public static TextureRamp getColorCorrectionRamp() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1090, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1098, r);
             return (TextureRamp) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -12424,7 +12506,7 @@ public final class Render {
     /** {@code void resetColorCorrectionRamp()} */
     public static void resetColorCorrectionRamp() {
         try {
-            Shapes.V_.H.invokeExact(F1091);
+            Shapes.V_.H.invokeExact(F1099);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12433,7 +12515,7 @@ public final class Render {
     /** {@code void resetColorCorrectionSaturationRamp()} */
     public static void resetColorCorrectionSaturationRamp() {
         try {
-            Shapes.V_.H.invokeExact(F1092);
+            Shapes.V_.H.invokeExact(F1100);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12442,7 +12524,7 @@ public final class Render {
     /** {@code void setColorCorrectionSaturationIndex(int index, float value)} */
     public static void setColorCorrectionSaturationIndex(int index, float value) {
         try {
-            Shapes.V_IF.H.invokeExact(F1093, index, value);
+            Shapes.V_IF.H.invokeExact(F1101, index, value);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12451,7 +12533,7 @@ public final class Render {
     /** {@code float getColorCorrectionSaturationIndex(int index)} */
     public static float getColorCorrectionSaturationIndex(int index) {
         try {
-            return (float) Shapes.F_I.H.invokeExact(F1094, index);
+            return (float) Shapes.F_I.H.invokeExact(F1102, index);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12460,7 +12542,7 @@ public final class Render {
     /** {@code void setColorCorrectionHueShiftIndex(int index, float value)} */
     public static void setColorCorrectionHueShiftIndex(int index, float value) {
         try {
-            Shapes.V_IF.H.invokeExact(F1095, index, value);
+            Shapes.V_IF.H.invokeExact(F1103, index, value);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12469,7 +12551,7 @@ public final class Render {
     /** {@code float getColorCorrectionHueShiftIndex(int index)} */
     public static float getColorCorrectionHueShiftIndex(int index) {
         try {
-            return (float) Shapes.F_I.H.invokeExact(F1096, index);
+            return (float) Shapes.F_I.H.invokeExact(F1104, index);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12478,7 +12560,7 @@ public final class Render {
     /** {@code void setEnvironment(bool environment)} */
     public static void setEnvironment(boolean environment) {
         try {
-            Shapes.V_Z.H.invokeExact(F1097, environment);
+            Shapes.V_Z.H.invokeExact(F1105, environment);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12487,7 +12569,7 @@ public final class Render {
     /** {@code bool isEnvironment()} */
     public static boolean isEnvironment() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1098);
+            return (boolean) Shapes.Z_.H.invokeExact(F1106);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12496,7 +12578,7 @@ public final class Render {
     /** {@code void setEnvironmentDitherScale(float scale)} */
     public static void setEnvironmentDitherScale(float scale) {
         try {
-            Shapes.V_F.H.invokeExact(F1099, scale);
+            Shapes.V_F.H.invokeExact(F1107, scale);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12505,7 +12587,7 @@ public final class Render {
     /** {@code float getEnvironmentDitherScale()} */
     public static float getEnvironmentDitherScale() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1100);
+            return (float) Shapes.F_.H.invokeExact(F1108);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12514,7 +12596,7 @@ public final class Render {
     /** {@code void setEnvironmentHazeDitherScale(float scale)} */
     public static void setEnvironmentHazeDitherScale(float scale) {
         try {
-            Shapes.V_F.H.invokeExact(F1101, scale);
+            Shapes.V_F.H.invokeExact(F1109, scale);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12523,7 +12605,7 @@ public final class Render {
     /** {@code float getEnvironmentHazeDitherScale()} */
     public static float getEnvironmentHazeDitherScale() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1102);
+            return (float) Shapes.F_.H.invokeExact(F1110);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12532,7 +12614,7 @@ public final class Render {
     /** {@code void setEnvironmentHemisphere(bool hemisphere)} */
     public static void setEnvironmentHemisphere(boolean hemisphere) {
         try {
-            Shapes.V_Z.H.invokeExact(F1103, hemisphere);
+            Shapes.V_Z.H.invokeExact(F1111, hemisphere);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12541,7 +12623,7 @@ public final class Render {
     /** {@code bool isEnvironmentHemisphere()} */
     public static boolean isEnvironmentHemisphere() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1104);
+            return (boolean) Shapes.Z_.H.invokeExact(F1112);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12550,7 +12632,7 @@ public final class Render {
     /** {@code void setEnvironmentHazeMode(int mode)} */
     public static void setEnvironmentHazeMode(int mode) {
         try {
-            Shapes.V_I.H.invokeExact(F1105, mode);
+            Shapes.V_I.H.invokeExact(F1113, mode);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12559,7 +12641,7 @@ public final class Render {
     /** {@code int getEnvironmentHazeMode()} */
     public static int getEnvironmentHazeMode() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1106);
+            return (int) Shapes.I_.H.invokeExact(F1114);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12568,7 +12650,7 @@ public final class Render {
     /** {@code void setEnvironmentHazeGradient(int gradient)} */
     public static void setEnvironmentHazeGradient(int gradient) {
         try {
-            Shapes.V_I.H.invokeExact(F1107, gradient);
+            Shapes.V_I.H.invokeExact(F1115, gradient);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12577,7 +12659,7 @@ public final class Render {
     /** {@code int getEnvironmentHazeGradient()} */
     public static int getEnvironmentHazeGradient() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1108);
+            return (int) Shapes.I_.H.invokeExact(F1116);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12586,7 +12668,7 @@ public final class Render {
     /** {@code void setEnvironmentHazeResolution(int resolution)} */
     public static void setEnvironmentHazeResolution(int resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F1109, resolution);
+            Shapes.V_I.H.invokeExact(F1117, resolution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12595,7 +12677,7 @@ public final class Render {
     /** {@code int getEnvironmentHazeResolution()} */
     public static int getEnvironmentHazeResolution() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1110);
+            return (int) Shapes.I_.H.invokeExact(F1118);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12604,7 +12686,7 @@ public final class Render {
     /** {@code void setEnvironmentHazeScreenSpaceGlobalIllumination(bool illumination)} */
     public static void setEnvironmentHazeScreenSpaceGlobalIllumination(boolean illumination) {
         try {
-            Shapes.V_Z.H.invokeExact(F1111, illumination);
+            Shapes.V_Z.H.invokeExact(F1119, illumination);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12613,7 +12695,7 @@ public final class Render {
     /** {@code bool isEnvironmentHazeScreenSpaceGlobalIllumination()} */
     public static boolean isEnvironmentHazeScreenSpaceGlobalIllumination() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1112);
+            return (boolean) Shapes.Z_.H.invokeExact(F1120);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12622,7 +12704,7 @@ public final class Render {
     /** {@code void setEnvironmentHazeScreenSpaceGlobalIlluminationDistanceMin(float val)} */
     public static void setEnvironmentHazeScreenSpaceGlobalIlluminationDistanceMin(float val) {
         try {
-            Shapes.V_F.H.invokeExact(F1113, val);
+            Shapes.V_F.H.invokeExact(F1121, val);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12631,7 +12713,7 @@ public final class Render {
     /** {@code float getEnvironmentHazeScreenSpaceGlobalIlluminationDistanceMin()} */
     public static float getEnvironmentHazeScreenSpaceGlobalIlluminationDistanceMin() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1114);
+            return (float) Shapes.F_.H.invokeExact(F1122);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12640,7 +12722,7 @@ public final class Render {
     /** {@code void setEnvironmentHazeScreenSpaceGlobalIlluminationDistanceMax(float val)} */
     public static void setEnvironmentHazeScreenSpaceGlobalIlluminationDistanceMax(float val) {
         try {
-            Shapes.V_F.H.invokeExact(F1115, val);
+            Shapes.V_F.H.invokeExact(F1123, val);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12649,7 +12731,7 @@ public final class Render {
     /** {@code float getEnvironmentHazeScreenSpaceGlobalIlluminationDistanceMax()} */
     public static float getEnvironmentHazeScreenSpaceGlobalIlluminationDistanceMax() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1116);
+            return (float) Shapes.F_.H.invokeExact(F1124);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12658,7 +12740,7 @@ public final class Render {
     /** {@code void setEnvironmentHazeTemporalFilter(bool filter)} */
     public static void setEnvironmentHazeTemporalFilter(boolean filter) {
         try {
-            Shapes.V_Z.H.invokeExact(F1117, filter);
+            Shapes.V_Z.H.invokeExact(F1125, filter);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12667,7 +12749,7 @@ public final class Render {
     /** {@code bool isEnvironmentHazeTemporalFilter()} */
     public static boolean isEnvironmentHazeTemporalFilter() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1118);
+            return (boolean) Shapes.Z_.H.invokeExact(F1126);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12676,7 +12758,7 @@ public final class Render {
     /** {@code void setEnvironmentHazeColorizationThreshold(float threshold)} */
     public static void setEnvironmentHazeColorizationThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F1119, threshold);
+            Shapes.V_F.H.invokeExact(F1127, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12685,7 +12767,7 @@ public final class Render {
     /** {@code float getEnvironmentHazeColorizationThreshold()} */
     public static float getEnvironmentHazeColorizationThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1120);
+            return (float) Shapes.F_.H.invokeExact(F1128);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12694,7 +12776,7 @@ public final class Render {
     /** {@code void setEnvironmentHazeColorizationIntensity(float intensity)} */
     public static void setEnvironmentHazeColorizationIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F1121, intensity);
+            Shapes.V_F.H.invokeExact(F1129, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12703,7 +12785,7 @@ public final class Render {
     /** {@code float getEnvironmentHazeColorizationIntensity()} */
     public static float getEnvironmentHazeColorizationIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1122);
+            return (float) Shapes.F_.H.invokeExact(F1130);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12712,7 +12794,7 @@ public final class Render {
     /** {@code void setEnvironmentCubemapBlendMode(int mode)} */
     public static void setEnvironmentCubemapBlendMode(int mode) {
         try {
-            Shapes.V_I.H.invokeExact(F1123, mode);
+            Shapes.V_I.H.invokeExact(F1131, mode);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12721,7 +12803,7 @@ public final class Render {
     /** {@code int getEnvironmentCubemapBlendMode()} */
     public static int getEnvironmentCubemapBlendMode() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1124);
+            return (int) Shapes.I_.H.invokeExact(F1132);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12730,7 +12812,7 @@ public final class Render {
     /** {@code void setEnvironmentGGXMipmapsQuality(Render::GGX_MIPMAPS_QUALITY quality)} */
     public static void setEnvironmentGGXMipmapsQuality(Render.GGX_MIPMAPS_QUALITY quality) {
         try {
-            Shapes.V_I.H.invokeExact(F1125, quality.value());
+            Shapes.V_I.H.invokeExact(F1133, quality.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12739,7 +12821,7 @@ public final class Render {
     /** {@code Render::GGX_MIPMAPS_QUALITY getEnvironmentGGXMipmapsQuality()} */
     public static Render.GGX_MIPMAPS_QUALITY getEnvironmentGGXMipmapsQuality() {
         try {
-            return Render.GGX_MIPMAPS_QUALITY.of((int) Shapes.I_.H.invokeExact(F1126));
+            return Render.GGX_MIPMAPS_QUALITY.of((int) Shapes.I_.H.invokeExact(F1134));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12748,7 +12830,7 @@ public final class Render {
     /** {@code void setScreenSpaceShadowShaftsMode(int mode)} */
     public static void setScreenSpaceShadowShaftsMode(int mode) {
         try {
-            Shapes.V_I.H.invokeExact(F1127, mode);
+            Shapes.V_I.H.invokeExact(F1135, mode);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12757,7 +12839,7 @@ public final class Render {
     /** {@code int getScreenSpaceShadowShaftsMode()} */
     public static int getScreenSpaceShadowShaftsMode() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1128);
+            return (int) Shapes.I_.H.invokeExact(F1136);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12766,7 +12848,7 @@ public final class Render {
     /** {@code void setScreenSpaceShadowShaftsResolution(int resolution)} */
     public static void setScreenSpaceShadowShaftsResolution(int resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F1129, resolution);
+            Shapes.V_I.H.invokeExact(F1137, resolution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12775,7 +12857,7 @@ public final class Render {
     /** {@code int getScreenSpaceShadowShaftsResolution()} */
     public static int getScreenSpaceShadowShaftsResolution() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1130);
+            return (int) Shapes.I_.H.invokeExact(F1138);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12784,7 +12866,7 @@ public final class Render {
     /** {@code void setScreenSpaceShadowShaftsQuality(int quality)} */
     public static void setScreenSpaceShadowShaftsQuality(int quality) {
         try {
-            Shapes.V_I.H.invokeExact(F1131, quality);
+            Shapes.V_I.H.invokeExact(F1139, quality);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12793,7 +12875,7 @@ public final class Render {
     /** {@code int getScreenSpaceShadowShaftsQuality()} */
     public static int getScreenSpaceShadowShaftsQuality() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1132);
+            return (int) Shapes.I_.H.invokeExact(F1140);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12802,7 +12884,7 @@ public final class Render {
     /** {@code void setScreenSpaceShadowShaftsLength(float length)} */
     public static void setScreenSpaceShadowShaftsLength(float length) {
         try {
-            Shapes.V_F.H.invokeExact(F1133, length);
+            Shapes.V_F.H.invokeExact(F1141, length);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12811,7 +12893,7 @@ public final class Render {
     /** {@code float getScreenSpaceShadowShaftsLength()} */
     public static float getScreenSpaceShadowShaftsLength() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1134);
+            return (float) Shapes.F_.H.invokeExact(F1142);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12821,7 +12903,7 @@ public final class Render {
     public static RenderEnvironmentPreset getEnvironmentPreset(int num) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AI.H.invokeExact(F1135, r, num);
+            MemorySegment ignored = (MemorySegment) Shapes.A_AI.H.invokeExact(F1143, r, num);
             return (RenderEnvironmentPreset) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -12831,7 +12913,7 @@ public final class Render {
     /** {@code Math::vec4 getEnvironmentHazeColor()} */
     public static Vec4f getEnvironmentHazeColor() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1136, (SegmentAllocator) s), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1144, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12840,7 +12922,7 @@ public final class Render {
     /** {@code float getEnvironmentHazeMaxDistance()} */
     public static float getEnvironmentHazeMaxDistance() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1137);
+            return (float) Shapes.F_.H.invokeExact(F1145);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12849,7 +12931,7 @@ public final class Render {
     /** {@code float getEnvironmentHazeDensity()} */
     public static float getEnvironmentHazeDensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1138);
+            return (float) Shapes.F_.H.invokeExact(F1146);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12858,7 +12940,7 @@ public final class Render {
     /** {@code float getEnvironmentHazePhysicalStartHeight()} */
     public static float getEnvironmentHazePhysicalStartHeight() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1139);
+            return (float) Shapes.F_.H.invokeExact(F1147);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12867,7 +12949,7 @@ public final class Render {
     /** {@code float getEnvironmentHazePhysicalHalfVisibilityDistance()} */
     public static float getEnvironmentHazePhysicalHalfVisibilityDistance() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1140);
+            return (float) Shapes.F_.H.invokeExact(F1148);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12876,7 +12958,7 @@ public final class Render {
     /** {@code float getEnvironmentHazePhysicalHalfFalloffHeight()} */
     public static float getEnvironmentHazePhysicalHalfFalloffHeight() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1141);
+            return (float) Shapes.F_.H.invokeExact(F1149);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12885,7 +12967,7 @@ public final class Render {
     /** {@code float getEnvironmentHazePhysicalAmbientLightIntensity()} */
     public static float getEnvironmentHazePhysicalAmbientLightIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1142);
+            return (float) Shapes.F_.H.invokeExact(F1150);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12894,7 +12976,7 @@ public final class Render {
     /** {@code float getEnvironmentHazePhysicalAmbientColorSaturation()} */
     public static float getEnvironmentHazePhysicalAmbientColorSaturation() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1143);
+            return (float) Shapes.F_.H.invokeExact(F1151);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12903,7 +12985,7 @@ public final class Render {
     /** {@code float getEnvironmentHazePhysicalSunLightIntensity()} */
     public static float getEnvironmentHazePhysicalSunLightIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1144);
+            return (float) Shapes.F_.H.invokeExact(F1152);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12912,7 +12994,7 @@ public final class Render {
     /** {@code float getEnvironmentHazePhysicalSunColorSaturation()} */
     public static float getEnvironmentHazePhysicalSunColorSaturation() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1145);
+            return (float) Shapes.F_.H.invokeExact(F1153);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12921,7 +13003,7 @@ public final class Render {
     /** {@code float getEnvironmentHazeScatteringMieIntensity()} */
     public static float getEnvironmentHazeScatteringMieIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1146);
+            return (float) Shapes.F_.H.invokeExact(F1154);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12930,7 +13012,7 @@ public final class Render {
     /** {@code float getEnvironmentHazeScatteringMieFrontSideIntensity()} */
     public static float getEnvironmentHazeScatteringMieFrontSideIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1147);
+            return (float) Shapes.F_.H.invokeExact(F1155);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12939,7 +13021,7 @@ public final class Render {
     /** {@code float getEnvironmentHazeScatteringMieFresnelPower()} */
     public static float getEnvironmentHazeScatteringMieFresnelPower() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1148);
+            return (float) Shapes.F_.H.invokeExact(F1156);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12948,7 +13030,7 @@ public final class Render {
     /** {@code float getEnvironmentAmbientIntensity()} */
     public static float getEnvironmentAmbientIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1149);
+            return (float) Shapes.F_.H.invokeExact(F1157);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12957,7 +13039,7 @@ public final class Render {
     /** {@code float getEnvironmentReflectionIntensity()} */
     public static float getEnvironmentReflectionIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1150);
+            return (float) Shapes.F_.H.invokeExact(F1158);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12966,7 +13048,7 @@ public final class Render {
     /** {@code float getEnvironmentSkyIntensity()} */
     public static float getEnvironmentSkyIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1151);
+            return (float) Shapes.F_.H.invokeExact(F1159);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12975,7 +13057,7 @@ public final class Render {
     /** {@code float getEnvironmentSunAngularSize()} */
     public static float getEnvironmentSunAngularSize() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1152);
+            return (float) Shapes.F_.H.invokeExact(F1160);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12984,7 +13066,7 @@ public final class Render {
     /** {@code float getEnvironmentMoonAngularSize()} */
     public static float getEnvironmentMoonAngularSize() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1153);
+            return (float) Shapes.F_.H.invokeExact(F1161);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -12993,7 +13075,7 @@ public final class Render {
     /** {@code void setSkyRotation(const Math::quat & rotation)} */
     public static void setSkyRotation(Quat rotation) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1154, s.in(Quat.CODEC, rotation));
+            Shapes.V_A.H.invokeExact(F1162, s.in(Quat.CODEC, rotation));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13002,7 +13084,7 @@ public final class Render {
     /** {@code Math::quat getSkyRotation()} */
     public static Quat getSkyRotation() {
         try (Scratch s = Scratch.push()) {
-            return Quat.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1155, (SegmentAllocator) s), 0);
+            return Quat.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1163, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13011,7 +13093,7 @@ public final class Render {
     /** {@code void setSkyOffset(float offset)} */
     public static void setSkyOffset(float offset) {
         try {
-            Shapes.V_F.H.invokeExact(F1156, offset);
+            Shapes.V_F.H.invokeExact(F1164, offset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13020,7 +13102,7 @@ public final class Render {
     /** {@code float getSkyOffset()} */
     public static float getSkyOffset() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1157);
+            return (float) Shapes.F_.H.invokeExact(F1165);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13029,7 +13111,7 @@ public final class Render {
     /** {@code void setOcclusionQueries(bool queries)} */
     public static void setOcclusionQueries(boolean queries) {
         try {
-            Shapes.V_Z.H.invokeExact(F1158, queries);
+            Shapes.V_Z.H.invokeExact(F1166, queries);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13038,7 +13120,7 @@ public final class Render {
     /** {@code bool isOcclusionQueries()} */
     public static boolean isOcclusionQueries() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1159);
+            return (boolean) Shapes.Z_.H.invokeExact(F1167);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13047,7 +13129,7 @@ public final class Render {
     /** {@code void setOcclusionQueriesNumFrames(int frames)} */
     public static void setOcclusionQueriesNumFrames(int frames) {
         try {
-            Shapes.V_I.H.invokeExact(F1160, frames);
+            Shapes.V_I.H.invokeExact(F1168, frames);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13056,7 +13138,7 @@ public final class Render {
     /** {@code int getOcclusionQueriesNumFrames()} */
     public static int getOcclusionQueriesNumFrames() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1161);
+            return (int) Shapes.I_.H.invokeExact(F1169);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13065,7 +13147,7 @@ public final class Render {
     /** {@code void setOccluders(bool occluders)} */
     public static void setOccluders(boolean occluders) {
         try {
-            Shapes.V_Z.H.invokeExact(F1162, occluders);
+            Shapes.V_Z.H.invokeExact(F1170, occluders);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13074,7 +13156,7 @@ public final class Render {
     /** {@code bool isOccluders()} */
     public static boolean isOccluders() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1163);
+            return (boolean) Shapes.Z_.H.invokeExact(F1171);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13083,7 +13165,7 @@ public final class Render {
     /** {@code void setOccludersResolution(const Math::vec2 & resolution)} */
     public static void setOccludersResolution(Vec2f resolution) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1164, s.in(Vec2f.CODEC, resolution));
+            Shapes.V_A.H.invokeExact(F1172, s.in(Vec2f.CODEC, resolution));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13092,7 +13174,7 @@ public final class Render {
     /** {@code Math::vec2 getOccludersResolution()} */
     public static Vec2f getOccludersResolution() {
         try (Scratch s = Scratch.push()) {
-            return Vec2f.CODEC.read((MemorySegment) Shapes.f2_.H.invokeExact(F1165, (SegmentAllocator) s), 0);
+            return Vec2f.CODEC.read((MemorySegment) Shapes.f2_.H.invokeExact(F1173, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13101,7 +13183,7 @@ public final class Render {
     /** {@code void setOccludersShadows(bool shadows)} */
     public static void setOccludersShadows(boolean shadows) {
         try {
-            Shapes.V_Z.H.invokeExact(F1166, shadows);
+            Shapes.V_Z.H.invokeExact(F1174, shadows);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13110,7 +13192,7 @@ public final class Render {
     /** {@code bool isOccludersShadows()} */
     public static boolean isOccludersShadows() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1167);
+            return (boolean) Shapes.Z_.H.invokeExact(F1175);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13119,7 +13201,7 @@ public final class Render {
     /** {@code void setOccludersShadowsResolution(const Math::vec2 & resolution)} */
     public static void setOccludersShadowsResolution(Vec2f resolution) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1168, s.in(Vec2f.CODEC, resolution));
+            Shapes.V_A.H.invokeExact(F1176, s.in(Vec2f.CODEC, resolution));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13128,7 +13210,7 @@ public final class Render {
     /** {@code Math::vec2 getOccludersShadowsResolution()} */
     public static Vec2f getOccludersShadowsResolution() {
         try (Scratch s = Scratch.push()) {
-            return Vec2f.CODEC.read((MemorySegment) Shapes.f2_.H.invokeExact(F1169, (SegmentAllocator) s), 0);
+            return Vec2f.CODEC.read((MemorySegment) Shapes.f2_.H.invokeExact(F1177, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13137,7 +13219,7 @@ public final class Render {
     /** {@code void setLightsEnabled(bool enabled)} */
     public static void setLightsEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F1170, enabled);
+            Shapes.V_Z.H.invokeExact(F1178, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13146,7 +13228,7 @@ public final class Render {
     /** {@code bool isLightsEnabled()} */
     public static boolean isLightsEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1171);
+            return (boolean) Shapes.Z_.H.invokeExact(F1179);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13155,7 +13237,7 @@ public final class Render {
     /** {@code void setLightsForwardPerObjectWorld(int world)} */
     public static void setLightsForwardPerObjectWorld(int world) {
         try {
-            Shapes.V_I.H.invokeExact(F1172, world);
+            Shapes.V_I.H.invokeExact(F1180, world);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13164,7 +13246,7 @@ public final class Render {
     /** {@code int getLightsForwardPerObjectWorld()} */
     public static int getLightsForwardPerObjectWorld() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1173);
+            return (int) Shapes.I_.H.invokeExact(F1181);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13173,7 +13255,7 @@ public final class Render {
     /** {@code void setLightsForwardPerObjectOmni(int omni)} */
     public static void setLightsForwardPerObjectOmni(int omni) {
         try {
-            Shapes.V_I.H.invokeExact(F1174, omni);
+            Shapes.V_I.H.invokeExact(F1182, omni);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13182,7 +13264,7 @@ public final class Render {
     /** {@code int getLightsForwardPerObjectOmni()} */
     public static int getLightsForwardPerObjectOmni() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1175);
+            return (int) Shapes.I_.H.invokeExact(F1183);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13191,7 +13273,7 @@ public final class Render {
     /** {@code void setLightsForwardPerObjectProj(int proj)} */
     public static void setLightsForwardPerObjectProj(int proj) {
         try {
-            Shapes.V_I.H.invokeExact(F1176, proj);
+            Shapes.V_I.H.invokeExact(F1184, proj);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13200,7 +13282,7 @@ public final class Render {
     /** {@code int getLightsForwardPerObjectProj()} */
     public static int getLightsForwardPerObjectProj() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1177);
+            return (int) Shapes.I_.H.invokeExact(F1185);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13209,7 +13291,7 @@ public final class Render {
     /** {@code void setLightsForwardPerObjectEnv(int env)} */
     public static void setLightsForwardPerObjectEnv(int env) {
         try {
-            Shapes.V_I.H.invokeExact(F1178, env);
+            Shapes.V_I.H.invokeExact(F1186, env);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13218,7 +13300,7 @@ public final class Render {
     /** {@code int getLightsForwardPerObjectEnv()} */
     public static int getLightsForwardPerObjectEnv() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1179);
+            return (int) Shapes.I_.H.invokeExact(F1187);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13227,7 +13309,7 @@ public final class Render {
     /** {@code void setLightsForwardPerObjectPlanar(int planar)} */
     public static void setLightsForwardPerObjectPlanar(int planar) {
         try {
-            Shapes.V_I.H.invokeExact(F1180, planar);
+            Shapes.V_I.H.invokeExact(F1188, planar);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13236,7 +13318,7 @@ public final class Render {
     /** {@code int getLightsForwardPerObjectPlanar()} */
     public static int getLightsForwardPerObjectPlanar() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1181);
+            return (int) Shapes.I_.H.invokeExact(F1189);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13245,7 +13327,7 @@ public final class Render {
     /** {@code void setLightsForwardPerObjectVoxel(int voxel)} */
     public static void setLightsForwardPerObjectVoxel(int voxel) {
         try {
-            Shapes.V_I.H.invokeExact(F1182, voxel);
+            Shapes.V_I.H.invokeExact(F1190, voxel);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13254,7 +13336,7 @@ public final class Render {
     /** {@code int getLightsForwardPerObjectVoxel()} */
     public static int getLightsForwardPerObjectVoxel() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1183);
+            return (int) Shapes.I_.H.invokeExact(F1191);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13263,7 +13345,7 @@ public final class Render {
     /** {@code void setLightsLensFlares(bool flares)} */
     public static void setLightsLensFlares(boolean flares) {
         try {
-            Shapes.V_Z.H.invokeExact(F1184, flares);
+            Shapes.V_Z.H.invokeExact(F1192, flares);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13272,7 +13354,7 @@ public final class Render {
     /** {@code bool isLightsLensFlares()} */
     public static boolean isLightsLensFlares() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1185);
+            return (boolean) Shapes.Z_.H.invokeExact(F1193);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13281,7 +13363,7 @@ public final class Render {
     /** {@code void setLightsDitherScale(float scale)} */
     public static void setLightsDitherScale(float scale) {
         try {
-            Shapes.V_F.H.invokeExact(F1186, scale);
+            Shapes.V_F.H.invokeExact(F1194, scale);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13290,7 +13372,7 @@ public final class Render {
     /** {@code float getLightsDitherScale()} */
     public static float getLightsDitherScale() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1187);
+            return (float) Shapes.F_.H.invokeExact(F1195);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13299,7 +13381,7 @@ public final class Render {
     /** {@code void setDirectLightingInterleaved(bool interleaved)} */
     public static void setDirectLightingInterleaved(boolean interleaved) {
         try {
-            Shapes.V_Z.H.invokeExact(F1188, interleaved);
+            Shapes.V_Z.H.invokeExact(F1196, interleaved);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13308,7 +13390,7 @@ public final class Render {
     /** {@code bool isDirectLightingInterleaved()} */
     public static boolean isDirectLightingInterleaved() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1189);
+            return (boolean) Shapes.Z_.H.invokeExact(F1197);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13317,7 +13399,7 @@ public final class Render {
     /** {@code void setDirectLightingInterleavedCatmullResampling(bool resampling)} */
     public static void setDirectLightingInterleavedCatmullResampling(boolean resampling) {
         try {
-            Shapes.V_Z.H.invokeExact(F1190, resampling);
+            Shapes.V_Z.H.invokeExact(F1198, resampling);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13326,7 +13408,7 @@ public final class Render {
     /** {@code bool isDirectLightingInterleavedCatmullResampling()} */
     public static boolean isDirectLightingInterleavedCatmullResampling() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1191);
+            return (boolean) Shapes.Z_.H.invokeExact(F1199);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13335,7 +13417,7 @@ public final class Render {
     /** {@code void setDirectLightingInterleavedColorClamping(int clamping)} */
     public static void setDirectLightingInterleavedColorClamping(int clamping) {
         try {
-            Shapes.V_I.H.invokeExact(F1192, clamping);
+            Shapes.V_I.H.invokeExact(F1200, clamping);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13344,7 +13426,7 @@ public final class Render {
     /** {@code int getDirectLightingInterleavedColorClamping()} */
     public static int getDirectLightingInterleavedColorClamping() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1193);
+            return (int) Shapes.I_.H.invokeExact(F1201);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13353,7 +13435,7 @@ public final class Render {
     /** {@code void setDirectLightingInterleavedSamples(int samples)} */
     public static void setDirectLightingInterleavedSamples(int samples) {
         try {
-            Shapes.V_I.H.invokeExact(F1194, samples);
+            Shapes.V_I.H.invokeExact(F1202, samples);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13362,7 +13444,7 @@ public final class Render {
     /** {@code int getDirectLightingInterleavedSamples()} */
     public static int getDirectLightingInterleavedSamples() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1195);
+            return (int) Shapes.I_.H.invokeExact(F1203);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13371,7 +13453,7 @@ public final class Render {
     /** {@code void setIndirectLightingInterleaved(bool interleaved)} */
     public static void setIndirectLightingInterleaved(boolean interleaved) {
         try {
-            Shapes.V_Z.H.invokeExact(F1196, interleaved);
+            Shapes.V_Z.H.invokeExact(F1204, interleaved);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13380,7 +13462,7 @@ public final class Render {
     /** {@code bool isIndirectLightingInterleaved()} */
     public static boolean isIndirectLightingInterleaved() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1197);
+            return (boolean) Shapes.Z_.H.invokeExact(F1205);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13389,7 +13471,7 @@ public final class Render {
     /** {@code void setIndirectLightingInterleavedCatmullResampling(bool resampling)} */
     public static void setIndirectLightingInterleavedCatmullResampling(boolean resampling) {
         try {
-            Shapes.V_Z.H.invokeExact(F1198, resampling);
+            Shapes.V_Z.H.invokeExact(F1206, resampling);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13398,7 +13480,7 @@ public final class Render {
     /** {@code bool isIndirectLightingInterleavedCatmullResampling()} */
     public static boolean isIndirectLightingInterleavedCatmullResampling() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1199);
+            return (boolean) Shapes.Z_.H.invokeExact(F1207);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13407,7 +13489,7 @@ public final class Render {
     /** {@code void setIndirectLightingInterleavedColorClamping(int clamping)} */
     public static void setIndirectLightingInterleavedColorClamping(int clamping) {
         try {
-            Shapes.V_I.H.invokeExact(F1200, clamping);
+            Shapes.V_I.H.invokeExact(F1208, clamping);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13416,7 +13498,7 @@ public final class Render {
     /** {@code int getIndirectLightingInterleavedColorClamping()} */
     public static int getIndirectLightingInterleavedColorClamping() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1201);
+            return (int) Shapes.I_.H.invokeExact(F1209);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13425,7 +13507,7 @@ public final class Render {
     /** {@code void setIndirectLightingInterleavedColorClampingIntensity(float intensity)} */
     public static void setIndirectLightingInterleavedColorClampingIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F1202, intensity);
+            Shapes.V_F.H.invokeExact(F1210, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13434,7 +13516,7 @@ public final class Render {
     /** {@code float getIndirectLightingInterleavedColorClampingIntensity()} */
     public static float getIndirectLightingInterleavedColorClampingIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1203);
+            return (float) Shapes.F_.H.invokeExact(F1211);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13443,7 +13525,7 @@ public final class Render {
     /** {@code void setIndirectLightingInterleavedColorClampingVelocityThreshold(float threshold)} */
     public static void setIndirectLightingInterleavedColorClampingVelocityThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F1204, threshold);
+            Shapes.V_F.H.invokeExact(F1212, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13452,7 +13534,7 @@ public final class Render {
     /** {@code float getIndirectLightingInterleavedColorClampingVelocityThreshold()} */
     public static float getIndirectLightingInterleavedColorClampingVelocityThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1205);
+            return (float) Shapes.F_.H.invokeExact(F1213);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13461,7 +13543,7 @@ public final class Render {
     /** {@code void setIndirectLightingInterleavedSamples(int samples)} */
     public static void setIndirectLightingInterleavedSamples(int samples) {
         try {
-            Shapes.V_I.H.invokeExact(F1206, samples);
+            Shapes.V_I.H.invokeExact(F1214, samples);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13470,7 +13552,7 @@ public final class Render {
     /** {@code int getIndirectLightingInterleavedSamples()} */
     public static int getIndirectLightingInterleavedSamples() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1207);
+            return (int) Shapes.I_.H.invokeExact(F1215);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13479,7 +13561,7 @@ public final class Render {
     /** {@code void setIndirectSpecularNormalization(bool normalization)} */
     public static void setIndirectSpecularNormalization(boolean normalization) {
         try {
-            Shapes.V_Z.H.invokeExact(F1208, normalization);
+            Shapes.V_Z.H.invokeExact(F1216, normalization);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13488,7 +13570,7 @@ public final class Render {
     /** {@code bool isIndirectSpecularNormalization()} */
     public static boolean isIndirectSpecularNormalization() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1209);
+            return (boolean) Shapes.Z_.H.invokeExact(F1217);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13497,7 +13579,7 @@ public final class Render {
     /** {@code void setLightmapColor(const Math::vec4 & color)} */
     public static void setLightmapColor(Vec4f color) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1210, s.in(Vec4f.CODEC, color));
+            Shapes.V_A.H.invokeExact(F1218, s.in(Vec4f.CODEC, color));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13506,7 +13588,7 @@ public final class Render {
     /** {@code Math::vec4 getLightmapColor()} */
     public static Vec4f getLightmapColor() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1211, (SegmentAllocator) s), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1219, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13515,7 +13597,7 @@ public final class Render {
     /** {@code void setShadows(bool shadows)} */
     public static void setShadows(boolean shadows) {
         try {
-            Shapes.V_Z.H.invokeExact(F1212, shadows);
+            Shapes.V_Z.H.invokeExact(F1220, shadows);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13524,7 +13606,7 @@ public final class Render {
     /** {@code bool isShadows()} */
     public static boolean isShadows() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1213);
+            return (boolean) Shapes.Z_.H.invokeExact(F1221);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13533,7 +13615,7 @@ public final class Render {
     /** {@code void setShadowsReuse(bool reuse)} */
     public static void setShadowsReuse(boolean reuse) {
         try {
-            Shapes.V_Z.H.invokeExact(F1214, reuse);
+            Shapes.V_Z.H.invokeExact(F1222, reuse);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13542,7 +13624,7 @@ public final class Render {
     /** {@code bool isShadowsReuse()} */
     public static boolean isShadowsReuse() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1215);
+            return (boolean) Shapes.Z_.H.invokeExact(F1223);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13551,7 +13633,7 @@ public final class Render {
     /** {@code void setShadowsTranslucentDepth(float depth)} */
     public static void setShadowsTranslucentDepth(float depth) {
         try {
-            Shapes.V_F.H.invokeExact(F1216, depth);
+            Shapes.V_F.H.invokeExact(F1224, depth);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13560,7 +13642,7 @@ public final class Render {
     /** {@code float getShadowsTranslucentDepth()} */
     public static float getShadowsTranslucentDepth() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1217);
+            return (float) Shapes.F_.H.invokeExact(F1225);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13569,7 +13651,7 @@ public final class Render {
     /** {@code void setShadowsWorldLerpCascades(bool cascades)} */
     public static void setShadowsWorldLerpCascades(boolean cascades) {
         try {
-            Shapes.V_Z.H.invokeExact(F1218, cascades);
+            Shapes.V_Z.H.invokeExact(F1226, cascades);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13578,7 +13660,7 @@ public final class Render {
     /** {@code bool isShadowsWorldLerpCascades()} */
     public static boolean isShadowsWorldLerpCascades() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1219);
+            return (boolean) Shapes.Z_.H.invokeExact(F1227);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13587,7 +13669,7 @@ public final class Render {
     /** {@code void setShadowsWorldCascadesCullingClusters(bool clusters)} */
     public static void setShadowsWorldCascadesCullingClusters(boolean clusters) {
         try {
-            Shapes.V_Z.H.invokeExact(F1220, clusters);
+            Shapes.V_Z.H.invokeExact(F1228, clusters);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13596,7 +13678,7 @@ public final class Render {
     /** {@code bool isShadowsWorldCascadesCullingClusters()} */
     public static boolean isShadowsWorldCascadesCullingClusters() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1221);
+            return (boolean) Shapes.Z_.H.invokeExact(F1229);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13605,7 +13687,7 @@ public final class Render {
     /** {@code void setShadowsAlphaTest(bool test)} */
     public static void setShadowsAlphaTest(boolean test) {
         try {
-            Shapes.V_Z.H.invokeExact(F1222, test);
+            Shapes.V_Z.H.invokeExact(F1230, test);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13614,7 +13696,7 @@ public final class Render {
     /** {@code bool isShadowsAlphaTest()} */
     public static boolean isShadowsAlphaTest() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1223);
+            return (boolean) Shapes.Z_.H.invokeExact(F1231);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13623,7 +13705,7 @@ public final class Render {
     /** {@code void setShadowsSimplified(bool simplified)} */
     public static void setShadowsSimplified(boolean simplified) {
         try {
-            Shapes.V_Z.H.invokeExact(F1224, simplified);
+            Shapes.V_Z.H.invokeExact(F1232, simplified);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13632,7 +13714,7 @@ public final class Render {
     /** {@code bool isShadowsSimplified()} */
     public static boolean isShadowsSimplified() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1225);
+            return (boolean) Shapes.Z_.H.invokeExact(F1233);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13641,7 +13723,7 @@ public final class Render {
     /** {@code void setShadowsScreenSpace(bool space)} */
     public static void setShadowsScreenSpace(boolean space) {
         try {
-            Shapes.V_Z.H.invokeExact(F1226, space);
+            Shapes.V_Z.H.invokeExact(F1234, space);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13650,7 +13732,7 @@ public final class Render {
     /** {@code bool isShadowsScreenSpace()} */
     public static boolean isShadowsScreenSpace() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1227);
+            return (boolean) Shapes.Z_.H.invokeExact(F1235);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13659,7 +13741,7 @@ public final class Render {
     /** {@code void setShadowsPenumbraMode(int mode)} */
     public static void setShadowsPenumbraMode(int mode) {
         try {
-            Shapes.V_I.H.invokeExact(F1228, mode);
+            Shapes.V_I.H.invokeExact(F1236, mode);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13668,7 +13750,7 @@ public final class Render {
     /** {@code int getShadowsPenumbraMode()} */
     public static int getShadowsPenumbraMode() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1229);
+            return (int) Shapes.I_.H.invokeExact(F1237);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13677,7 +13759,7 @@ public final class Render {
     /** {@code void setShadowsPenumbraNoise(bool noise)} */
     public static void setShadowsPenumbraNoise(boolean noise) {
         try {
-            Shapes.V_Z.H.invokeExact(F1230, noise);
+            Shapes.V_Z.H.invokeExact(F1238, noise);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13686,7 +13768,7 @@ public final class Render {
     /** {@code bool isShadowsPenumbraNoise()} */
     public static boolean isShadowsPenumbraNoise() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1231);
+            return (boolean) Shapes.Z_.H.invokeExact(F1239);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13695,7 +13777,7 @@ public final class Render {
     /** {@code void setShadowsFilterMode(int mode)} */
     public static void setShadowsFilterMode(int mode) {
         try {
-            Shapes.V_I.H.invokeExact(F1232, mode);
+            Shapes.V_I.H.invokeExact(F1240, mode);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13704,7 +13786,7 @@ public final class Render {
     /** {@code int getShadowsFilterMode()} */
     public static int getShadowsFilterMode() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1233);
+            return (int) Shapes.I_.H.invokeExact(F1241);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13713,7 +13795,7 @@ public final class Render {
     /** {@code void setShadowsFilterNoise(bool noise)} */
     public static void setShadowsFilterNoise(boolean noise) {
         try {
-            Shapes.V_Z.H.invokeExact(F1234, noise);
+            Shapes.V_Z.H.invokeExact(F1242, noise);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13722,7 +13804,7 @@ public final class Render {
     /** {@code bool isShadowsFilterNoise()} */
     public static boolean isShadowsFilterNoise() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1235);
+            return (boolean) Shapes.Z_.H.invokeExact(F1243);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13731,7 +13813,7 @@ public final class Render {
     /** {@code void setShadowsBlockerSearchRadiusWorld(float world)} */
     public static void setShadowsBlockerSearchRadiusWorld(float world) {
         try {
-            Shapes.V_F.H.invokeExact(F1236, world);
+            Shapes.V_F.H.invokeExact(F1244, world);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13740,7 +13822,7 @@ public final class Render {
     /** {@code float getShadowsBlockerSearchRadiusWorld()} */
     public static float getShadowsBlockerSearchRadiusWorld() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1237);
+            return (float) Shapes.F_.H.invokeExact(F1245);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13749,7 +13831,7 @@ public final class Render {
     /** {@code void setShadowsBlockerSearchRadiusOmniProj(float proj)} */
     public static void setShadowsBlockerSearchRadiusOmniProj(float proj) {
         try {
-            Shapes.V_F.H.invokeExact(F1238, proj);
+            Shapes.V_F.H.invokeExact(F1246, proj);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13758,7 +13840,25 @@ public final class Render {
     /** {@code float getShadowsBlockerSearchRadiusOmniProj()} */
     public static float getShadowsBlockerSearchRadiusOmniProj() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1239);
+            return (float) Shapes.F_.H.invokeExact(F1247);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        }
+    }
+
+    /** {@code void setShadowsPenumbraMaxRadiusScreen(float screen)} */
+    public static void setShadowsPenumbraMaxRadiusScreen(float screen) {
+        try {
+            Shapes.V_F.H.invokeExact(F1248, screen);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        }
+    }
+
+    /** {@code float getShadowsPenumbraMaxRadiusScreen()} */
+    public static float getShadowsPenumbraMaxRadiusScreen() {
+        try {
+            return (float) Shapes.F_.H.invokeExact(F1249);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13767,7 +13867,7 @@ public final class Render {
     /** {@code void setScreenPrecision(bool precision)} */
     public static void setScreenPrecision(boolean precision) {
         try {
-            Shapes.V_Z.H.invokeExact(F1240, precision);
+            Shapes.V_Z.H.invokeExact(F1250, precision);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13776,7 +13876,7 @@ public final class Render {
     /** {@code bool isScreenPrecision()} */
     public static boolean isScreenPrecision() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1241);
+            return (boolean) Shapes.Z_.H.invokeExact(F1251);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13785,7 +13885,7 @@ public final class Render {
     /** {@code void setSSBevel(bool bevel)} */
     public static void setSSBevel(boolean bevel) {
         try {
-            Shapes.V_Z.H.invokeExact(F1242, bevel);
+            Shapes.V_Z.H.invokeExact(F1252, bevel);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13794,7 +13894,7 @@ public final class Render {
     /** {@code bool isSSBevel()} */
     public static boolean isSSBevel() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1243);
+            return (boolean) Shapes.Z_.H.invokeExact(F1253);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13803,7 +13903,7 @@ public final class Render {
     /** {@code void setSSBevelVertexNormal(int normal)} */
     public static void setSSBevelVertexNormal(int normal) {
         try {
-            Shapes.V_I.H.invokeExact(F1244, normal);
+            Shapes.V_I.H.invokeExact(F1254, normal);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13812,7 +13912,7 @@ public final class Render {
     /** {@code int getSSBevelVertexNormal()} */
     public static int getSSBevelVertexNormal() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1245);
+            return (int) Shapes.I_.H.invokeExact(F1255);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13821,7 +13921,7 @@ public final class Render {
     /** {@code void setSSBevelQuality(int quality)} */
     public static void setSSBevelQuality(int quality) {
         try {
-            Shapes.V_I.H.invokeExact(F1246, quality);
+            Shapes.V_I.H.invokeExact(F1256, quality);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13830,7 +13930,7 @@ public final class Render {
     /** {@code int getSSBevelQuality()} */
     public static int getSSBevelQuality() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1247);
+            return (int) Shapes.I_.H.invokeExact(F1257);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13839,7 +13939,7 @@ public final class Render {
     /** {@code void setSSBevelNoise(bool noise)} */
     public static void setSSBevelNoise(boolean noise) {
         try {
-            Shapes.V_Z.H.invokeExact(F1248, noise);
+            Shapes.V_Z.H.invokeExact(F1258, noise);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13848,7 +13948,7 @@ public final class Render {
     /** {@code bool isSSBevelNoise()} */
     public static boolean isSSBevelNoise() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1249);
+            return (boolean) Shapes.Z_.H.invokeExact(F1259);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13857,7 +13957,7 @@ public final class Render {
     /** {@code void setSSBevelRadius(float radius)} */
     public static void setSSBevelRadius(float radius) {
         try {
-            Shapes.V_F.H.invokeExact(F1250, radius);
+            Shapes.V_F.H.invokeExact(F1260, radius);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13866,7 +13966,7 @@ public final class Render {
     /** {@code float getSSBevelRadius()} */
     public static float getSSBevelRadius() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1251);
+            return (float) Shapes.F_.H.invokeExact(F1261);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13875,7 +13975,7 @@ public final class Render {
     /** {@code void setSSDirt(bool dirt)} */
     public static void setSSDirt(boolean dirt) {
         try {
-            Shapes.V_Z.H.invokeExact(F1252, dirt);
+            Shapes.V_Z.H.invokeExact(F1262, dirt);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13884,7 +13984,7 @@ public final class Render {
     /** {@code bool isSSDirt()} */
     public static boolean isSSDirt() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1253);
+            return (boolean) Shapes.Z_.H.invokeExact(F1263);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13893,7 +13993,7 @@ public final class Render {
     /** {@code void setSSDirtQuality(int quality)} */
     public static void setSSDirtQuality(int quality) {
         try {
-            Shapes.V_I.H.invokeExact(F1254, quality);
+            Shapes.V_I.H.invokeExact(F1264, quality);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13902,7 +14002,7 @@ public final class Render {
     /** {@code int getSSDirtQuality()} */
     public static int getSSDirtQuality() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1255);
+            return (int) Shapes.I_.H.invokeExact(F1265);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13911,7 +14011,7 @@ public final class Render {
     /** {@code void setSSDirtResolution(int resolution)} */
     public static void setSSDirtResolution(int resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F1256, resolution);
+            Shapes.V_I.H.invokeExact(F1266, resolution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13920,7 +14020,7 @@ public final class Render {
     /** {@code int getSSDirtResolution()} */
     public static int getSSDirtResolution() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1257);
+            return (int) Shapes.I_.H.invokeExact(F1267);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13929,7 +14029,7 @@ public final class Render {
     /** {@code void setSSDirtIntensity(float intensity)} */
     public static void setSSDirtIntensity(float intensity) {
         try {
-            Shapes.V_F.H.invokeExact(F1258, intensity);
+            Shapes.V_F.H.invokeExact(F1268, intensity);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13938,7 +14038,7 @@ public final class Render {
     /** {@code float getSSDirtIntensity()} */
     public static float getSSDirtIntensity() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1259);
+            return (float) Shapes.F_.H.invokeExact(F1269);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13947,7 +14047,7 @@ public final class Render {
     /** {@code void setSSDirtRadius(float radius)} */
     public static void setSSDirtRadius(float radius) {
         try {
-            Shapes.V_F.H.invokeExact(F1260, radius);
+            Shapes.V_F.H.invokeExact(F1270, radius);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13956,7 +14056,7 @@ public final class Render {
     /** {@code float getSSDirtRadius()} */
     public static float getSSDirtRadius() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1261);
+            return (float) Shapes.F_.H.invokeExact(F1271);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13965,7 +14065,7 @@ public final class Render {
     /** {@code void setSSDirtThreshold(float threshold)} */
     public static void setSSDirtThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F1262, threshold);
+            Shapes.V_F.H.invokeExact(F1272, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13974,7 +14074,7 @@ public final class Render {
     /** {@code float getSSDirtThreshold()} */
     public static float getSSDirtThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1263);
+            return (float) Shapes.F_.H.invokeExact(F1273);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13983,7 +14083,7 @@ public final class Render {
     /** {@code void setSSDirtAngleBias(float bias)} */
     public static void setSSDirtAngleBias(float bias) {
         try {
-            Shapes.V_F.H.invokeExact(F1264, bias);
+            Shapes.V_F.H.invokeExact(F1274, bias);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -13992,7 +14092,7 @@ public final class Render {
     /** {@code float getSSDirtAngleBias()} */
     public static float getSSDirtAngleBias() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1265);
+            return (float) Shapes.F_.H.invokeExact(F1275);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14001,7 +14101,7 @@ public final class Render {
     /** {@code void setSSDirtPerspective(float perspective)} */
     public static void setSSDirtPerspective(float perspective) {
         try {
-            Shapes.V_F.H.invokeExact(F1266, perspective);
+            Shapes.V_F.H.invokeExact(F1276, perspective);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14010,7 +14110,7 @@ public final class Render {
     /** {@code float getSSDirtPerspective()} */
     public static float getSSDirtPerspective() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1267);
+            return (float) Shapes.F_.H.invokeExact(F1277);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14019,7 +14119,7 @@ public final class Render {
     /** {@code void setSSDirtIncreaseAccuracy(bool accuracy)} */
     public static void setSSDirtIncreaseAccuracy(boolean accuracy) {
         try {
-            Shapes.V_Z.H.invokeExact(F1268, accuracy);
+            Shapes.V_Z.H.invokeExact(F1278, accuracy);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14028,7 +14128,7 @@ public final class Render {
     /** {@code bool isSSDirtIncreaseAccuracy()} */
     public static boolean isSSDirtIncreaseAccuracy() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1269);
+            return (boolean) Shapes.Z_.H.invokeExact(F1279);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14037,7 +14137,7 @@ public final class Render {
     /** {@code void setSSDirtCavityAlbedoTextureName(const char * name)} */
     public static void setSSDirtCavityAlbedoTextureName(String name) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1270, s.utf8(name));
+            Shapes.V_A.H.invokeExact(F1280, s.utf8(name));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14046,7 +14146,7 @@ public final class Render {
     /** {@code const char * getSSDirtCavityAlbedoTextureName()} */
     public static String getSSDirtCavityAlbedoTextureName() {
         try {
-            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F1271));
+            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F1281));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14055,7 +14155,7 @@ public final class Render {
     /** {@code void setSSDirtCavityShadingTextureName(const char * name)} */
     public static void setSSDirtCavityShadingTextureName(String name) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1272, s.utf8(name));
+            Shapes.V_A.H.invokeExact(F1282, s.utf8(name));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14064,7 +14164,7 @@ public final class Render {
     /** {@code const char * getSSDirtCavityShadingTextureName()} */
     public static String getSSDirtCavityShadingTextureName() {
         try {
-            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F1273));
+            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F1283));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14073,7 +14173,7 @@ public final class Render {
     /** {@code void setSSDirtConvexityAlbedoTextureName(const char * name)} */
     public static void setSSDirtConvexityAlbedoTextureName(String name) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1274, s.utf8(name));
+            Shapes.V_A.H.invokeExact(F1284, s.utf8(name));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14082,7 +14182,7 @@ public final class Render {
     /** {@code const char * getSSDirtConvexityAlbedoTextureName()} */
     public static String getSSDirtConvexityAlbedoTextureName() {
         try {
-            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F1275));
+            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F1285));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14091,7 +14191,7 @@ public final class Render {
     /** {@code void setSSDirtConvexityShadingTextureName(const char * name)} */
     public static void setSSDirtConvexityShadingTextureName(String name) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1276, s.utf8(name));
+            Shapes.V_A.H.invokeExact(F1286, s.utf8(name));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14100,7 +14200,7 @@ public final class Render {
     /** {@code const char * getSSDirtConvexityShadingTextureName()} */
     public static String getSSDirtConvexityShadingTextureName() {
         try {
-            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F1277));
+            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F1287));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14109,7 +14209,7 @@ public final class Render {
     /** {@code void setSSDirtCavityTextureSize(float size)} */
     public static void setSSDirtCavityTextureSize(float size) {
         try {
-            Shapes.V_F.H.invokeExact(F1278, size);
+            Shapes.V_F.H.invokeExact(F1288, size);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14118,7 +14218,7 @@ public final class Render {
     /** {@code float getSSDirtCavityTextureSize()} */
     public static float getSSDirtCavityTextureSize() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1279);
+            return (float) Shapes.F_.H.invokeExact(F1289);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14127,7 +14227,7 @@ public final class Render {
     /** {@code void setSSDirtCavityColor(const Math::vec4 & color)} */
     public static void setSSDirtCavityColor(Vec4f color) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1280, s.in(Vec4f.CODEC, color));
+            Shapes.V_A.H.invokeExact(F1290, s.in(Vec4f.CODEC, color));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14136,7 +14236,7 @@ public final class Render {
     /** {@code Math::vec4 getSSDirtCavityColor()} */
     public static Vec4f getSSDirtCavityColor() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1281, (SegmentAllocator) s), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1291, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14145,7 +14245,7 @@ public final class Render {
     /** {@code void setSSDirtCavityExponent(float exponent)} */
     public static void setSSDirtCavityExponent(float exponent) {
         try {
-            Shapes.V_F.H.invokeExact(F1282, exponent);
+            Shapes.V_F.H.invokeExact(F1292, exponent);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14154,7 +14254,7 @@ public final class Render {
     /** {@code float getSSDirtCavityExponent()} */
     public static float getSSDirtCavityExponent() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1283);
+            return (float) Shapes.F_.H.invokeExact(F1293);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14163,7 +14263,7 @@ public final class Render {
     /** {@code void setSSDirtCavityMetalness(float metalness)} */
     public static void setSSDirtCavityMetalness(float metalness) {
         try {
-            Shapes.V_F.H.invokeExact(F1284, metalness);
+            Shapes.V_F.H.invokeExact(F1294, metalness);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14172,7 +14272,7 @@ public final class Render {
     /** {@code float getSSDirtCavityMetalness()} */
     public static float getSSDirtCavityMetalness() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1285);
+            return (float) Shapes.F_.H.invokeExact(F1295);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14181,7 +14281,7 @@ public final class Render {
     /** {@code void setSSDirtCavityMetalnessVisibility(float visibility)} */
     public static void setSSDirtCavityMetalnessVisibility(float visibility) {
         try {
-            Shapes.V_F.H.invokeExact(F1286, visibility);
+            Shapes.V_F.H.invokeExact(F1296, visibility);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14190,7 +14290,7 @@ public final class Render {
     /** {@code float getSSDirtCavityMetalnessVisibility()} */
     public static float getSSDirtCavityMetalnessVisibility() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1287);
+            return (float) Shapes.F_.H.invokeExact(F1297);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14199,7 +14299,7 @@ public final class Render {
     /** {@code void setSSDirtConvexityTextureSize(float size)} */
     public static void setSSDirtConvexityTextureSize(float size) {
         try {
-            Shapes.V_F.H.invokeExact(F1288, size);
+            Shapes.V_F.H.invokeExact(F1298, size);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14208,7 +14308,7 @@ public final class Render {
     /** {@code float getSSDirtConvexityTextureSize()} */
     public static float getSSDirtConvexityTextureSize() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1289);
+            return (float) Shapes.F_.H.invokeExact(F1299);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14217,7 +14317,7 @@ public final class Render {
     /** {@code void setSSDirtConvexityColor(const Math::vec4 & color)} */
     public static void setSSDirtConvexityColor(Vec4f color) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1290, s.in(Vec4f.CODEC, color));
+            Shapes.V_A.H.invokeExact(F1300, s.in(Vec4f.CODEC, color));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14226,7 +14326,7 @@ public final class Render {
     /** {@code Math::vec4 getSSDirtConvexityColor()} */
     public static Vec4f getSSDirtConvexityColor() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1291, (SegmentAllocator) s), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1301, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14235,7 +14335,7 @@ public final class Render {
     /** {@code void setSSDirtConvexityExponent(float exponent)} */
     public static void setSSDirtConvexityExponent(float exponent) {
         try {
-            Shapes.V_F.H.invokeExact(F1292, exponent);
+            Shapes.V_F.H.invokeExact(F1302, exponent);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14244,7 +14344,7 @@ public final class Render {
     /** {@code float getSSDirtConvexityExponent()} */
     public static float getSSDirtConvexityExponent() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1293);
+            return (float) Shapes.F_.H.invokeExact(F1303);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14253,7 +14353,7 @@ public final class Render {
     /** {@code void setSSDirtConvexityMetalness(float metalness)} */
     public static void setSSDirtConvexityMetalness(float metalness) {
         try {
-            Shapes.V_F.H.invokeExact(F1294, metalness);
+            Shapes.V_F.H.invokeExact(F1304, metalness);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14262,7 +14362,7 @@ public final class Render {
     /** {@code float getSSDirtConvexityMetalness()} */
     public static float getSSDirtConvexityMetalness() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1295);
+            return (float) Shapes.F_.H.invokeExact(F1305);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14271,7 +14371,7 @@ public final class Render {
     /** {@code void setSSDirtConvexityMetalnessVisibility(float visibility)} */
     public static void setSSDirtConvexityMetalnessVisibility(float visibility) {
         try {
-            Shapes.V_F.H.invokeExact(F1296, visibility);
+            Shapes.V_F.H.invokeExact(F1306, visibility);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14280,7 +14380,7 @@ public final class Render {
     /** {@code float getSSDirtConvexityMetalnessVisibility()} */
     public static float getSSDirtConvexityMetalnessVisibility() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1297);
+            return (float) Shapes.F_.H.invokeExact(F1307);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14289,7 +14389,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainGeometryPreset(int preset)} */
     public static void setLandscapeTerrainGeometryPreset(int preset) {
         try {
-            Shapes.V_I.H.invokeExact(F1298, preset);
+            Shapes.V_I.H.invokeExact(F1308, preset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14298,7 +14398,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainGeometryPreset()} */
     public static int getLandscapeTerrainGeometryPreset() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1299);
+            return (int) Shapes.I_.H.invokeExact(F1309);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14307,7 +14407,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainGeometryPresetNumNames()} */
     public static int getLandscapeTerrainGeometryPresetNumNames() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1300);
+            return (int) Shapes.I_.H.invokeExact(F1310);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14316,7 +14416,7 @@ public final class Render {
     /** {@code const char * getLandscapeTerrainGeometryPresetName(int num)} */
     public static String getLandscapeTerrainGeometryPresetName(int num) {
         try {
-            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F1301, num));
+            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F1311, num));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14325,7 +14425,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainStreamingPreset(int preset)} */
     public static void setLandscapeTerrainStreamingPreset(int preset) {
         try {
-            Shapes.V_I.H.invokeExact(F1302, preset);
+            Shapes.V_I.H.invokeExact(F1312, preset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14334,7 +14434,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainStreamingPreset()} */
     public static int getLandscapeTerrainStreamingPreset() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1303);
+            return (int) Shapes.I_.H.invokeExact(F1313);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14343,7 +14443,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainStreamingPresetNumNames()} */
     public static int getLandscapeTerrainStreamingPresetNumNames() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1304);
+            return (int) Shapes.I_.H.invokeExact(F1314);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14352,7 +14452,7 @@ public final class Render {
     /** {@code const char * getLandscapeTerrainStreamingPresetName(int num)} */
     public static String getLandscapeTerrainStreamingPresetName(int num) {
         try {
-            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F1305, num));
+            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F1315, num));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14361,7 +14461,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainVisibleDistance(float distance)} */
     public static void setLandscapeTerrainVisibleDistance(float distance) {
         try {
-            Shapes.V_F.H.invokeExact(F1306, distance);
+            Shapes.V_F.H.invokeExact(F1316, distance);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14370,7 +14470,7 @@ public final class Render {
     /** {@code float getLandscapeTerrainVisibleDistance()} */
     public static float getLandscapeTerrainVisibleDistance() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1307);
+            return (float) Shapes.F_.H.invokeExact(F1317);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14379,7 +14479,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainTexelSize(float size)} */
     public static void setLandscapeTerrainTexelSize(float size) {
         try {
-            Shapes.V_F.H.invokeExact(F1308, size);
+            Shapes.V_F.H.invokeExact(F1318, size);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14388,7 +14488,7 @@ public final class Render {
     /** {@code float getLandscapeTerrainTexelSize()} */
     public static float getLandscapeTerrainTexelSize() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1309);
+            return (float) Shapes.F_.H.invokeExact(F1319);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14397,7 +14497,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainVTMemorySize(float size)} */
     public static void setLandscapeTerrainVTMemorySize(float size) {
         try {
-            Shapes.V_F.H.invokeExact(F1310, size);
+            Shapes.V_F.H.invokeExact(F1320, size);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14406,7 +14506,7 @@ public final class Render {
     /** {@code float getLandscapeTerrainVTMemorySize()} */
     public static float getLandscapeTerrainVTMemorySize() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1311);
+            return (float) Shapes.F_.H.invokeExact(F1321);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14415,7 +14515,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainVTTargetResolution(const Math::vec2 & resolution)} */
     public static void setLandscapeTerrainVTTargetResolution(Vec2f resolution) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1312, s.in(Vec2f.CODEC, resolution));
+            Shapes.V_A.H.invokeExact(F1322, s.in(Vec2f.CODEC, resolution));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14424,7 +14524,7 @@ public final class Render {
     /** {@code Math::vec2 getLandscapeTerrainVTTargetResolution()} */
     public static Vec2f getLandscapeTerrainVTTargetResolution() {
         try (Scratch s = Scratch.push()) {
-            return Vec2f.CODEC.read((MemorySegment) Shapes.f2_.H.invokeExact(F1313, (SegmentAllocator) s), 0);
+            return Vec2f.CODEC.read((MemorySegment) Shapes.f2_.H.invokeExact(F1323, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14433,7 +14533,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainVTDetailLevelByAngle(float angle)} */
     public static void setLandscapeTerrainVTDetailLevelByAngle(float angle) {
         try {
-            Shapes.V_F.H.invokeExact(F1314, angle);
+            Shapes.V_F.H.invokeExact(F1324, angle);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14442,7 +14542,7 @@ public final class Render {
     /** {@code float getLandscapeTerrainVTDetailLevelByAngle()} */
     public static float getLandscapeTerrainVTDetailLevelByAngle() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1315);
+            return (float) Shapes.F_.H.invokeExact(F1325);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14451,7 +14551,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainVTFiltering(int filtering)} */
     public static void setLandscapeTerrainVTFiltering(int filtering) {
         try {
-            Shapes.V_I.H.invokeExact(F1316, filtering);
+            Shapes.V_I.H.invokeExact(F1326, filtering);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14460,7 +14560,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainVTFiltering()} */
     public static int getLandscapeTerrainVTFiltering() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1317);
+            return (int) Shapes.I_.H.invokeExact(F1327);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14469,7 +14569,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainVTTilesUpdatePerFrame(int frame)} */
     public static void setLandscapeTerrainVTTilesUpdatePerFrame(int frame) {
         try {
-            Shapes.V_I.H.invokeExact(F1318, frame);
+            Shapes.V_I.H.invokeExact(F1328, frame);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14478,7 +14578,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainVTTilesUpdatePerFrame()} */
     public static int getLandscapeTerrainVTTilesUpdatePerFrame() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1319);
+            return (int) Shapes.I_.H.invokeExact(F1329);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14487,7 +14587,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainVTTilesLoadPerFrame(int frame)} */
     public static void setLandscapeTerrainVTTilesLoadPerFrame(int frame) {
         try {
-            Shapes.V_I.H.invokeExact(F1320, frame);
+            Shapes.V_I.H.invokeExact(F1330, frame);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14496,7 +14596,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainVTTilesLoadPerFrame()} */
     public static int getLandscapeTerrainVTTilesLoadPerFrame() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1321);
+            return (int) Shapes.I_.H.invokeExact(F1331);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14505,7 +14605,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainVTTilesReloadPerFrame(int frame)} */
     public static void setLandscapeTerrainVTTilesReloadPerFrame(int frame) {
         try {
-            Shapes.V_I.H.invokeExact(F1322, frame);
+            Shapes.V_I.H.invokeExact(F1332, frame);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14514,7 +14614,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainVTTilesReloadPerFrame()} */
     public static int getLandscapeTerrainVTTilesReloadPerFrame() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1323);
+            return (int) Shapes.I_.H.invokeExact(F1333);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14523,7 +14623,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainVTSamplerFeedbackScreenResolution(int resolution)} */
     public static void setLandscapeTerrainVTSamplerFeedbackScreenResolution(int resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F1324, resolution);
+            Shapes.V_I.H.invokeExact(F1334, resolution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14532,7 +14632,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainVTSamplerFeedbackScreenResolution()} */
     public static int getLandscapeTerrainVTSamplerFeedbackScreenResolution() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1325);
+            return (int) Shapes.I_.H.invokeExact(F1335);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14541,7 +14641,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainVTSamplerFeedbackBufferResolution(const Math::vec2 & resolution)} */
     public static void setLandscapeTerrainVTSamplerFeedbackBufferResolution(Vec2f resolution) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1326, s.in(Vec2f.CODEC, resolution));
+            Shapes.V_A.H.invokeExact(F1336, s.in(Vec2f.CODEC, resolution));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14550,7 +14650,7 @@ public final class Render {
     /** {@code Math::vec2 getLandscapeTerrainVTSamplerFeedbackBufferResolution()} */
     public static Vec2f getLandscapeTerrainVTSamplerFeedbackBufferResolution() {
         try (Scratch s = Scratch.push()) {
-            return Vec2f.CODEC.read((MemorySegment) Shapes.f2_.H.invokeExact(F1327, (SegmentAllocator) s), 0);
+            return Vec2f.CODEC.read((MemorySegment) Shapes.f2_.H.invokeExact(F1337, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14559,7 +14659,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainVTHashSize(int size)} */
     public static void setLandscapeTerrainVTHashSize(int size) {
         try {
-            Shapes.V_I.H.invokeExact(F1328, size);
+            Shapes.V_I.H.invokeExact(F1338, size);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14568,7 +14668,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainVTHashSize()} */
     public static int getLandscapeTerrainVTHashSize() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1329);
+            return (int) Shapes.I_.H.invokeExact(F1339);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14577,7 +14677,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainVTHashSizeNumberMistakes(int mistakes)} */
     public static void setLandscapeTerrainVTHashSizeNumberMistakes(int mistakes) {
         try {
-            Shapes.V_I.H.invokeExact(F1330, mistakes);
+            Shapes.V_I.H.invokeExact(F1340, mistakes);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14586,7 +14686,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainVTHashSizeNumberMistakes()} */
     public static int getLandscapeTerrainVTHashSizeNumberMistakes() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1331);
+            return (int) Shapes.I_.H.invokeExact(F1341);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14595,7 +14695,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainStreamingThreads(int threads)} */
     public static void setLandscapeTerrainStreamingThreads(int threads) {
         try {
-            Shapes.V_I.H.invokeExact(F1332, threads);
+            Shapes.V_I.H.invokeExact(F1342, threads);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14604,7 +14704,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainStreamingThreads()} */
     public static int getLandscapeTerrainStreamingThreads() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1333);
+            return (int) Shapes.I_.H.invokeExact(F1343);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14613,7 +14713,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainStreamingPerLods(bool lods)} */
     public static void setLandscapeTerrainStreamingPerLods(boolean lods) {
         try {
-            Shapes.V_Z.H.invokeExact(F1334, lods);
+            Shapes.V_Z.H.invokeExact(F1344, lods);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14622,7 +14722,7 @@ public final class Render {
     /** {@code bool isLandscapeTerrainStreamingPerLods()} */
     public static boolean isLandscapeTerrainStreamingPerLods() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1335);
+            return (boolean) Shapes.Z_.H.invokeExact(F1345);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14631,7 +14731,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainDetailResolutionAlbedo(int albedo)} */
     public static void setLandscapeTerrainDetailResolutionAlbedo(int albedo) {
         try {
-            Shapes.V_I.H.invokeExact(F1336, albedo);
+            Shapes.V_I.H.invokeExact(F1346, albedo);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14640,7 +14740,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainDetailResolutionAlbedo()} */
     public static int getLandscapeTerrainDetailResolutionAlbedo() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1337);
+            return (int) Shapes.I_.H.invokeExact(F1347);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14649,7 +14749,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainDetailResolutionHeight(int height)} */
     public static void setLandscapeTerrainDetailResolutionHeight(int height) {
         try {
-            Shapes.V_I.H.invokeExact(F1338, height);
+            Shapes.V_I.H.invokeExact(F1348, height);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14658,7 +14758,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainDetailResolutionHeight()} */
     public static int getLandscapeTerrainDetailResolutionHeight() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1339);
+            return (int) Shapes.I_.H.invokeExact(F1349);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14667,7 +14767,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainDetailResolutionAdditionalMask(int mask)} */
     public static void setLandscapeTerrainDetailResolutionAdditionalMask(int mask) {
         try {
-            Shapes.V_I.H.invokeExact(F1340, mask);
+            Shapes.V_I.H.invokeExact(F1350, mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14676,7 +14776,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainDetailResolutionAdditionalMask()} */
     public static int getLandscapeTerrainDetailResolutionAdditionalMask() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1341);
+            return (int) Shapes.I_.H.invokeExact(F1351);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14685,7 +14785,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainDetailCompression(int compression)} */
     public static void setLandscapeTerrainDetailCompression(int compression) {
         try {
-            Shapes.V_I.H.invokeExact(F1342, compression);
+            Shapes.V_I.H.invokeExact(F1352, compression);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14694,7 +14794,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainDetailCompression()} */
     public static int getLandscapeTerrainDetailCompression() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1343);
+            return (int) Shapes.I_.H.invokeExact(F1353);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14703,7 +14803,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainGeometryHoles(bool holes)} */
     public static void setLandscapeTerrainGeometryHoles(boolean holes) {
         try {
-            Shapes.V_Z.H.invokeExact(F1344, holes);
+            Shapes.V_Z.H.invokeExact(F1354, holes);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14712,7 +14812,7 @@ public final class Render {
     /** {@code bool isLandscapeTerrainGeometryHoles()} */
     public static boolean isLandscapeTerrainGeometryHoles() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1345);
+            return (boolean) Shapes.Z_.H.invokeExact(F1355);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14721,7 +14821,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainGeometryPolygonSize(float size)} */
     public static void setLandscapeTerrainGeometryPolygonSize(float size) {
         try {
-            Shapes.V_F.H.invokeExact(F1346, size);
+            Shapes.V_F.H.invokeExact(F1356, size);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14730,7 +14830,7 @@ public final class Render {
     /** {@code float getLandscapeTerrainGeometryPolygonSize()} */
     public static float getLandscapeTerrainGeometryPolygonSize() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1347);
+            return (float) Shapes.F_.H.invokeExact(F1357);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14739,7 +14839,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainGeometryProgression(float progression)} */
     public static void setLandscapeTerrainGeometryProgression(float progression) {
         try {
-            Shapes.V_F.H.invokeExact(F1348, progression);
+            Shapes.V_F.H.invokeExact(F1358, progression);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14748,7 +14848,7 @@ public final class Render {
     /** {@code float getLandscapeTerrainGeometryProgression()} */
     public static float getLandscapeTerrainGeometryProgression() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1349);
+            return (float) Shapes.F_.H.invokeExact(F1359);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14757,7 +14857,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainGeometrySubpixelReduction(float reduction)} */
     public static void setLandscapeTerrainGeometrySubpixelReduction(float reduction) {
         try {
-            Shapes.V_F.H.invokeExact(F1350, reduction);
+            Shapes.V_F.H.invokeExact(F1360, reduction);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14766,7 +14866,7 @@ public final class Render {
     /** {@code float getLandscapeTerrainGeometrySubpixelReduction()} */
     public static float getLandscapeTerrainGeometrySubpixelReduction() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1351);
+            return (float) Shapes.F_.H.invokeExact(F1361);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14775,7 +14875,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainGeometryDetailMaxHeight(float height)} */
     public static void setLandscapeTerrainGeometryDetailMaxHeight(float height) {
         try {
-            Shapes.V_F.H.invokeExact(F1352, height);
+            Shapes.V_F.H.invokeExact(F1362, height);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14784,7 +14884,7 @@ public final class Render {
     /** {@code float getLandscapeTerrainGeometryDetailMaxHeight()} */
     public static float getLandscapeTerrainGeometryDetailMaxHeight() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1353);
+            return (float) Shapes.F_.H.invokeExact(F1363);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14793,7 +14893,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainCullingFrustumAggressive(bool aggressive)} */
     public static void setLandscapeTerrainCullingFrustumAggressive(boolean aggressive) {
         try {
-            Shapes.V_Z.H.invokeExact(F1354, aggressive);
+            Shapes.V_Z.H.invokeExact(F1364, aggressive);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14802,7 +14902,7 @@ public final class Render {
     /** {@code bool isLandscapeTerrainCullingFrustumAggressive()} */
     public static boolean isLandscapeTerrainCullingFrustumAggressive() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1355);
+            return (boolean) Shapes.Z_.H.invokeExact(F1365);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14811,7 +14911,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainCullingObliqueFrustum(float frustum)} */
     public static void setLandscapeTerrainCullingObliqueFrustum(float frustum) {
         try {
-            Shapes.V_F.H.invokeExact(F1356, frustum);
+            Shapes.V_F.H.invokeExact(F1366, frustum);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14820,7 +14920,7 @@ public final class Render {
     /** {@code float getLandscapeTerrainCullingObliqueFrustum()} */
     public static float getLandscapeTerrainCullingObliqueFrustum() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1357);
+            return (float) Shapes.F_.H.invokeExact(F1367);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14829,7 +14929,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainCullingByDepth(bool depth)} */
     public static void setLandscapeTerrainCullingByDepth(boolean depth) {
         try {
-            Shapes.V_Z.H.invokeExact(F1358, depth);
+            Shapes.V_Z.H.invokeExact(F1368, depth);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14838,7 +14938,7 @@ public final class Render {
     /** {@code bool isLandscapeTerrainCullingByDepth()} */
     public static boolean isLandscapeTerrainCullingByDepth() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1359);
+            return (boolean) Shapes.Z_.H.invokeExact(F1369);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14847,7 +14947,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainCullingDepthResolution(int resolution)} */
     public static void setLandscapeTerrainCullingDepthResolution(int resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F1360, resolution);
+            Shapes.V_I.H.invokeExact(F1370, resolution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14856,7 +14956,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainCullingDepthResolution()} */
     public static int getLandscapeTerrainCullingDepthResolution() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1361);
+            return (int) Shapes.I_.H.invokeExact(F1371);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14865,7 +14965,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainCullingPatchResolutionGPU(int landscapeterraincullingpatchresolutiongpu)} */
     public static void setLandscapeTerrainCullingPatchResolutionGPU(int landscapeterraincullingpatchresolutiongpu) {
         try {
-            Shapes.V_I.H.invokeExact(F1362, landscapeterraincullingpatchresolutiongpu);
+            Shapes.V_I.H.invokeExact(F1372, landscapeterraincullingpatchresolutiongpu);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14874,7 +14974,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainCullingPatchResolutionGPU()} */
     public static int getLandscapeTerrainCullingPatchResolutionGPU() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1363);
+            return (int) Shapes.I_.H.invokeExact(F1373);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14883,7 +14983,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainCullingPatchResolutionCPU(int landscapeterraincullingpatchresolutioncpu)} */
     public static void setLandscapeTerrainCullingPatchResolutionCPU(int landscapeterraincullingpatchresolutioncpu) {
         try {
-            Shapes.V_I.H.invokeExact(F1364, landscapeterraincullingpatchresolutioncpu);
+            Shapes.V_I.H.invokeExact(F1374, landscapeterraincullingpatchresolutioncpu);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14892,7 +14992,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainCullingPatchResolutionCPU()} */
     public static int getLandscapeTerrainCullingPatchResolutionCPU() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1365);
+            return (int) Shapes.I_.H.invokeExact(F1375);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14901,7 +15001,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainCullingPatchBatching(int batching)} */
     public static void setLandscapeTerrainCullingPatchBatching(int batching) {
         try {
-            Shapes.V_I.H.invokeExact(F1366, batching);
+            Shapes.V_I.H.invokeExact(F1376, batching);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14910,7 +15010,7 @@ public final class Render {
     /** {@code int getLandscapeTerrainCullingPatchBatching()} */
     public static int getLandscapeTerrainCullingPatchBatching() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1367);
+            return (int) Shapes.I_.H.invokeExact(F1377);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14919,7 +15019,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainCullingPaddingTriangles(float triangles)} */
     public static void setLandscapeTerrainCullingPaddingTriangles(float triangles) {
         try {
-            Shapes.V_F.H.invokeExact(F1368, triangles);
+            Shapes.V_F.H.invokeExact(F1378, triangles);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14928,7 +15028,7 @@ public final class Render {
     /** {@code float getLandscapeTerrainCullingPaddingTriangles()} */
     public static float getLandscapeTerrainCullingPaddingTriangles() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1369);
+            return (float) Shapes.F_.H.invokeExact(F1379);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14937,7 +15037,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainCullingPaddingPatchGPU(float landscapeterraincullingpaddingpatchgpu)} */
     public static void setLandscapeTerrainCullingPaddingPatchGPU(float landscapeterraincullingpaddingpatchgpu) {
         try {
-            Shapes.V_F.H.invokeExact(F1370, landscapeterraincullingpaddingpatchgpu);
+            Shapes.V_F.H.invokeExact(F1380, landscapeterraincullingpaddingpatchgpu);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14946,7 +15046,7 @@ public final class Render {
     /** {@code float getLandscapeTerrainCullingPaddingPatchGPU()} */
     public static float getLandscapeTerrainCullingPaddingPatchGPU() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1371);
+            return (float) Shapes.F_.H.invokeExact(F1381);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14955,7 +15055,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainCullingPaddingPatchCPU(float landscapeterraincullingpaddingpatchcpu)} */
     public static void setLandscapeTerrainCullingPaddingPatchCPU(float landscapeterraincullingpaddingpatchcpu) {
         try {
-            Shapes.V_F.H.invokeExact(F1372, landscapeterraincullingpaddingpatchcpu);
+            Shapes.V_F.H.invokeExact(F1382, landscapeterraincullingpaddingpatchcpu);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14964,7 +15064,7 @@ public final class Render {
     /** {@code float getLandscapeTerrainCullingPaddingPatchCPU()} */
     public static float getLandscapeTerrainCullingPaddingPatchCPU() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1373);
+            return (float) Shapes.F_.H.invokeExact(F1383);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14973,7 +15073,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainCullingMap(float map)} */
     public static void setLandscapeTerrainCullingMap(float map) {
         try {
-            Shapes.V_F.H.invokeExact(F1374, map);
+            Shapes.V_F.H.invokeExact(F1384, map);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14982,7 +15082,7 @@ public final class Render {
     /** {@code float getLandscapeTerrainCullingMap()} */
     public static float getLandscapeTerrainCullingMap() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1375);
+            return (float) Shapes.F_.H.invokeExact(F1385);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -14991,7 +15091,7 @@ public final class Render {
     /** {@code void setLandscapeTerrainMaskDithering(float dithering)} */
     public static void setLandscapeTerrainMaskDithering(float dithering) {
         try {
-            Shapes.V_F.H.invokeExact(F1376, dithering);
+            Shapes.V_F.H.invokeExact(F1386, dithering);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15000,7 +15100,7 @@ public final class Render {
     /** {@code float getLandscapeTerrainMaskDithering()} */
     public static float getLandscapeTerrainMaskDithering() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1377);
+            return (float) Shapes.F_.H.invokeExact(F1387);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15009,7 +15109,7 @@ public final class Render {
     /** {@code void setLandscapeCacheCPUSize(int size)} */
     public static void setLandscapeCacheCPUSize(int size) {
         try {
-            Shapes.V_I.H.invokeExact(F1378, size);
+            Shapes.V_I.H.invokeExact(F1388, size);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15018,7 +15118,7 @@ public final class Render {
     /** {@code int getLandscapeCacheCPUSize()} */
     public static int getLandscapeCacheCPUSize() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1379);
+            return (int) Shapes.I_.H.invokeExact(F1389);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15027,7 +15127,7 @@ public final class Render {
     /** {@code void setLandscapeCacheCPUPrefetchRadius(float radius)} */
     public static void setLandscapeCacheCPUPrefetchRadius(float radius) {
         try {
-            Shapes.V_F.H.invokeExact(F1380, radius);
+            Shapes.V_F.H.invokeExact(F1390, radius);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15036,7 +15136,7 @@ public final class Render {
     /** {@code float getLandscapeCacheCPUPrefetchRadius()} */
     public static float getLandscapeCacheCPUPrefetchRadius() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1381);
+            return (float) Shapes.F_.H.invokeExact(F1391);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15045,7 +15145,7 @@ public final class Render {
     /** {@code void setLandscapeCacheGPUSize(int size)} */
     public static void setLandscapeCacheGPUSize(int size) {
         try {
-            Shapes.V_I.H.invokeExact(F1382, size);
+            Shapes.V_I.H.invokeExact(F1392, size);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15054,7 +15154,7 @@ public final class Render {
     /** {@code int getLandscapeCacheGPUSize()} */
     public static int getLandscapeCacheGPUSize() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1383);
+            return (int) Shapes.I_.H.invokeExact(F1393);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15063,7 +15163,7 @@ public final class Render {
     /** {@code void setLandscapeCacheGPULifeTime(int time)} */
     public static void setLandscapeCacheGPULifeTime(int time) {
         try {
-            Shapes.V_I.H.invokeExact(F1384, time);
+            Shapes.V_I.H.invokeExact(F1394, time);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15072,7 +15172,7 @@ public final class Render {
     /** {@code int getLandscapeCacheGPULifeTime()} */
     public static int getLandscapeCacheGPULifeTime() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1385);
+            return (int) Shapes.I_.H.invokeExact(F1395);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15081,7 +15181,7 @@ public final class Render {
     /** {@code void setLandscapeOperationsPerFrame(int frame)} */
     public static void setLandscapeOperationsPerFrame(int frame) {
         try {
-            Shapes.V_I.H.invokeExact(F1386, frame);
+            Shapes.V_I.H.invokeExact(F1396, frame);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15090,7 +15190,7 @@ public final class Render {
     /** {@code int getLandscapeOperationsPerFrame()} */
     public static int getLandscapeOperationsPerFrame() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1387);
+            return (int) Shapes.I_.H.invokeExact(F1397);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15099,7 +15199,7 @@ public final class Render {
     /** {@code void setTerrainGlobalTriplanar(bool triplanar)} */
     public static void setTerrainGlobalTriplanar(boolean triplanar) {
         try {
-            Shapes.V_Z.H.invokeExact(F1388, triplanar);
+            Shapes.V_Z.H.invokeExact(F1398, triplanar);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15108,7 +15208,7 @@ public final class Render {
     /** {@code bool isTerrainGlobalTriplanar()} */
     public static boolean isTerrainGlobalTriplanar() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1389);
+            return (boolean) Shapes.Z_.H.invokeExact(F1399);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15117,7 +15217,7 @@ public final class Render {
     /** {@code void setTerrainGlobalDisplacement(bool displacement)} */
     public static void setTerrainGlobalDisplacement(boolean displacement) {
         try {
-            Shapes.V_Z.H.invokeExact(F1390, displacement);
+            Shapes.V_Z.H.invokeExact(F1400, displacement);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15126,7 +15226,7 @@ public final class Render {
     /** {@code bool isTerrainGlobalDisplacement()} */
     public static boolean isTerrainGlobalDisplacement() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1391);
+            return (boolean) Shapes.Z_.H.invokeExact(F1401);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15135,7 +15235,7 @@ public final class Render {
     /** {@code void setTerrainGlobalDisplacementNormal(bool normal)} */
     public static void setTerrainGlobalDisplacementNormal(boolean normal) {
         try {
-            Shapes.V_Z.H.invokeExact(F1392, normal);
+            Shapes.V_Z.H.invokeExact(F1402, normal);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15144,7 +15244,7 @@ public final class Render {
     /** {@code bool isTerrainGlobalDisplacementNormal()} */
     public static boolean isTerrainGlobalDisplacementNormal() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1393);
+            return (boolean) Shapes.Z_.H.invokeExact(F1403);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15153,7 +15253,7 @@ public final class Render {
     /** {@code void setTerrainGlobalAnisotropy(int anisotropy)} */
     public static void setTerrainGlobalAnisotropy(int anisotropy) {
         try {
-            Shapes.V_I.H.invokeExact(F1394, anisotropy);
+            Shapes.V_I.H.invokeExact(F1404, anisotropy);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15162,7 +15262,7 @@ public final class Render {
     /** {@code int getTerrainGlobalAnisotropy()} */
     public static int getTerrainGlobalAnisotropy() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1395);
+            return (int) Shapes.I_.H.invokeExact(F1405);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15171,7 +15271,7 @@ public final class Render {
     /** {@code void setTerrainGlobalHoles(bool holes)} */
     public static void setTerrainGlobalHoles(boolean holes) {
         try {
-            Shapes.V_Z.H.invokeExact(F1396, holes);
+            Shapes.V_Z.H.invokeExact(F1406, holes);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15180,7 +15280,7 @@ public final class Render {
     /** {@code bool isTerrainGlobalHoles()} */
     public static boolean isTerrainGlobalHoles() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1397);
+            return (boolean) Shapes.Z_.H.invokeExact(F1407);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15189,7 +15289,7 @@ public final class Render {
     /** {@code void setWaterGeometryPreset(int preset)} */
     public static void setWaterGeometryPreset(int preset) {
         try {
-            Shapes.V_I.H.invokeExact(F1398, preset);
+            Shapes.V_I.H.invokeExact(F1408, preset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15198,7 +15298,7 @@ public final class Render {
     /** {@code int getWaterGeometryPreset()} */
     public static int getWaterGeometryPreset() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1399);
+            return (int) Shapes.I_.H.invokeExact(F1409);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15207,7 +15307,7 @@ public final class Render {
     /** {@code int getWaterGeometryPresetNumNames()} */
     public static int getWaterGeometryPresetNumNames() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1400);
+            return (int) Shapes.I_.H.invokeExact(F1410);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15216,7 +15316,7 @@ public final class Render {
     /** {@code const char * getWaterGeometryPresetName(int num)} */
     public static String getWaterGeometryPresetName(int num) {
         try {
-            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F1401, num));
+            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F1411, num));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15225,7 +15325,7 @@ public final class Render {
     /** {@code void setWaterVisibleDistance(float distance)} */
     public static void setWaterVisibleDistance(float distance) {
         try {
-            Shapes.V_F.H.invokeExact(F1402, distance);
+            Shapes.V_F.H.invokeExact(F1412, distance);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15234,7 +15334,7 @@ public final class Render {
     /** {@code float getWaterVisibleDistance()} */
     public static float getWaterVisibleDistance() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1403);
+            return (float) Shapes.F_.H.invokeExact(F1413);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15243,7 +15343,7 @@ public final class Render {
     /** {@code void setWaterGeometryPolygonSize(float size)} */
     public static void setWaterGeometryPolygonSize(float size) {
         try {
-            Shapes.V_F.H.invokeExact(F1404, size);
+            Shapes.V_F.H.invokeExact(F1414, size);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15252,7 +15352,7 @@ public final class Render {
     /** {@code float getWaterGeometryPolygonSize()} */
     public static float getWaterGeometryPolygonSize() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1405);
+            return (float) Shapes.F_.H.invokeExact(F1415);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15261,7 +15361,7 @@ public final class Render {
     /** {@code void setWaterGeometryProgression(float progression)} */
     public static void setWaterGeometryProgression(float progression) {
         try {
-            Shapes.V_F.H.invokeExact(F1406, progression);
+            Shapes.V_F.H.invokeExact(F1416, progression);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15270,7 +15370,7 @@ public final class Render {
     /** {@code float getWaterGeometryProgression()} */
     public static float getWaterGeometryProgression() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1407);
+            return (float) Shapes.F_.H.invokeExact(F1417);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15279,7 +15379,7 @@ public final class Render {
     /** {@code void setWaterGeometryProgressionFovMin(float val)} */
     public static void setWaterGeometryProgressionFovMin(float val) {
         try {
-            Shapes.V_F.H.invokeExact(F1408, val);
+            Shapes.V_F.H.invokeExact(F1418, val);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15288,7 +15388,7 @@ public final class Render {
     /** {@code float getWaterGeometryProgressionFovMin()} */
     public static float getWaterGeometryProgressionFovMin() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1409);
+            return (float) Shapes.F_.H.invokeExact(F1419);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15297,7 +15397,7 @@ public final class Render {
     /** {@code void setWaterGeometryProgressionFovScale(float scale)} */
     public static void setWaterGeometryProgressionFovScale(float scale) {
         try {
-            Shapes.V_F.H.invokeExact(F1410, scale);
+            Shapes.V_F.H.invokeExact(F1420, scale);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15306,7 +15406,7 @@ public final class Render {
     /** {@code float getWaterGeometryProgressionFovScale()} */
     public static float getWaterGeometryProgressionFovScale() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1411);
+            return (float) Shapes.F_.H.invokeExact(F1421);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15315,7 +15415,7 @@ public final class Render {
     /** {@code void setWaterGeometryFadeLods(float lods)} */
     public static void setWaterGeometryFadeLods(float lods) {
         try {
-            Shapes.V_F.H.invokeExact(F1412, lods);
+            Shapes.V_F.H.invokeExact(F1422, lods);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15324,7 +15424,7 @@ public final class Render {
     /** {@code float getWaterGeometryFadeLods()} */
     public static float getWaterGeometryFadeLods() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1413);
+            return (float) Shapes.F_.H.invokeExact(F1423);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15333,7 +15433,7 @@ public final class Render {
     /** {@code void setWaterGeometrySubpixelReduction(float reduction)} */
     public static void setWaterGeometrySubpixelReduction(float reduction) {
         try {
-            Shapes.V_F.H.invokeExact(F1414, reduction);
+            Shapes.V_F.H.invokeExact(F1424, reduction);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15342,7 +15442,7 @@ public final class Render {
     /** {@code float getWaterGeometrySubpixelReduction()} */
     public static float getWaterGeometrySubpixelReduction() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1415);
+            return (float) Shapes.F_.H.invokeExact(F1425);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15351,7 +15451,7 @@ public final class Render {
     /** {@code void setWaterCullingAggressive(bool aggressive)} */
     public static void setWaterCullingAggressive(boolean aggressive) {
         try {
-            Shapes.V_Z.H.invokeExact(F1416, aggressive);
+            Shapes.V_Z.H.invokeExact(F1426, aggressive);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15360,7 +15460,7 @@ public final class Render {
     /** {@code bool isWaterCullingAggressive()} */
     public static boolean isWaterCullingAggressive() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1417);
+            return (boolean) Shapes.Z_.H.invokeExact(F1427);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15369,7 +15469,7 @@ public final class Render {
     /** {@code void setWaterCullingFrustumPadding(float padding)} */
     public static void setWaterCullingFrustumPadding(float padding) {
         try {
-            Shapes.V_F.H.invokeExact(F1418, padding);
+            Shapes.V_F.H.invokeExact(F1428, padding);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15378,7 +15478,7 @@ public final class Render {
     /** {@code float getWaterCullingFrustumPadding()} */
     public static float getWaterCullingFrustumPadding() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1419);
+            return (float) Shapes.F_.H.invokeExact(F1429);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15387,7 +15487,7 @@ public final class Render {
     /** {@code void setWaterCullingObliqueFrustum(float frustum)} */
     public static void setWaterCullingObliqueFrustum(float frustum) {
         try {
-            Shapes.V_F.H.invokeExact(F1420, frustum);
+            Shapes.V_F.H.invokeExact(F1430, frustum);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15396,7 +15496,7 @@ public final class Render {
     /** {@code float getWaterCullingObliqueFrustum()} */
     public static float getWaterCullingObliqueFrustum() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1421);
+            return (float) Shapes.F_.H.invokeExact(F1431);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15405,7 +15505,7 @@ public final class Render {
     /** {@code void setWaterEnabled(bool enabled)} */
     public static void setWaterEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F1422, enabled);
+            Shapes.V_Z.H.invokeExact(F1432, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15414,7 +15514,7 @@ public final class Render {
     /** {@code bool isWaterEnabled()} */
     public static boolean isWaterEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1423);
+            return (boolean) Shapes.Z_.H.invokeExact(F1433);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15423,7 +15523,7 @@ public final class Render {
     /** {@code void setWaterSSR(bool waterssr)} */
     public static void setWaterSSR(boolean waterssr) {
         try {
-            Shapes.V_Z.H.invokeExact(F1424, waterssr);
+            Shapes.V_Z.H.invokeExact(F1434, waterssr);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15432,7 +15532,7 @@ public final class Render {
     /** {@code bool isWaterSSR()} */
     public static boolean isWaterSSR() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1425);
+            return (boolean) Shapes.Z_.H.invokeExact(F1435);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15441,7 +15541,7 @@ public final class Render {
     /** {@code void setWaterSSRIncreasedAccuracy(bool accuracy)} */
     public static void setWaterSSRIncreasedAccuracy(boolean accuracy) {
         try {
-            Shapes.V_Z.H.invokeExact(F1426, accuracy);
+            Shapes.V_Z.H.invokeExact(F1436, accuracy);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15450,7 +15550,7 @@ public final class Render {
     /** {@code bool isWaterSSRIncreasedAccuracy()} */
     public static boolean isWaterSSRIncreasedAccuracy() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1427);
+            return (boolean) Shapes.Z_.H.invokeExact(F1437);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15459,7 +15559,7 @@ public final class Render {
     /** {@code void setWaterShorelineWetness(bool wetness)} */
     public static void setWaterShorelineWetness(boolean wetness) {
         try {
-            Shapes.V_Z.H.invokeExact(F1428, wetness);
+            Shapes.V_Z.H.invokeExact(F1438, wetness);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15468,7 +15568,7 @@ public final class Render {
     /** {@code bool isWaterShorelineWetness()} */
     public static boolean isWaterShorelineWetness() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1429);
+            return (boolean) Shapes.Z_.H.invokeExact(F1439);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15477,7 +15577,7 @@ public final class Render {
     /** {@code void setWaterShafts(bool shafts)} */
     public static void setWaterShafts(boolean shafts) {
         try {
-            Shapes.V_Z.H.invokeExact(F1430, shafts);
+            Shapes.V_Z.H.invokeExact(F1440, shafts);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15486,7 +15586,7 @@ public final class Render {
     /** {@code bool isWaterShafts()} */
     public static boolean isWaterShafts() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1431);
+            return (boolean) Shapes.Z_.H.invokeExact(F1441);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15495,7 +15595,7 @@ public final class Render {
     /** {@code void setWaterOpacityDepth(bool depth)} */
     public static void setWaterOpacityDepth(boolean depth) {
         try {
-            Shapes.V_Z.H.invokeExact(F1432, depth);
+            Shapes.V_Z.H.invokeExact(F1442, depth);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15504,7 +15604,7 @@ public final class Render {
     /** {@code bool isWaterOpacityDepth()} */
     public static boolean isWaterOpacityDepth() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1433);
+            return (boolean) Shapes.Z_.H.invokeExact(F1443);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15513,7 +15613,7 @@ public final class Render {
     /** {@code void setWaterEnvironmentProbes(bool probes)} */
     public static void setWaterEnvironmentProbes(boolean probes) {
         try {
-            Shapes.V_Z.H.invokeExact(F1434, probes);
+            Shapes.V_Z.H.invokeExact(F1444, probes);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15522,7 +15622,7 @@ public final class Render {
     /** {@code bool isWaterEnvironmentProbes()} */
     public static boolean isWaterEnvironmentProbes() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1435);
+            return (boolean) Shapes.Z_.H.invokeExact(F1445);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15531,7 +15631,7 @@ public final class Render {
     /** {@code void setWaterPlanarProbes(bool probes)} */
     public static void setWaterPlanarProbes(boolean probes) {
         try {
-            Shapes.V_Z.H.invokeExact(F1436, probes);
+            Shapes.V_Z.H.invokeExact(F1446, probes);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15540,7 +15640,7 @@ public final class Render {
     /** {@code bool isWaterPlanarProbes()} */
     public static boolean isWaterPlanarProbes() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1437);
+            return (boolean) Shapes.Z_.H.invokeExact(F1447);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15549,7 +15649,7 @@ public final class Render {
     /** {@code void setWaterVoxelProbes(bool probes)} */
     public static void setWaterVoxelProbes(boolean probes) {
         try {
-            Shapes.V_Z.H.invokeExact(F1438, probes);
+            Shapes.V_Z.H.invokeExact(F1448, probes);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15558,7 +15658,7 @@ public final class Render {
     /** {@code bool isWaterVoxelProbes()} */
     public static boolean isWaterVoxelProbes() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1439);
+            return (boolean) Shapes.Z_.H.invokeExact(F1449);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15567,7 +15667,7 @@ public final class Render {
     /** {@code void setWaterLights(bool lights)} */
     public static void setWaterLights(boolean lights) {
         try {
-            Shapes.V_Z.H.invokeExact(F1440, lights);
+            Shapes.V_Z.H.invokeExact(F1450, lights);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15576,7 +15676,7 @@ public final class Render {
     /** {@code bool isWaterLights()} */
     public static boolean isWaterLights() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1441);
+            return (boolean) Shapes.Z_.H.invokeExact(F1451);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15585,7 +15685,7 @@ public final class Render {
     /** {@code void setWaterSSRQuality(int quality)} */
     public static void setWaterSSRQuality(int quality) {
         try {
-            Shapes.V_I.H.invokeExact(F1442, quality);
+            Shapes.V_I.H.invokeExact(F1452, quality);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15594,7 +15694,7 @@ public final class Render {
     /** {@code int getWaterSSRQuality()} */
     public static int getWaterSSRQuality() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1443);
+            return (int) Shapes.I_.H.invokeExact(F1453);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15603,7 +15703,7 @@ public final class Render {
     /** {@code void setWaterRefractionQuality(int quality)} */
     public static void setWaterRefractionQuality(int quality) {
         try {
-            Shapes.V_I.H.invokeExact(F1444, quality);
+            Shapes.V_I.H.invokeExact(F1454, quality);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15612,7 +15712,7 @@ public final class Render {
     /** {@code int getWaterRefractionQuality()} */
     public static int getWaterRefractionQuality() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1445);
+            return (int) Shapes.I_.H.invokeExact(F1455);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15621,7 +15721,7 @@ public final class Render {
     /** {@code void setWaterWaterlineAccuracy(int accuracy)} */
     public static void setWaterWaterlineAccuracy(int accuracy) {
         try {
-            Shapes.V_I.H.invokeExact(F1446, accuracy);
+            Shapes.V_I.H.invokeExact(F1456, accuracy);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15630,7 +15730,7 @@ public final class Render {
     /** {@code int getWaterWaterlineAccuracy()} */
     public static int getWaterWaterlineAccuracy() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1447);
+            return (int) Shapes.I_.H.invokeExact(F1457);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15639,7 +15739,7 @@ public final class Render {
     /** {@code void setWaterAnisotropy(int anisotropy)} */
     public static void setWaterAnisotropy(int anisotropy) {
         try {
-            Shapes.V_I.H.invokeExact(F1448, anisotropy);
+            Shapes.V_I.H.invokeExact(F1458, anisotropy);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15648,7 +15748,7 @@ public final class Render {
     /** {@code int getWaterAnisotropy()} */
     public static int getWaterAnisotropy() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1449);
+            return (int) Shapes.I_.H.invokeExact(F1459);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15657,7 +15757,7 @@ public final class Render {
     /** {@code void setCloudsEnabled(bool enabled)} */
     public static void setCloudsEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F1450, enabled);
+            Shapes.V_Z.H.invokeExact(F1460, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15666,7 +15766,7 @@ public final class Render {
     /** {@code bool isCloudsEnabled()} */
     public static boolean isCloudsEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1451);
+            return (boolean) Shapes.Z_.H.invokeExact(F1461);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15675,7 +15775,7 @@ public final class Render {
     /** {@code void setCloudsMode(int mode)} */
     public static void setCloudsMode(int mode) {
         try {
-            Shapes.V_I.H.invokeExact(F1452, mode);
+            Shapes.V_I.H.invokeExact(F1462, mode);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15684,7 +15784,7 @@ public final class Render {
     /** {@code int getCloudsMode()} */
     public static int getCloudsMode() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1453);
+            return (int) Shapes.I_.H.invokeExact(F1463);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15693,7 +15793,7 @@ public final class Render {
     /** {@code void setCloudsPanoramaResolution(int resolution)} */
     public static void setCloudsPanoramaResolution(int resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F1454, resolution);
+            Shapes.V_I.H.invokeExact(F1464, resolution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15702,7 +15802,7 @@ public final class Render {
     /** {@code int getCloudsPanoramaResolution()} */
     public static int getCloudsPanoramaResolution() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1455);
+            return (int) Shapes.I_.H.invokeExact(F1465);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15711,7 +15811,7 @@ public final class Render {
     /** {@code void setCloudsPanoramaReuse(bool reuse)} */
     public static void setCloudsPanoramaReuse(boolean reuse) {
         try {
-            Shapes.V_Z.H.invokeExact(F1456, reuse);
+            Shapes.V_Z.H.invokeExact(F1466, reuse);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15720,7 +15820,7 @@ public final class Render {
     /** {@code bool isCloudsPanoramaReuse()} */
     public static boolean isCloudsPanoramaReuse() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1457);
+            return (boolean) Shapes.Z_.H.invokeExact(F1467);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15729,7 +15829,7 @@ public final class Render {
     /** {@code void setCloudsQualityPreset(int preset)} */
     public static void setCloudsQualityPreset(int preset) {
         try {
-            Shapes.V_I.H.invokeExact(F1458, preset);
+            Shapes.V_I.H.invokeExact(F1468, preset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15738,7 +15838,7 @@ public final class Render {
     /** {@code int getCloudsQualityPreset()} */
     public static int getCloudsQualityPreset() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1459);
+            return (int) Shapes.I_.H.invokeExact(F1469);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15747,7 +15847,7 @@ public final class Render {
     /** {@code int getCloudsQualityPresetNumNames()} */
     public static int getCloudsQualityPresetNumNames() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1460);
+            return (int) Shapes.I_.H.invokeExact(F1470);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15756,7 +15856,7 @@ public final class Render {
     /** {@code const char * getCloudsQualityPresetName(int num)} */
     public static String getCloudsQualityPresetName(int num) {
         try {
-            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F1461, num));
+            return Native.string((MemorySegment) Shapes.A_I.H.invokeExact(F1471, num));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15765,7 +15865,7 @@ public final class Render {
     /** {@code void setCloudsGroundShadows(bool shadows)} */
     public static void setCloudsGroundShadows(boolean shadows) {
         try {
-            Shapes.V_Z.H.invokeExact(F1462, shadows);
+            Shapes.V_Z.H.invokeExact(F1472, shadows);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15774,7 +15874,7 @@ public final class Render {
     /** {@code bool isCloudsGroundShadows()} */
     public static boolean isCloudsGroundShadows() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1463);
+            return (boolean) Shapes.Z_.H.invokeExact(F1473);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15783,7 +15883,7 @@ public final class Render {
     /** {@code void setCloudsTransparentOrder(int order)} */
     public static void setCloudsTransparentOrder(int order) {
         try {
-            Shapes.V_I.H.invokeExact(F1464, order);
+            Shapes.V_I.H.invokeExact(F1474, order);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15792,7 +15892,7 @@ public final class Render {
     /** {@code int getCloudsTransparentOrder()} */
     public static int getCloudsTransparentOrder() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1465);
+            return (int) Shapes.I_.H.invokeExact(F1475);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15801,7 +15901,7 @@ public final class Render {
     /** {@code void setCloudsAccurateLayersSorting(bool sorting)} */
     public static void setCloudsAccurateLayersSorting(boolean sorting) {
         try {
-            Shapes.V_Z.H.invokeExact(F1466, sorting);
+            Shapes.V_Z.H.invokeExact(F1476, sorting);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15810,7 +15910,7 @@ public final class Render {
     /** {@code bool isCloudsAccurateLayersSorting()} */
     public static boolean isCloudsAccurateLayersSorting() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1467);
+            return (boolean) Shapes.Z_.H.invokeExact(F1477);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15819,7 +15919,7 @@ public final class Render {
     /** {@code void setCloudsLightingQuality(int quality)} */
     public static void setCloudsLightingQuality(int quality) {
         try {
-            Shapes.V_I.H.invokeExact(F1468, quality);
+            Shapes.V_I.H.invokeExact(F1478, quality);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15828,7 +15928,7 @@ public final class Render {
     /** {@code int getCloudsLightingQuality()} */
     public static int getCloudsLightingQuality() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1469);
+            return (int) Shapes.I_.H.invokeExact(F1479);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15837,7 +15937,7 @@ public final class Render {
     /** {@code void setCloudsSamplingQuality(int quality)} */
     public static void setCloudsSamplingQuality(int quality) {
         try {
-            Shapes.V_I.H.invokeExact(F1470, quality);
+            Shapes.V_I.H.invokeExact(F1480, quality);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15846,7 +15946,7 @@ public final class Render {
     /** {@code int getCloudsSamplingQuality()} */
     public static int getCloudsSamplingQuality() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1471);
+            return (int) Shapes.I_.H.invokeExact(F1481);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15855,7 +15955,7 @@ public final class Render {
     /** {@code void setCloudsLightingTraceLength(float length)} */
     public static void setCloudsLightingTraceLength(float length) {
         try {
-            Shapes.V_F.H.invokeExact(F1472, length);
+            Shapes.V_F.H.invokeExact(F1482, length);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15864,7 +15964,7 @@ public final class Render {
     /** {@code float getCloudsLightingTraceLength()} */
     public static float getCloudsLightingTraceLength() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1473);
+            return (float) Shapes.F_.H.invokeExact(F1483);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15873,7 +15973,7 @@ public final class Render {
     /** {@code void setCloudsLightingConeRadius(float radius)} */
     public static void setCloudsLightingConeRadius(float radius) {
         try {
-            Shapes.V_F.H.invokeExact(F1474, radius);
+            Shapes.V_F.H.invokeExact(F1484, radius);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15882,7 +15982,7 @@ public final class Render {
     /** {@code float getCloudsLightingConeRadius()} */
     public static float getCloudsLightingConeRadius() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1475);
+            return (float) Shapes.F_.H.invokeExact(F1485);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15891,7 +15991,7 @@ public final class Render {
     /** {@code void setCloudsLightingSamplesDistribution(float distribution)} */
     public static void setCloudsLightingSamplesDistribution(float distribution) {
         try {
-            Shapes.V_F.H.invokeExact(F1476, distribution);
+            Shapes.V_F.H.invokeExact(F1486, distribution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15900,7 +16000,7 @@ public final class Render {
     /** {@code float getCloudsLightingSamplesDistribution()} */
     public static float getCloudsLightingSamplesDistribution() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1477);
+            return (float) Shapes.F_.H.invokeExact(F1487);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15909,7 +16009,7 @@ public final class Render {
     /** {@code void setCloudsDynamicCoverageArea(float area)} */
     public static void setCloudsDynamicCoverageArea(float area) {
         try {
-            Shapes.V_F.H.invokeExact(F1478, area);
+            Shapes.V_F.H.invokeExact(F1488, area);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15918,7 +16018,7 @@ public final class Render {
     /** {@code float getCloudsDynamicCoverageArea()} */
     public static float getCloudsDynamicCoverageArea() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1479);
+            return (float) Shapes.F_.H.invokeExact(F1489);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15927,7 +16027,7 @@ public final class Render {
     /** {@code void setCloudsDynamicCoverageResolution(int resolution)} */
     public static void setCloudsDynamicCoverageResolution(int resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F1480, resolution);
+            Shapes.V_I.H.invokeExact(F1490, resolution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15936,7 +16036,7 @@ public final class Render {
     /** {@code int getCloudsDynamicCoverageResolution()} */
     public static int getCloudsDynamicCoverageResolution() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1481);
+            return (int) Shapes.I_.H.invokeExact(F1491);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15945,7 +16045,7 @@ public final class Render {
     /** {@code void setCloudsInterleavedRendering(int rendering)} */
     public static void setCloudsInterleavedRendering(int rendering) {
         try {
-            Shapes.V_I.H.invokeExact(F1482, rendering);
+            Shapes.V_I.H.invokeExact(F1492, rendering);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15954,7 +16054,7 @@ public final class Render {
     /** {@code int getCloudsInterleavedRendering()} */
     public static int getCloudsInterleavedRendering() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1483);
+            return (int) Shapes.I_.H.invokeExact(F1493);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15963,7 +16063,7 @@ public final class Render {
     /** {@code void setCloudsDownsamplingRendering(int rendering)} */
     public static void setCloudsDownsamplingRendering(int rendering) {
         try {
-            Shapes.V_I.H.invokeExact(F1484, rendering);
+            Shapes.V_I.H.invokeExact(F1494, rendering);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15972,7 +16072,7 @@ public final class Render {
     /** {@code int getCloudsDownsamplingRendering()} */
     public static int getCloudsDownsamplingRendering() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1485);
+            return (int) Shapes.I_.H.invokeExact(F1495);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15981,7 +16081,7 @@ public final class Render {
     /** {@code void setCloudsDepthBasedReconstruction(bool reconstruction)} */
     public static void setCloudsDepthBasedReconstruction(boolean reconstruction) {
         try {
-            Shapes.V_Z.H.invokeExact(F1486, reconstruction);
+            Shapes.V_Z.H.invokeExact(F1496, reconstruction);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15990,7 +16090,7 @@ public final class Render {
     /** {@code bool isCloudsDepthBasedReconstruction()} */
     public static boolean isCloudsDepthBasedReconstruction() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1487);
+            return (boolean) Shapes.Z_.H.invokeExact(F1497);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -15999,7 +16099,7 @@ public final class Render {
     /** {@code void setCloudsDepthBasedReconstructionThreshold(float threshold)} */
     public static void setCloudsDepthBasedReconstructionThreshold(float threshold) {
         try {
-            Shapes.V_F.H.invokeExact(F1488, threshold);
+            Shapes.V_F.H.invokeExact(F1498, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16008,7 +16108,7 @@ public final class Render {
     /** {@code float getCloudsDepthBasedReconstructionThreshold()} */
     public static float getCloudsDepthBasedReconstructionThreshold() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1489);
+            return (float) Shapes.F_.H.invokeExact(F1499);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16017,7 +16117,7 @@ public final class Render {
     /** {@code void setCloudsInterleavedRenderingTemporal(bool temporal)} */
     public static void setCloudsInterleavedRenderingTemporal(boolean temporal) {
         try {
-            Shapes.V_Z.H.invokeExact(F1490, temporal);
+            Shapes.V_Z.H.invokeExact(F1500, temporal);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16026,7 +16126,7 @@ public final class Render {
     /** {@code bool isCloudsInterleavedRenderingTemporal()} */
     public static boolean isCloudsInterleavedRenderingTemporal() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1491);
+            return (boolean) Shapes.Z_.H.invokeExact(F1501);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16035,7 +16135,7 @@ public final class Render {
     /** {@code void setCloudsSamplesCount(int count)} */
     public static void setCloudsSamplesCount(int count) {
         try {
-            Shapes.V_I.H.invokeExact(F1492, count);
+            Shapes.V_I.H.invokeExact(F1502, count);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16044,7 +16144,7 @@ public final class Render {
     /** {@code int getCloudsSamplesCount()} */
     public static int getCloudsSamplesCount() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1493);
+            return (int) Shapes.I_.H.invokeExact(F1503);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16053,7 +16153,7 @@ public final class Render {
     /** {@code void setCloudDistortionTexture(int texture)} */
     public static void setCloudDistortionTexture(int texture) {
         try {
-            Shapes.V_I.H.invokeExact(F1494, texture);
+            Shapes.V_I.H.invokeExact(F1504, texture);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16062,7 +16162,7 @@ public final class Render {
     /** {@code int getCloudDistortionTexture()} */
     public static int getCloudDistortionTexture() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1495);
+            return (int) Shapes.I_.H.invokeExact(F1505);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16071,7 +16171,7 @@ public final class Render {
     /** {@code void setCloudsSoftIntersection(float intersection)} */
     public static void setCloudsSoftIntersection(float intersection) {
         try {
-            Shapes.V_F.H.invokeExact(F1496, intersection);
+            Shapes.V_F.H.invokeExact(F1506, intersection);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16080,7 +16180,7 @@ public final class Render {
     /** {@code float getCloudsSoftIntersection()} */
     public static float getCloudsSoftIntersection() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1497);
+            return (float) Shapes.F_.H.invokeExact(F1507);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16089,7 +16189,7 @@ public final class Render {
     /** {@code void setCloudsNoiseStep(float step)} */
     public static void setCloudsNoiseStep(float step) {
         try {
-            Shapes.V_F.H.invokeExact(F1498, step);
+            Shapes.V_F.H.invokeExact(F1508, step);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16098,7 +16198,7 @@ public final class Render {
     /** {@code float getCloudsNoiseStep()} */
     public static float getCloudsNoiseStep() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1499);
+            return (float) Shapes.F_.H.invokeExact(F1509);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16107,7 +16207,7 @@ public final class Render {
     /** {@code void setCloudsNoiseIterations(float iterations)} */
     public static void setCloudsNoiseIterations(float iterations) {
         try {
-            Shapes.V_F.H.invokeExact(F1500, iterations);
+            Shapes.V_F.H.invokeExact(F1510, iterations);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16116,7 +16216,7 @@ public final class Render {
     /** {@code float getCloudsNoiseIterations()} */
     public static float getCloudsNoiseIterations() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1501);
+            return (float) Shapes.F_.H.invokeExact(F1511);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16125,7 +16225,7 @@ public final class Render {
     /** {@code void setCloudsNoiseLighting(float lighting)} */
     public static void setCloudsNoiseLighting(float lighting) {
         try {
-            Shapes.V_F.H.invokeExact(F1502, lighting);
+            Shapes.V_F.H.invokeExact(F1512, lighting);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16134,7 +16234,7 @@ public final class Render {
     /** {@code float getCloudsNoiseLighting()} */
     public static float getCloudsNoiseLighting() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1503);
+            return (float) Shapes.F_.H.invokeExact(F1513);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16143,7 +16243,7 @@ public final class Render {
     /** {@code void setCloudsNoiseStepSkip(float skip)} */
     public static void setCloudsNoiseStepSkip(float skip) {
         try {
-            Shapes.V_F.H.invokeExact(F1504, skip);
+            Shapes.V_F.H.invokeExact(F1514, skip);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16152,7 +16252,7 @@ public final class Render {
     /** {@code float getCloudsNoiseStepSkip()} */
     public static float getCloudsNoiseStepSkip() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1505);
+            return (float) Shapes.F_.H.invokeExact(F1515);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16161,7 +16261,7 @@ public final class Render {
     /** {@code void setCloudsStepAccuracy(float accuracy)} */
     public static void setCloudsStepAccuracy(float accuracy) {
         try {
-            Shapes.V_F.H.invokeExact(F1506, accuracy);
+            Shapes.V_F.H.invokeExact(F1516, accuracy);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16170,7 +16270,7 @@ public final class Render {
     /** {@code float getCloudsStepAccuracy()} */
     public static float getCloudsStepAccuracy() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1507);
+            return (float) Shapes.F_.H.invokeExact(F1517);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16179,7 +16279,7 @@ public final class Render {
     /** {@code void setCloudsRounded(bool rounded)} */
     public static void setCloudsRounded(boolean rounded) {
         try {
-            Shapes.V_Z.H.invokeExact(F1508, rounded);
+            Shapes.V_Z.H.invokeExact(F1518, rounded);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16188,7 +16288,7 @@ public final class Render {
     /** {@code bool isCloudsRounded()} */
     public static boolean isCloudsRounded() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1509);
+            return (boolean) Shapes.Z_.H.invokeExact(F1519);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16197,7 +16297,7 @@ public final class Render {
     /** {@code void setCloudsRoundedPlanetRadius(float radius)} */
     public static void setCloudsRoundedPlanetRadius(float radius) {
         try {
-            Shapes.V_F.H.invokeExact(F1510, radius);
+            Shapes.V_F.H.invokeExact(F1520, radius);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16206,7 +16306,7 @@ public final class Render {
     /** {@code float getCloudsRoundedPlanetRadius()} */
     public static float getCloudsRoundedPlanetRadius() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1511);
+            return (float) Shapes.F_.H.invokeExact(F1521);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16215,7 +16315,7 @@ public final class Render {
     /** {@code void setClouds3dTextureHorizontalResolution(int resolution)} */
     public static void setClouds3dTextureHorizontalResolution(int resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F1512, resolution);
+            Shapes.V_I.H.invokeExact(F1522, resolution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16224,7 +16324,7 @@ public final class Render {
     /** {@code int getClouds3dTextureHorizontalResolution()} */
     public static int getClouds3dTextureHorizontalResolution() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1513);
+            return (int) Shapes.I_.H.invokeExact(F1523);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16233,7 +16333,7 @@ public final class Render {
     /** {@code void setClouds3dTextureVerticalResolution(int resolution)} */
     public static void setClouds3dTextureVerticalResolution(int resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F1514, resolution);
+            Shapes.V_I.H.invokeExact(F1524, resolution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16242,7 +16342,7 @@ public final class Render {
     /** {@code int getClouds3dTextureVerticalResolution()} */
     public static int getClouds3dTextureVerticalResolution() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1515);
+            return (int) Shapes.I_.H.invokeExact(F1525);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16251,7 +16351,7 @@ public final class Render {
     /** {@code void setCloudsFarClipping(bool clipping)} */
     public static void setCloudsFarClipping(boolean clipping) {
         try {
-            Shapes.V_Z.H.invokeExact(F1516, clipping);
+            Shapes.V_Z.H.invokeExact(F1526, clipping);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16260,7 +16360,7 @@ public final class Render {
     /** {@code bool isCloudsFarClipping()} */
     public static boolean isCloudsFarClipping() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1517);
+            return (boolean) Shapes.Z_.H.invokeExact(F1527);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16269,7 +16369,7 @@ public final class Render {
     /** {@code void setCloudsEnvironmentTexturePath(const char * path)} */
     public static void setCloudsEnvironmentTexturePath(String path) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1518, s.utf8(path));
+            Shapes.V_A.H.invokeExact(F1528, s.utf8(path));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16278,7 +16378,7 @@ public final class Render {
     /** {@code const char * getCloudsEnvironmentTexturePath()} */
     public static String getCloudsEnvironmentTexturePath() {
         try {
-            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F1519));
+            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F1529));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16287,7 +16387,7 @@ public final class Render {
     /** {@code void setCloudsEnvironmentSky(bool sky)} */
     public static void setCloudsEnvironmentSky(boolean sky) {
         try {
-            Shapes.V_Z.H.invokeExact(F1520, sky);
+            Shapes.V_Z.H.invokeExact(F1530, sky);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16296,7 +16396,7 @@ public final class Render {
     /** {@code bool isCloudsEnvironmentSky()} */
     public static boolean isCloudsEnvironmentSky() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1521);
+            return (boolean) Shapes.Z_.H.invokeExact(F1531);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16305,7 +16405,7 @@ public final class Render {
     /** {@code void setCloudsEnvironmentSkyColor(const Math::vec4 & color)} */
     public static void setCloudsEnvironmentSkyColor(Vec4f color) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1522, s.in(Vec4f.CODEC, color));
+            Shapes.V_A.H.invokeExact(F1532, s.in(Vec4f.CODEC, color));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16314,7 +16414,7 @@ public final class Render {
     /** {@code Math::vec4 getCloudsEnvironmentSkyColor()} */
     public static Vec4f getCloudsEnvironmentSkyColor() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1523, (SegmentAllocator) s), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1533, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16323,7 +16423,7 @@ public final class Render {
     /** {@code void setCloudsEnvironmentColor(const Math::vec4 & color)} */
     public static void setCloudsEnvironmentColor(Vec4f color) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1524, s.in(Vec4f.CODEC, color));
+            Shapes.V_A.H.invokeExact(F1534, s.in(Vec4f.CODEC, color));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16332,7 +16432,7 @@ public final class Render {
     /** {@code Math::vec4 getCloudsEnvironmentColor()} */
     public static Vec4f getCloudsEnvironmentColor() {
         try (Scratch s = Scratch.push()) {
-            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1525, (SegmentAllocator) s), 0);
+            return Vec4f.CODEC.read((MemorySegment) Shapes.f4_.H.invokeExact(F1535, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16341,7 +16441,7 @@ public final class Render {
     /** {@code void setTessellationDensityMultiplier(float multiplier)} */
     public static void setTessellationDensityMultiplier(float multiplier) {
         try {
-            Shapes.V_F.H.invokeExact(F1526, multiplier);
+            Shapes.V_F.H.invokeExact(F1536, multiplier);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16350,7 +16450,7 @@ public final class Render {
     /** {@code float getTessellationDensityMultiplier()} */
     public static float getTessellationDensityMultiplier() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1527);
+            return (float) Shapes.F_.H.invokeExact(F1537);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16359,7 +16459,7 @@ public final class Render {
     /** {@code void setTessellationShadowDensityMultiplier(float multiplier)} */
     public static void setTessellationShadowDensityMultiplier(float multiplier) {
         try {
-            Shapes.V_F.H.invokeExact(F1528, multiplier);
+            Shapes.V_F.H.invokeExact(F1538, multiplier);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16368,7 +16468,7 @@ public final class Render {
     /** {@code float getTessellationShadowDensityMultiplier()} */
     public static float getTessellationShadowDensityMultiplier() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1529);
+            return (float) Shapes.F_.H.invokeExact(F1539);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16377,7 +16477,7 @@ public final class Render {
     /** {@code void setTessellationDistanceMultiplier(float multiplier)} */
     public static void setTessellationDistanceMultiplier(float multiplier) {
         try {
-            Shapes.V_F.H.invokeExact(F1530, multiplier);
+            Shapes.V_F.H.invokeExact(F1540, multiplier);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16386,7 +16486,7 @@ public final class Render {
     /** {@code float getTessellationDistanceMultiplier()} */
     public static float getTessellationDistanceMultiplier() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1531);
+            return (float) Shapes.F_.H.invokeExact(F1541);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16395,7 +16495,7 @@ public final class Render {
     /** {@code void setFieldHeightResolution(int resolution)} */
     public static void setFieldHeightResolution(int resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F1532, resolution);
+            Shapes.V_I.H.invokeExact(F1542, resolution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16404,7 +16504,7 @@ public final class Render {
     /** {@code int getFieldHeightResolution()} */
     public static int getFieldHeightResolution() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1533);
+            return (int) Shapes.I_.H.invokeExact(F1543);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16413,7 +16513,7 @@ public final class Render {
     /** {@code void setFieldPrecision(bool precision)} */
     public static void setFieldPrecision(boolean precision) {
         try {
-            Shapes.V_Z.H.invokeExact(F1534, precision);
+            Shapes.V_Z.H.invokeExact(F1544, precision);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16422,7 +16522,7 @@ public final class Render {
     /** {@code bool isFieldPrecision()} */
     public static boolean isFieldPrecision() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1535);
+            return (boolean) Shapes.Z_.H.invokeExact(F1545);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16431,7 +16531,7 @@ public final class Render {
     /** {@code void setFieldShorelineResolution(int resolution)} */
     public static void setFieldShorelineResolution(int resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F1536, resolution);
+            Shapes.V_I.H.invokeExact(F1546, resolution);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16440,7 +16540,7 @@ public final class Render {
     /** {@code int getFieldShorelineResolution()} */
     public static int getFieldShorelineResolution() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1537);
+            return (int) Shapes.I_.H.invokeExact(F1547);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16449,7 +16549,7 @@ public final class Render {
     /** {@code void setScreenSpaceEffects(bool effects)} */
     public static void setScreenSpaceEffects(boolean effects) {
         try {
-            Shapes.V_Z.H.invokeExact(F1538, effects);
+            Shapes.V_Z.H.invokeExact(F1548, effects);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16458,7 +16558,7 @@ public final class Render {
     /** {@code bool isScreenSpaceEffects()} */
     public static boolean isScreenSpaceEffects() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1539);
+            return (boolean) Shapes.Z_.H.invokeExact(F1549);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16467,7 +16567,7 @@ public final class Render {
     /** {@code void setTransparentEnabled(bool enabled)} */
     public static void setTransparentEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F1540, enabled);
+            Shapes.V_Z.H.invokeExact(F1550, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16476,7 +16576,7 @@ public final class Render {
     /** {@code bool isTransparentEnabled()} */
     public static boolean isTransparentEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1541);
+            return (boolean) Shapes.Z_.H.invokeExact(F1551);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16485,7 +16585,7 @@ public final class Render {
     /** {@code void setTransparentDeferred(bool deferred)} */
     public static void setTransparentDeferred(boolean deferred) {
         try {
-            Shapes.V_Z.H.invokeExact(F1542, deferred);
+            Shapes.V_Z.H.invokeExact(F1552, deferred);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16494,7 +16594,7 @@ public final class Render {
     /** {@code bool isTransparentDeferred()} */
     public static boolean isTransparentDeferred() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1543);
+            return (boolean) Shapes.Z_.H.invokeExact(F1553);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16503,7 +16603,7 @@ public final class Render {
     /** {@code void setTransparentMultipleEnvProbes(bool probes)} */
     public static void setTransparentMultipleEnvProbes(boolean probes) {
         try {
-            Shapes.V_Z.H.invokeExact(F1544, probes);
+            Shapes.V_Z.H.invokeExact(F1554, probes);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16512,7 +16612,7 @@ public final class Render {
     /** {@code bool isTransparentMultipleEnvProbes()} */
     public static boolean isTransparentMultipleEnvProbes() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1545);
+            return (boolean) Shapes.Z_.H.invokeExact(F1555);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16521,7 +16621,7 @@ public final class Render {
     /** {@code void setShowFieldMask(bool mask)} */
     public static void setShowFieldMask(boolean mask) {
         try {
-            Shapes.V_Z.H.invokeExact(F1546, mask);
+            Shapes.V_Z.H.invokeExact(F1556, mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16530,7 +16630,7 @@ public final class Render {
     /** {@code bool isShowFieldMask()} */
     public static boolean isShowFieldMask() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1547);
+            return (boolean) Shapes.Z_.H.invokeExact(F1557);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16539,7 +16639,7 @@ public final class Render {
     /** {@code void setShowFieldMaskBits(int bits)} */
     public static void setShowFieldMaskBits(int bits) {
         try {
-            Shapes.V_I.H.invokeExact(F1548, bits);
+            Shapes.V_I.H.invokeExact(F1558, bits);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16548,7 +16648,7 @@ public final class Render {
     /** {@code int getShowFieldMaskBits()} */
     public static int getShowFieldMaskBits() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1549);
+            return (int) Shapes.I_.H.invokeExact(F1559);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16557,7 +16657,7 @@ public final class Render {
     /** {@code void setShowShadowMask(bool mask)} */
     public static void setShowShadowMask(boolean mask) {
         try {
-            Shapes.V_Z.H.invokeExact(F1550, mask);
+            Shapes.V_Z.H.invokeExact(F1560, mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16566,7 +16666,7 @@ public final class Render {
     /** {@code bool isShowShadowMask()} */
     public static boolean isShowShadowMask() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1551);
+            return (boolean) Shapes.Z_.H.invokeExact(F1561);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16575,7 +16675,7 @@ public final class Render {
     /** {@code void setShowShadowMaskBits(int bits)} */
     public static void setShowShadowMaskBits(int bits) {
         try {
-            Shapes.V_I.H.invokeExact(F1552, bits);
+            Shapes.V_I.H.invokeExact(F1562, bits);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16584,7 +16684,7 @@ public final class Render {
     /** {@code int getShowShadowMaskBits()} */
     public static int getShowShadowMaskBits() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1553);
+            return (int) Shapes.I_.H.invokeExact(F1563);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16593,7 +16693,7 @@ public final class Render {
     /** {@code void setShowObstacleMask(bool mask)} */
     public static void setShowObstacleMask(boolean mask) {
         try {
-            Shapes.V_Z.H.invokeExact(F1554, mask);
+            Shapes.V_Z.H.invokeExact(F1564, mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16602,7 +16702,7 @@ public final class Render {
     /** {@code bool isShowObstacleMask()} */
     public static boolean isShowObstacleMask() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1555);
+            return (boolean) Shapes.Z_.H.invokeExact(F1565);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16611,7 +16711,7 @@ public final class Render {
     /** {@code void setShowObstacleMaskBits(int bits)} */
     public static void setShowObstacleMaskBits(int bits) {
         try {
-            Shapes.V_I.H.invokeExact(F1556, bits);
+            Shapes.V_I.H.invokeExact(F1566, bits);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16620,7 +16720,7 @@ public final class Render {
     /** {@code int getShowObstacleMaskBits()} */
     public static int getShowObstacleMaskBits() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1557);
+            return (int) Shapes.I_.H.invokeExact(F1567);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16629,7 +16729,7 @@ public final class Render {
     /** {@code void setShowMaterialMask(bool mask)} */
     public static void setShowMaterialMask(boolean mask) {
         try {
-            Shapes.V_Z.H.invokeExact(F1558, mask);
+            Shapes.V_Z.H.invokeExact(F1568, mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16638,7 +16738,7 @@ public final class Render {
     /** {@code bool isShowMaterialMask()} */
     public static boolean isShowMaterialMask() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1559);
+            return (boolean) Shapes.Z_.H.invokeExact(F1569);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16647,7 +16747,7 @@ public final class Render {
     /** {@code void setShowMaterialMaskBits(int bits)} */
     public static void setShowMaterialMaskBits(int bits) {
         try {
-            Shapes.V_I.H.invokeExact(F1560, bits);
+            Shapes.V_I.H.invokeExact(F1570, bits);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16656,7 +16756,7 @@ public final class Render {
     /** {@code int getShowMaterialMaskBits()} */
     public static int getShowMaterialMaskBits() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1561);
+            return (int) Shapes.I_.H.invokeExact(F1571);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16665,7 +16765,7 @@ public final class Render {
     /** {@code void setShowViewportMask(bool mask)} */
     public static void setShowViewportMask(boolean mask) {
         try {
-            Shapes.V_Z.H.invokeExact(F1562, mask);
+            Shapes.V_Z.H.invokeExact(F1572, mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16674,7 +16774,7 @@ public final class Render {
     /** {@code bool isShowViewportMask()} */
     public static boolean isShowViewportMask() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1563);
+            return (boolean) Shapes.Z_.H.invokeExact(F1573);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16683,7 +16783,7 @@ public final class Render {
     /** {@code void setShowViewportMaskBits(int bits)} */
     public static void setShowViewportMaskBits(int bits) {
         try {
-            Shapes.V_I.H.invokeExact(F1564, bits);
+            Shapes.V_I.H.invokeExact(F1574, bits);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16692,7 +16792,7 @@ public final class Render {
     /** {@code int getShowViewportMaskBits()} */
     public static int getShowViewportMaskBits() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1565);
+            return (int) Shapes.I_.H.invokeExact(F1575);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16701,7 +16801,7 @@ public final class Render {
     /** {@code void setShowPhysicalMask(bool mask)} */
     public static void setShowPhysicalMask(boolean mask) {
         try {
-            Shapes.V_Z.H.invokeExact(F1566, mask);
+            Shapes.V_Z.H.invokeExact(F1576, mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16710,7 +16810,7 @@ public final class Render {
     /** {@code bool isShowPhysicalMask()} */
     public static boolean isShowPhysicalMask() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1567);
+            return (boolean) Shapes.Z_.H.invokeExact(F1577);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16719,7 +16819,7 @@ public final class Render {
     /** {@code void setShowPhysicalMaskBits(int bits)} */
     public static void setShowPhysicalMaskBits(int bits) {
         try {
-            Shapes.V_I.H.invokeExact(F1568, bits);
+            Shapes.V_I.H.invokeExact(F1578, bits);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16728,7 +16828,7 @@ public final class Render {
     /** {@code int getShowPhysicalMaskBits()} */
     public static int getShowPhysicalMaskBits() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1569);
+            return (int) Shapes.I_.H.invokeExact(F1579);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16737,7 +16837,7 @@ public final class Render {
     /** {@code void setShowCollisionMask(bool mask)} */
     public static void setShowCollisionMask(boolean mask) {
         try {
-            Shapes.V_Z.H.invokeExact(F1570, mask);
+            Shapes.V_Z.H.invokeExact(F1580, mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16746,7 +16846,7 @@ public final class Render {
     /** {@code bool isShowCollisionMask()} */
     public static boolean isShowCollisionMask() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1571);
+            return (boolean) Shapes.Z_.H.invokeExact(F1581);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16755,7 +16855,7 @@ public final class Render {
     /** {@code void setShowCollisionMaskBits(int bits)} */
     public static void setShowCollisionMaskBits(int bits) {
         try {
-            Shapes.V_I.H.invokeExact(F1572, bits);
+            Shapes.V_I.H.invokeExact(F1582, bits);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16764,7 +16864,7 @@ public final class Render {
     /** {@code int getShowCollisionMaskBits()} */
     public static int getShowCollisionMaskBits() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1573);
+            return (int) Shapes.I_.H.invokeExact(F1583);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16773,7 +16873,7 @@ public final class Render {
     /** {@code void setShowNavigationMask(bool mask)} */
     public static void setShowNavigationMask(boolean mask) {
         try {
-            Shapes.V_Z.H.invokeExact(F1574, mask);
+            Shapes.V_Z.H.invokeExact(F1584, mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16782,7 +16882,7 @@ public final class Render {
     /** {@code bool isShowNavigationMask()} */
     public static boolean isShowNavigationMask() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1575);
+            return (boolean) Shapes.Z_.H.invokeExact(F1585);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16791,7 +16891,7 @@ public final class Render {
     /** {@code void setShowNavigationMaskBits(int bits)} */
     public static void setShowNavigationMaskBits(int bits) {
         try {
-            Shapes.V_I.H.invokeExact(F1576, bits);
+            Shapes.V_I.H.invokeExact(F1586, bits);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16800,7 +16900,7 @@ public final class Render {
     /** {@code int getShowNavigationMaskBits()} */
     public static int getShowNavigationMaskBits() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1577);
+            return (int) Shapes.I_.H.invokeExact(F1587);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16809,7 +16909,7 @@ public final class Render {
     /** {@code void setShowIntersectionMask(bool mask)} */
     public static void setShowIntersectionMask(boolean mask) {
         try {
-            Shapes.V_Z.H.invokeExact(F1578, mask);
+            Shapes.V_Z.H.invokeExact(F1588, mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16818,7 +16918,7 @@ public final class Render {
     /** {@code bool isShowIntersectionMask()} */
     public static boolean isShowIntersectionMask() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1579);
+            return (boolean) Shapes.Z_.H.invokeExact(F1589);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16827,7 +16927,7 @@ public final class Render {
     /** {@code void setShowIntersectionMaskBits(int bits)} */
     public static void setShowIntersectionMaskBits(int bits) {
         try {
-            Shapes.V_I.H.invokeExact(F1580, bits);
+            Shapes.V_I.H.invokeExact(F1590, bits);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16836,7 +16936,7 @@ public final class Render {
     /** {@code int getShowIntersectionMaskBits()} */
     public static int getShowIntersectionMaskBits() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1581);
+            return (int) Shapes.I_.H.invokeExact(F1591);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16845,7 +16945,7 @@ public final class Render {
     /** {@code void setShowSoundReverbMask(bool mask)} */
     public static void setShowSoundReverbMask(boolean mask) {
         try {
-            Shapes.V_Z.H.invokeExact(F1582, mask);
+            Shapes.V_Z.H.invokeExact(F1592, mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16854,7 +16954,7 @@ public final class Render {
     /** {@code bool isShowSoundReverbMask()} */
     public static boolean isShowSoundReverbMask() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1583);
+            return (boolean) Shapes.Z_.H.invokeExact(F1593);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16863,7 +16963,7 @@ public final class Render {
     /** {@code void setShowSoundReverbMaskBits(int bits)} */
     public static void setShowSoundReverbMaskBits(int bits) {
         try {
-            Shapes.V_I.H.invokeExact(F1584, bits);
+            Shapes.V_I.H.invokeExact(F1594, bits);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16872,7 +16972,7 @@ public final class Render {
     /** {@code int getShowSoundReverbMaskBits()} */
     public static int getShowSoundReverbMaskBits() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1585);
+            return (int) Shapes.I_.H.invokeExact(F1595);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16881,7 +16981,7 @@ public final class Render {
     /** {@code void setShowSoundSourceMask(bool mask)} */
     public static void setShowSoundSourceMask(boolean mask) {
         try {
-            Shapes.V_Z.H.invokeExact(F1586, mask);
+            Shapes.V_Z.H.invokeExact(F1596, mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16890,7 +16990,7 @@ public final class Render {
     /** {@code bool isShowSoundSourceMask()} */
     public static boolean isShowSoundSourceMask() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1587);
+            return (boolean) Shapes.Z_.H.invokeExact(F1597);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16899,7 +16999,7 @@ public final class Render {
     /** {@code void setShowSoundSourceMaskBits(int bits)} */
     public static void setShowSoundSourceMaskBits(int bits) {
         try {
-            Shapes.V_I.H.invokeExact(F1588, bits);
+            Shapes.V_I.H.invokeExact(F1598, bits);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16908,7 +17008,7 @@ public final class Render {
     /** {@code int getShowSoundSourceMaskBits()} */
     public static int getShowSoundSourceMaskBits() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1589);
+            return (int) Shapes.I_.H.invokeExact(F1599);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16917,7 +17017,7 @@ public final class Render {
     /** {@code void setShowSoundOcclusionMask(bool mask)} */
     public static void setShowSoundOcclusionMask(boolean mask) {
         try {
-            Shapes.V_Z.H.invokeExact(F1590, mask);
+            Shapes.V_Z.H.invokeExact(F1600, mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16926,7 +17026,7 @@ public final class Render {
     /** {@code bool isShowSoundOcclusionMask()} */
     public static boolean isShowSoundOcclusionMask() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1591);
+            return (boolean) Shapes.Z_.H.invokeExact(F1601);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16935,7 +17035,7 @@ public final class Render {
     /** {@code void setShowSoundOcclusionMaskBits(int bits)} */
     public static void setShowSoundOcclusionMaskBits(int bits) {
         try {
-            Shapes.V_I.H.invokeExact(F1592, bits);
+            Shapes.V_I.H.invokeExact(F1602, bits);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16944,7 +17044,7 @@ public final class Render {
     /** {@code int getShowSoundOcclusionMaskBits()} */
     public static int getShowSoundOcclusionMaskBits() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1593);
+            return (int) Shapes.I_.H.invokeExact(F1603);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16953,7 +17053,7 @@ public final class Render {
     /** {@code void setShowPhysicalExclusionMask(bool mask)} */
     public static void setShowPhysicalExclusionMask(boolean mask) {
         try {
-            Shapes.V_Z.H.invokeExact(F1594, mask);
+            Shapes.V_Z.H.invokeExact(F1604, mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16962,7 +17062,7 @@ public final class Render {
     /** {@code bool isShowPhysicalExclusionMask()} */
     public static boolean isShowPhysicalExclusionMask() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1595);
+            return (boolean) Shapes.Z_.H.invokeExact(F1605);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16971,7 +17071,7 @@ public final class Render {
     /** {@code void setShowPhysicalExclusionMaskBits(int bits)} */
     public static void setShowPhysicalExclusionMaskBits(int bits) {
         try {
-            Shapes.V_I.H.invokeExact(F1596, bits);
+            Shapes.V_I.H.invokeExact(F1606, bits);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16980,7 +17080,7 @@ public final class Render {
     /** {@code int getShowPhysicalExclusionMaskBits()} */
     public static int getShowPhysicalExclusionMaskBits() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1597);
+            return (int) Shapes.I_.H.invokeExact(F1607);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16989,7 +17089,7 @@ public final class Render {
     /** {@code void setShowPhysicsIntersectionMask(bool mask)} */
     public static void setShowPhysicsIntersectionMask(boolean mask) {
         try {
-            Shapes.V_Z.H.invokeExact(F1598, mask);
+            Shapes.V_Z.H.invokeExact(F1608, mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -16998,7 +17098,7 @@ public final class Render {
     /** {@code bool isShowPhysicsIntersectionMask()} */
     public static boolean isShowPhysicsIntersectionMask() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1599);
+            return (boolean) Shapes.Z_.H.invokeExact(F1609);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17007,7 +17107,7 @@ public final class Render {
     /** {@code void setShowPhysicsIntersectionMaskBits(int bits)} */
     public static void setShowPhysicsIntersectionMaskBits(int bits) {
         try {
-            Shapes.V_I.H.invokeExact(F1600, bits);
+            Shapes.V_I.H.invokeExact(F1610, bits);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17016,7 +17116,7 @@ public final class Render {
     /** {@code int getShowPhysicsIntersectionMaskBits()} */
     public static int getShowPhysicsIntersectionMaskBits() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1601);
+            return (int) Shapes.I_.H.invokeExact(F1611);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17025,7 +17125,7 @@ public final class Render {
     /** {@code void setShowQueries(bool queries)} */
     public static void setShowQueries(boolean queries) {
         try {
-            Shapes.V_Z.H.invokeExact(F1602, queries);
+            Shapes.V_Z.H.invokeExact(F1612, queries);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17034,7 +17134,7 @@ public final class Render {
     /** {@code bool isShowQueries()} */
     public static boolean isShowQueries() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1603);
+            return (boolean) Shapes.Z_.H.invokeExact(F1613);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17043,7 +17143,7 @@ public final class Render {
     /** {@code void setShowDecals(bool decals)} */
     public static void setShowDecals(boolean decals) {
         try {
-            Shapes.V_Z.H.invokeExact(F1604, decals);
+            Shapes.V_Z.H.invokeExact(F1614, decals);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17052,7 +17152,7 @@ public final class Render {
     /** {@code bool isShowDecals()} */
     public static boolean isShowDecals() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1605);
+            return (boolean) Shapes.Z_.H.invokeExact(F1615);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17061,7 +17161,7 @@ public final class Render {
     /** {@code void setShowScissors(bool scissors)} */
     public static void setShowScissors(boolean scissors) {
         try {
-            Shapes.V_Z.H.invokeExact(F1606, scissors);
+            Shapes.V_Z.H.invokeExact(F1616, scissors);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17070,7 +17170,7 @@ public final class Render {
     /** {@code bool isShowScissors()} */
     public static boolean isShowScissors() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1607);
+            return (boolean) Shapes.Z_.H.invokeExact(F1617);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17079,7 +17179,7 @@ public final class Render {
     /** {@code void setShowLightmapChecker(bool checker)} */
     public static void setShowLightmapChecker(boolean checker) {
         try {
-            Shapes.V_Z.H.invokeExact(F1608, checker);
+            Shapes.V_Z.H.invokeExact(F1618, checker);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17088,7 +17188,7 @@ public final class Render {
     /** {@code bool isShowLightmapChecker()} */
     public static boolean isShowLightmapChecker() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1609);
+            return (boolean) Shapes.Z_.H.invokeExact(F1619);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17097,7 +17197,7 @@ public final class Render {
     /** {@code void setShowOccluder(bool occluder)} */
     public static void setShowOccluder(boolean occluder) {
         try {
-            Shapes.V_Z.H.invokeExact(F1610, occluder);
+            Shapes.V_Z.H.invokeExact(F1620, occluder);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17106,7 +17206,7 @@ public final class Render {
     /** {@code bool isShowOccluder()} */
     public static boolean isShowOccluder() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1611);
+            return (boolean) Shapes.Z_.H.invokeExact(F1621);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17115,7 +17215,7 @@ public final class Render {
     /** {@code void setShowCascades(bool cascades)} */
     public static void setShowCascades(boolean cascades) {
         try {
-            Shapes.V_Z.H.invokeExact(F1612, cascades);
+            Shapes.V_Z.H.invokeExact(F1622, cascades);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17124,7 +17224,7 @@ public final class Render {
     /** {@code bool isShowCascades()} */
     public static boolean isShowCascades() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1613);
+            return (boolean) Shapes.Z_.H.invokeExact(F1623);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17133,7 +17233,7 @@ public final class Render {
     /** {@code void setShowLightingMode(Render::SHOW_LIGHTING_MODE mode)} */
     public static void setShowLightingMode(Render.SHOW_LIGHTING_MODE mode) {
         try {
-            Shapes.V_I.H.invokeExact(F1614, mode.value());
+            Shapes.V_I.H.invokeExact(F1624, mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17142,7 +17242,7 @@ public final class Render {
     /** {@code Render::SHOW_LIGHTING_MODE getShowLightingMode()} */
     public static Render.SHOW_LIGHTING_MODE getShowLightingMode() {
         try {
-            return Render.SHOW_LIGHTING_MODE.of((int) Shapes.I_.H.invokeExact(F1615));
+            return Render.SHOW_LIGHTING_MODE.of((int) Shapes.I_.H.invokeExact(F1625));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17151,7 +17251,7 @@ public final class Render {
     /** {@code void setShowVisualizerDistance(float distance)} */
     public static void setShowVisualizerDistance(float distance) {
         try {
-            Shapes.V_F.H.invokeExact(F1616, distance);
+            Shapes.V_F.H.invokeExact(F1626, distance);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17160,7 +17260,7 @@ public final class Render {
     /** {@code float getShowVisualizerDistance()} */
     public static float getShowVisualizerDistance() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1617);
+            return (float) Shapes.F_.H.invokeExact(F1627);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17169,7 +17269,7 @@ public final class Render {
     /** {@code void setShowWorldShadowCasters(bool casters)} */
     public static void setShowWorldShadowCasters(boolean casters) {
         try {
-            Shapes.V_Z.H.invokeExact(F1618, casters);
+            Shapes.V_Z.H.invokeExact(F1628, casters);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17178,7 +17278,7 @@ public final class Render {
     /** {@code bool isShowWorldShadowCasters()} */
     public static boolean isShowWorldShadowCasters() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1619);
+            return (boolean) Shapes.Z_.H.invokeExact(F1629);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17187,7 +17287,7 @@ public final class Render {
     /** {@code void setShowProjAndOmniShadowCasters(bool casters)} */
     public static void setShowProjAndOmniShadowCasters(boolean casters) {
         try {
-            Shapes.V_Z.H.invokeExact(F1620, casters);
+            Shapes.V_Z.H.invokeExact(F1630, casters);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17196,7 +17296,7 @@ public final class Render {
     /** {@code bool isShowProjAndOmniShadowCasters()} */
     public static boolean isShowProjAndOmniShadowCasters() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1621);
+            return (boolean) Shapes.Z_.H.invokeExact(F1631);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17205,7 +17305,7 @@ public final class Render {
     /** {@code void setShowAlphaTest(bool test)} */
     public static void setShowAlphaTest(boolean test) {
         try {
-            Shapes.V_Z.H.invokeExact(F1622, test);
+            Shapes.V_Z.H.invokeExact(F1632, test);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17214,7 +17314,7 @@ public final class Render {
     /** {@code bool isShowAlphaTest()} */
     public static boolean isShowAlphaTest() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1623);
+            return (boolean) Shapes.Z_.H.invokeExact(F1633);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17223,7 +17323,7 @@ public final class Render {
     /** {@code void setShowDepthPrePass(bool pass)} */
     public static void setShowDepthPrePass(boolean pass) {
         try {
-            Shapes.V_Z.H.invokeExact(F1624, pass);
+            Shapes.V_Z.H.invokeExact(F1634, pass);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17232,7 +17332,7 @@ public final class Render {
     /** {@code bool isShowDepthPrePass()} */
     public static boolean isShowDepthPrePass() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1625);
+            return (boolean) Shapes.Z_.H.invokeExact(F1635);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17241,7 +17341,7 @@ public final class Render {
     /** {@code void setShowEmission(bool emission)} */
     public static void setShowEmission(boolean emission) {
         try {
-            Shapes.V_Z.H.invokeExact(F1626, emission);
+            Shapes.V_Z.H.invokeExact(F1636, emission);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17250,7 +17350,7 @@ public final class Render {
     /** {@code bool isShowEmission()} */
     public static boolean isShowEmission() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1627);
+            return (boolean) Shapes.Z_.H.invokeExact(F1637);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17259,7 +17359,7 @@ public final class Render {
     /** {@code void setShowMeshStatics(bool statics)} */
     public static void setShowMeshStatics(boolean statics) {
         try {
-            Shapes.V_Z.H.invokeExact(F1628, statics);
+            Shapes.V_Z.H.invokeExact(F1638, statics);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17268,7 +17368,7 @@ public final class Render {
     /** {@code bool isShowMeshStatics()} */
     public static boolean isShowMeshStatics() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1629);
+            return (boolean) Shapes.Z_.H.invokeExact(F1639);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17277,7 +17377,7 @@ public final class Render {
     /** {@code void setShowMeshDynamics(bool dynamics)} */
     public static void setShowMeshDynamics(boolean dynamics) {
         try {
-            Shapes.V_Z.H.invokeExact(F1630, dynamics);
+            Shapes.V_Z.H.invokeExact(F1640, dynamics);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17286,7 +17386,7 @@ public final class Render {
     /** {@code bool isShowMeshDynamics()} */
     public static boolean isShowMeshDynamics() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1631);
+            return (boolean) Shapes.Z_.H.invokeExact(F1641);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17295,7 +17395,7 @@ public final class Render {
     /** {@code void setShowComplexShadowShader(bool shader)} */
     public static void setShowComplexShadowShader(boolean shader) {
         try {
-            Shapes.V_Z.H.invokeExact(F1632, shader);
+            Shapes.V_Z.H.invokeExact(F1642, shader);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17304,7 +17404,7 @@ public final class Render {
     /** {@code bool isShowComplexShadowShader()} */
     public static boolean isShowComplexShadowShader() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1633);
+            return (boolean) Shapes.Z_.H.invokeExact(F1643);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17313,7 +17413,7 @@ public final class Render {
     /** {@code void setShowSurfaceCustomTextureNotAvailable(bool available)} */
     public static void setShowSurfaceCustomTextureNotAvailable(boolean available) {
         try {
-            Shapes.V_Z.H.invokeExact(F1634, available);
+            Shapes.V_Z.H.invokeExact(F1644, available);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17322,7 +17422,7 @@ public final class Render {
     /** {@code bool isShowSurfaceCustomTextureNotAvailable()} */
     public static boolean isShowSurfaceCustomTextureNotAvailable() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1635);
+            return (boolean) Shapes.Z_.H.invokeExact(F1645);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17331,7 +17431,7 @@ public final class Render {
     /** {@code void setShowSurfaceCustomTextureNotUsed(bool used)} */
     public static void setShowSurfaceCustomTextureNotUsed(boolean used) {
         try {
-            Shapes.V_Z.H.invokeExact(F1636, used);
+            Shapes.V_Z.H.invokeExact(F1646, used);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17340,7 +17440,7 @@ public final class Render {
     /** {@code bool isShowSurfaceCustomTextureNotUsed()} */
     public static boolean isShowSurfaceCustomTextureNotUsed() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1637);
+            return (boolean) Shapes.Z_.H.invokeExact(F1647);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17349,7 +17449,7 @@ public final class Render {
     /** {@code void setShowSurfaceCustomTexture(bool texture)} */
     public static void setShowSurfaceCustomTexture(boolean texture) {
         try {
-            Shapes.V_Z.H.invokeExact(F1638, texture);
+            Shapes.V_Z.H.invokeExact(F1648, texture);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17358,7 +17458,7 @@ public final class Render {
     /** {@code bool isShowSurfaceCustomTexture()} */
     public static boolean isShowSurfaceCustomTexture() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1639);
+            return (boolean) Shapes.Z_.H.invokeExact(F1649);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17367,7 +17467,7 @@ public final class Render {
     /** {@code void setShowPhysicsIntersection(bool intersection)} */
     public static void setShowPhysicsIntersection(boolean intersection) {
         try {
-            Shapes.V_Z.H.invokeExact(F1640, intersection);
+            Shapes.V_Z.H.invokeExact(F1650, intersection);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17376,7 +17476,7 @@ public final class Render {
     /** {@code bool isShowPhysicsIntersection()} */
     public static boolean isShowPhysicsIntersection() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1641);
+            return (boolean) Shapes.Z_.H.invokeExact(F1651);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17385,7 +17485,7 @@ public final class Render {
     /** {@code void setShowIntersection(bool intersection)} */
     public static void setShowIntersection(boolean intersection) {
         try {
-            Shapes.V_Z.H.invokeExact(F1642, intersection);
+            Shapes.V_Z.H.invokeExact(F1652, intersection);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17394,7 +17494,7 @@ public final class Render {
     /** {@code bool isShowIntersection()} */
     public static boolean isShowIntersection() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1643);
+            return (boolean) Shapes.Z_.H.invokeExact(F1653);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17403,7 +17503,7 @@ public final class Render {
     /** {@code void setShowManualMaterials(bool materials)} */
     public static void setShowManualMaterials(boolean materials) {
         try {
-            Shapes.V_Z.H.invokeExact(F1644, materials);
+            Shapes.V_Z.H.invokeExact(F1654, materials);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17412,7 +17512,7 @@ public final class Render {
     /** {@code bool isShowManualMaterials()} */
     public static boolean isShowManualMaterials() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1645);
+            return (boolean) Shapes.Z_.H.invokeExact(F1655);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17421,7 +17521,7 @@ public final class Render {
     /** {@code void setShowNonManualMaterials(bool materials)} */
     public static void setShowNonManualMaterials(boolean materials) {
         try {
-            Shapes.V_Z.H.invokeExact(F1646, materials);
+            Shapes.V_Z.H.invokeExact(F1656, materials);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17430,7 +17530,7 @@ public final class Render {
     /** {@code bool isShowNonManualMaterials()} */
     public static boolean isShowNonManualMaterials() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1647);
+            return (boolean) Shapes.Z_.H.invokeExact(F1657);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17439,7 +17539,7 @@ public final class Render {
     /** {@code void setShowClusters(bool clusters)} */
     public static void setShowClusters(boolean clusters) {
         try {
-            Shapes.V_Z.H.invokeExact(F1648, clusters);
+            Shapes.V_Z.H.invokeExact(F1658, clusters);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17448,7 +17548,7 @@ public final class Render {
     /** {@code bool isShowClusters()} */
     public static boolean isShowClusters() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1649);
+            return (boolean) Shapes.Z_.H.invokeExact(F1659);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17457,7 +17557,7 @@ public final class Render {
     /** {@code void setShowImmovable(Render::SHOW_IMMOVABLE immovable)} */
     public static void setShowImmovable(Render.SHOW_IMMOVABLE immovable) {
         try {
-            Shapes.V_I.H.invokeExact(F1650, immovable.value());
+            Shapes.V_I.H.invokeExact(F1660, immovable.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17466,7 +17566,7 @@ public final class Render {
     /** {@code Render::SHOW_IMMOVABLE getShowImmovable()} */
     public static Render.SHOW_IMMOVABLE getShowImmovable() {
         try {
-            return Render.SHOW_IMMOVABLE.of((int) Shapes.I_.H.invokeExact(F1651));
+            return Render.SHOW_IMMOVABLE.of((int) Shapes.I_.H.invokeExact(F1661));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17475,7 +17575,7 @@ public final class Render {
     /** {@code void setShowDynamic(bool dynamic)} */
     public static void setShowDynamic(boolean dynamic) {
         try {
-            Shapes.V_Z.H.invokeExact(F1652, dynamic);
+            Shapes.V_Z.H.invokeExact(F1662, dynamic);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17484,7 +17584,7 @@ public final class Render {
     /** {@code bool isShowDynamic()} */
     public static boolean isShowDynamic() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1653);
+            return (boolean) Shapes.Z_.H.invokeExact(F1663);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17493,7 +17593,7 @@ public final class Render {
     /** {@code void setShowTransparent(bool transparent)} */
     public static void setShowTransparent(boolean transparent) {
         try {
-            Shapes.V_Z.H.invokeExact(F1654, transparent);
+            Shapes.V_Z.H.invokeExact(F1664, transparent);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17502,7 +17602,7 @@ public final class Render {
     /** {@code bool isShowTransparent()} */
     public static boolean isShowTransparent() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1655);
+            return (boolean) Shapes.Z_.H.invokeExact(F1665);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17511,7 +17611,7 @@ public final class Render {
     /** {@code void setShowTransparentGBuffer(bool gbuffer)} */
     public static void setShowTransparentGBuffer(boolean gbuffer) {
         try {
-            Shapes.V_Z.H.invokeExact(F1656, gbuffer);
+            Shapes.V_Z.H.invokeExact(F1666, gbuffer);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17520,7 +17620,7 @@ public final class Render {
     /** {@code bool isShowTransparentGBuffer()} */
     public static boolean isShowTransparentGBuffer() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1657);
+            return (boolean) Shapes.Z_.H.invokeExact(F1667);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17529,7 +17629,7 @@ public final class Render {
     /** {@code void setShowTransparentLightingAmbient(bool ambient)} */
     public static void setShowTransparentLightingAmbient(boolean ambient) {
         try {
-            Shapes.V_Z.H.invokeExact(F1658, ambient);
+            Shapes.V_Z.H.invokeExact(F1668, ambient);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17538,7 +17638,7 @@ public final class Render {
     /** {@code bool isShowTransparentLightingAmbient()} */
     public static boolean isShowTransparentLightingAmbient() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1659);
+            return (boolean) Shapes.Z_.H.invokeExact(F1669);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17547,7 +17647,7 @@ public final class Render {
     /** {@code void setShowTransparentLightingEnvironmentProbe(bool probe)} */
     public static void setShowTransparentLightingEnvironmentProbe(boolean probe) {
         try {
-            Shapes.V_Z.H.invokeExact(F1660, probe);
+            Shapes.V_Z.H.invokeExact(F1670, probe);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17556,7 +17656,7 @@ public final class Render {
     /** {@code bool isShowTransparentLightingEnvironmentProbe()} */
     public static boolean isShowTransparentLightingEnvironmentProbe() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1661);
+            return (boolean) Shapes.Z_.H.invokeExact(F1671);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17565,7 +17665,7 @@ public final class Render {
     /** {@code void setShowTransparentLightingVoxelProbe(bool probe)} */
     public static void setShowTransparentLightingVoxelProbe(boolean probe) {
         try {
-            Shapes.V_Z.H.invokeExact(F1662, probe);
+            Shapes.V_Z.H.invokeExact(F1672, probe);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17574,7 +17674,7 @@ public final class Render {
     /** {@code bool isShowTransparentLightingVoxelProbe()} */
     public static boolean isShowTransparentLightingVoxelProbe() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1663);
+            return (boolean) Shapes.Z_.H.invokeExact(F1673);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17583,7 +17683,7 @@ public final class Render {
     /** {@code void setShowTransparentLightingPlanarProbe(bool probe)} */
     public static void setShowTransparentLightingPlanarProbe(boolean probe) {
         try {
-            Shapes.V_Z.H.invokeExact(F1664, probe);
+            Shapes.V_Z.H.invokeExact(F1674, probe);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17592,7 +17692,7 @@ public final class Render {
     /** {@code bool isShowTransparentLightingPlanarProbe()} */
     public static boolean isShowTransparentLightingPlanarProbe() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1665);
+            return (boolean) Shapes.Z_.H.invokeExact(F1675);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17601,7 +17701,7 @@ public final class Render {
     /** {@code void setShowTransparentLightingLightOmni(bool omni)} */
     public static void setShowTransparentLightingLightOmni(boolean omni) {
         try {
-            Shapes.V_Z.H.invokeExact(F1666, omni);
+            Shapes.V_Z.H.invokeExact(F1676, omni);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17610,7 +17710,7 @@ public final class Render {
     /** {@code bool isShowTransparentLightingLightOmni()} */
     public static boolean isShowTransparentLightingLightOmni() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1667);
+            return (boolean) Shapes.Z_.H.invokeExact(F1677);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17619,7 +17719,7 @@ public final class Render {
     /** {@code void setShowTransparentLightingLightProj(bool proj)} */
     public static void setShowTransparentLightingLightProj(boolean proj) {
         try {
-            Shapes.V_Z.H.invokeExact(F1668, proj);
+            Shapes.V_Z.H.invokeExact(F1678, proj);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17628,7 +17728,7 @@ public final class Render {
     /** {@code bool isShowTransparentLightingLightProj()} */
     public static boolean isShowTransparentLightingLightProj() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1669);
+            return (boolean) Shapes.Z_.H.invokeExact(F1679);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17637,7 +17737,7 @@ public final class Render {
     /** {@code void setShowTransparentLightingLightWorld(bool world)} */
     public static void setShowTransparentLightingLightWorld(boolean world) {
         try {
-            Shapes.V_Z.H.invokeExact(F1670, world);
+            Shapes.V_Z.H.invokeExact(F1680, world);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17646,7 +17746,7 @@ public final class Render {
     /** {@code bool isShowTransparentLightingLightWorld()} */
     public static boolean isShowTransparentLightingLightWorld() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1671);
+            return (boolean) Shapes.Z_.H.invokeExact(F1681);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17655,7 +17755,7 @@ public final class Render {
     /** {@code void setShowAmbient(bool ambient)} */
     public static void setShowAmbient(boolean ambient) {
         try {
-            Shapes.V_Z.H.invokeExact(F1672, ambient);
+            Shapes.V_Z.H.invokeExact(F1682, ambient);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17664,7 +17764,7 @@ public final class Render {
     /** {@code bool isShowAmbient()} */
     public static boolean isShowAmbient() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1673);
+            return (boolean) Shapes.Z_.H.invokeExact(F1683);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17673,7 +17773,7 @@ public final class Render {
     /** {@code void setShowGeodeticPivot(bool pivot)} */
     public static void setShowGeodeticPivot(boolean pivot) {
         try {
-            Shapes.V_Z.H.invokeExact(F1674, pivot);
+            Shapes.V_Z.H.invokeExact(F1684, pivot);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17682,7 +17782,7 @@ public final class Render {
     /** {@code bool isShowGeodeticPivot()} */
     public static boolean isShowGeodeticPivot() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1675);
+            return (boolean) Shapes.Z_.H.invokeExact(F1685);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17691,7 +17791,7 @@ public final class Render {
     /** {@code void setShowLandscapeMask(int mask)} */
     public static void setShowLandscapeMask(int mask) {
         try {
-            Shapes.V_I.H.invokeExact(F1676, mask);
+            Shapes.V_I.H.invokeExact(F1686, mask);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17700,7 +17800,7 @@ public final class Render {
     /** {@code int getShowLandscapeMask()} */
     public static int getShowLandscapeMask() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1677);
+            return (int) Shapes.I_.H.invokeExact(F1687);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17709,7 +17809,7 @@ public final class Render {
     /** {@code void setShowLandscapeAlbedo(bool albedo)} */
     public static void setShowLandscapeAlbedo(boolean albedo) {
         try {
-            Shapes.V_Z.H.invokeExact(F1678, albedo);
+            Shapes.V_Z.H.invokeExact(F1688, albedo);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17718,7 +17818,7 @@ public final class Render {
     /** {@code bool isShowLandscapeAlbedo()} */
     public static boolean isShowLandscapeAlbedo() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1679);
+            return (boolean) Shapes.Z_.H.invokeExact(F1689);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17727,7 +17827,7 @@ public final class Render {
     /** {@code void setShowLandscapeTerrainVTStreaming(bool streaming)} */
     public static void setShowLandscapeTerrainVTStreaming(boolean streaming) {
         try {
-            Shapes.V_Z.H.invokeExact(F1680, streaming);
+            Shapes.V_Z.H.invokeExact(F1690, streaming);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17736,7 +17836,7 @@ public final class Render {
     /** {@code bool isShowLandscapeTerrainVTStreaming()} */
     public static boolean isShowLandscapeTerrainVTStreaming() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1681);
+            return (boolean) Shapes.Z_.H.invokeExact(F1691);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17745,7 +17845,7 @@ public final class Render {
     /** {@code void setShowVoxelProbeVisualizer(bool visualizer)} */
     public static void setShowVoxelProbeVisualizer(boolean visualizer) {
         try {
-            Shapes.V_Z.H.invokeExact(F1682, visualizer);
+            Shapes.V_Z.H.invokeExact(F1692, visualizer);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17754,7 +17854,7 @@ public final class Render {
     /** {@code bool isShowVoxelProbeVisualizer()} */
     public static boolean isShowVoxelProbeVisualizer() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1683);
+            return (boolean) Shapes.Z_.H.invokeExact(F1693);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17763,7 +17863,7 @@ public final class Render {
     /** {@code void setShowVoxelProbeVisualizerGridSize(int size)} */
     public static void setShowVoxelProbeVisualizerGridSize(int size) {
         try {
-            Shapes.V_I.H.invokeExact(F1684, size);
+            Shapes.V_I.H.invokeExact(F1694, size);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17772,7 +17872,7 @@ public final class Render {
     /** {@code int getShowVoxelProbeVisualizerGridSize()} */
     public static int getShowVoxelProbeVisualizerGridSize() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1685);
+            return (int) Shapes.I_.H.invokeExact(F1695);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17781,7 +17881,7 @@ public final class Render {
     /** {@code void setShowVoxelProbeVisualizerSphereScale(float scale)} */
     public static void setShowVoxelProbeVisualizerSphereScale(float scale) {
         try {
-            Shapes.V_F.H.invokeExact(F1686, scale);
+            Shapes.V_F.H.invokeExact(F1696, scale);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17790,7 +17890,7 @@ public final class Render {
     /** {@code float getShowVoxelProbeVisualizerSphereScale()} */
     public static float getShowVoxelProbeVisualizerSphereScale() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1687);
+            return (float) Shapes.F_.H.invokeExact(F1697);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17799,7 +17899,7 @@ public final class Render {
     /** {@code void setShowNodesInteractionTrigger(bool trigger)} */
     public static void setShowNodesInteractionTrigger(boolean trigger) {
         try {
-            Shapes.V_Z.H.invokeExact(F1688, trigger);
+            Shapes.V_Z.H.invokeExact(F1698, trigger);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17808,7 +17908,7 @@ public final class Render {
     /** {@code bool isShowNodesInteractionTrigger()} */
     public static boolean isShowNodesInteractionTrigger() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1689);
+            return (boolean) Shapes.Z_.H.invokeExact(F1699);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17817,7 +17917,7 @@ public final class Render {
     /** {@code void setShowNodesInteractionClutter(bool clutter)} */
     public static void setShowNodesInteractionClutter(boolean clutter) {
         try {
-            Shapes.V_Z.H.invokeExact(F1690, clutter);
+            Shapes.V_Z.H.invokeExact(F1700, clutter);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17826,7 +17926,7 @@ public final class Render {
     /** {@code bool isShowNodesInteractionClutter()} */
     public static boolean isShowNodesInteractionClutter() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1691);
+            return (boolean) Shapes.Z_.H.invokeExact(F1701);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17835,7 +17935,7 @@ public final class Render {
     /** {@code void setShowNodesInteractionGrass(bool grass)} */
     public static void setShowNodesInteractionGrass(boolean grass) {
         try {
-            Shapes.V_Z.H.invokeExact(F1692, grass);
+            Shapes.V_Z.H.invokeExact(F1702, grass);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17844,7 +17944,7 @@ public final class Render {
     /** {@code bool isShowNodesInteractionGrass()} */
     public static boolean isShowNodesInteractionGrass() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1693);
+            return (boolean) Shapes.Z_.H.invokeExact(F1703);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17853,7 +17953,7 @@ public final class Render {
     /** {@code void setShowTextures(int textures)} */
     public static void setShowTextures(int textures) {
         try {
-            Shapes.V_I.H.invokeExact(F1694, textures);
+            Shapes.V_I.H.invokeExact(F1704, textures);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17862,7 +17962,7 @@ public final class Render {
     /** {@code int getShowTextures()} */
     public static int getShowTextures() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1695);
+            return (int) Shapes.I_.H.invokeExact(F1705);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17871,7 +17971,7 @@ public final class Render {
     /** {@code void setShowTexturesOffset(int offset)} */
     public static void setShowTexturesOffset(int offset) {
         try {
-            Shapes.V_I.H.invokeExact(F1696, offset);
+            Shapes.V_I.H.invokeExact(F1706, offset);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17880,7 +17980,7 @@ public final class Render {
     /** {@code int getShowTexturesOffset()} */
     public static int getShowTexturesOffset() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1697);
+            return (int) Shapes.I_.H.invokeExact(F1707);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17889,7 +17989,7 @@ public final class Render {
     /** {@code void setShowTexturesNumber(int number)} */
     public static void setShowTexturesNumber(int number) {
         try {
-            Shapes.V_I.H.invokeExact(F1698, number);
+            Shapes.V_I.H.invokeExact(F1708, number);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17898,7 +17998,7 @@ public final class Render {
     /** {@code int getShowTexturesNumber()} */
     public static int getShowTexturesNumber() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1699);
+            return (int) Shapes.I_.H.invokeExact(F1709);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17907,7 +18007,7 @@ public final class Render {
     /** {@code void setShowTriangles(int triangles)} */
     public static void setShowTriangles(int triangles) {
         try {
-            Shapes.V_I.H.invokeExact(F1700, triangles);
+            Shapes.V_I.H.invokeExact(F1710, triangles);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17916,7 +18016,7 @@ public final class Render {
     /** {@code int getShowTriangles()} */
     public static int getShowTriangles() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1701);
+            return (int) Shapes.I_.H.invokeExact(F1711);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17925,7 +18025,7 @@ public final class Render {
     /** {@code void setShowVertexColor(Render::SHOW_VERTEX_COLOR color)} */
     public static void setShowVertexColor(Render.SHOW_VERTEX_COLOR color) {
         try {
-            Shapes.V_I.H.invokeExact(F1702, color.value());
+            Shapes.V_I.H.invokeExact(F1712, color.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17934,7 +18034,7 @@ public final class Render {
     /** {@code Render::SHOW_VERTEX_COLOR getShowVertexColor()} */
     public static Render.SHOW_VERTEX_COLOR getShowVertexColor() {
         try {
-            return Render.SHOW_VERTEX_COLOR.of((int) Shapes.I_.H.invokeExact(F1703));
+            return Render.SHOW_VERTEX_COLOR.of((int) Shapes.I_.H.invokeExact(F1713));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17943,7 +18043,7 @@ public final class Render {
     /** {@code void setShowTextureResolution(Render::SHOW_TEXTURE_RESOLUTION resolution)} */
     public static void setShowTextureResolution(Render.SHOW_TEXTURE_RESOLUTION resolution) {
         try {
-            Shapes.V_I.H.invokeExact(F1704, resolution.value());
+            Shapes.V_I.H.invokeExact(F1714, resolution.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17952,7 +18052,7 @@ public final class Render {
     /** {@code Render::SHOW_TEXTURE_RESOLUTION getShowTextureResolution()} */
     public static Render.SHOW_TEXTURE_RESOLUTION getShowTextureResolution() {
         try {
-            return Render.SHOW_TEXTURE_RESOLUTION.of((int) Shapes.I_.H.invokeExact(F1705));
+            return Render.SHOW_TEXTURE_RESOLUTION.of((int) Shapes.I_.H.invokeExact(F1715));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17961,7 +18061,7 @@ public final class Render {
     /** {@code void setShowTextureResolutionUVMode(Render::SHOW_TEXTURE_RESOLUTION_UV mode)} */
     public static void setShowTextureResolutionUVMode(Render.SHOW_TEXTURE_RESOLUTION_UV mode) {
         try {
-            Shapes.V_I.H.invokeExact(F1706, mode.value());
+            Shapes.V_I.H.invokeExact(F1716, mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17970,7 +18070,7 @@ public final class Render {
     /** {@code Render::SHOW_TEXTURE_RESOLUTION_UV getShowTextureResolutionUVMode()} */
     public static Render.SHOW_TEXTURE_RESOLUTION_UV getShowTextureResolutionUVMode() {
         try {
-            return Render.SHOW_TEXTURE_RESOLUTION_UV.of((int) Shapes.I_.H.invokeExact(F1707));
+            return Render.SHOW_TEXTURE_RESOLUTION_UV.of((int) Shapes.I_.H.invokeExact(F1717));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17979,7 +18079,7 @@ public final class Render {
     /** {@code void setShowTextureResolutionStreamingAccountingMode(Render::SHOW_TEXTURE_RESOLUTION_STREAMING_ACCOUNTING mode)} */
     public static void setShowTextureResolutionStreamingAccountingMode(Render.SHOW_TEXTURE_RESOLUTION_STREAMING_ACCOUNTING mode) {
         try {
-            Shapes.V_I.H.invokeExact(F1708, mode.value());
+            Shapes.V_I.H.invokeExact(F1718, mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17988,7 +18088,7 @@ public final class Render {
     /** {@code Render::SHOW_TEXTURE_RESOLUTION_STREAMING_ACCOUNTING getShowTextureResolutionStreamingAccountingMode()} */
     public static Render.SHOW_TEXTURE_RESOLUTION_STREAMING_ACCOUNTING getShowTextureResolutionStreamingAccountingMode() {
         try {
-            return Render.SHOW_TEXTURE_RESOLUTION_STREAMING_ACCOUNTING.of((int) Shapes.I_.H.invokeExact(F1709));
+            return Render.SHOW_TEXTURE_RESOLUTION_STREAMING_ACCOUNTING.of((int) Shapes.I_.H.invokeExact(F1719));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -17997,7 +18097,7 @@ public final class Render {
     /** {@code void setShowTextureResolutionBlend(float blend)} */
     public static void setShowTextureResolutionBlend(float blend) {
         try {
-            Shapes.V_F.H.invokeExact(F1710, blend);
+            Shapes.V_F.H.invokeExact(F1720, blend);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18006,7 +18106,7 @@ public final class Render {
     /** {@code float getShowTextureResolutionBlend()} */
     public static float getShowTextureResolutionBlend() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1711);
+            return (float) Shapes.F_.H.invokeExact(F1721);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18015,7 +18115,7 @@ public final class Render {
     /** {@code void setShowVertexDensityEnabled(bool enabled)} */
     public static void setShowVertexDensityEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F1712, enabled);
+            Shapes.V_Z.H.invokeExact(F1722, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18024,7 +18124,7 @@ public final class Render {
     /** {@code bool isShowVertexDensityEnabled()} */
     public static boolean isShowVertexDensityEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1713);
+            return (boolean) Shapes.Z_.H.invokeExact(F1723);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18033,7 +18133,7 @@ public final class Render {
     /** {@code void setShowVertexDensityMode(Render::SHOW_VERTEX_DENSITY_MODE mode)} */
     public static void setShowVertexDensityMode(Render.SHOW_VERTEX_DENSITY_MODE mode) {
         try {
-            Shapes.V_I.H.invokeExact(F1714, mode.value());
+            Shapes.V_I.H.invokeExact(F1724, mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18042,7 +18142,7 @@ public final class Render {
     /** {@code Render::SHOW_VERTEX_DENSITY_MODE getShowVertexDensityMode()} */
     public static Render.SHOW_VERTEX_DENSITY_MODE getShowVertexDensityMode() {
         try {
-            return Render.SHOW_VERTEX_DENSITY_MODE.of((int) Shapes.I_.H.invokeExact(F1715));
+            return Render.SHOW_VERTEX_DENSITY_MODE.of((int) Shapes.I_.H.invokeExact(F1725));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18051,7 +18151,7 @@ public final class Render {
     /** {@code void setShowVertexDensityDepthTest(bool test)} */
     public static void setShowVertexDensityDepthTest(boolean test) {
         try {
-            Shapes.V_Z.H.invokeExact(F1716, test);
+            Shapes.V_Z.H.invokeExact(F1726, test);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18060,7 +18160,7 @@ public final class Render {
     /** {@code bool isShowVertexDensityDepthTest()} */
     public static boolean isShowVertexDensityDepthTest() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1717);
+            return (boolean) Shapes.Z_.H.invokeExact(F1727);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18069,7 +18169,7 @@ public final class Render {
     /** {@code void setShowVertexDensitySearchArea(int area)} */
     public static void setShowVertexDensitySearchArea(int area) {
         try {
-            Shapes.V_I.H.invokeExact(F1718, area);
+            Shapes.V_I.H.invokeExact(F1728, area);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18078,7 +18178,7 @@ public final class Render {
     /** {@code int getShowVertexDensitySearchArea()} */
     public static int getShowVertexDensitySearchArea() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1719);
+            return (int) Shapes.I_.H.invokeExact(F1729);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18087,7 +18187,7 @@ public final class Render {
     /** {@code void setShowVertexDensityThreshold(int threshold)} */
     public static void setShowVertexDensityThreshold(int threshold) {
         try {
-            Shapes.V_I.H.invokeExact(F1720, threshold);
+            Shapes.V_I.H.invokeExact(F1730, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18096,7 +18196,7 @@ public final class Render {
     /** {@code int getShowVertexDensityThreshold()} */
     public static int getShowVertexDensityThreshold() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1721);
+            return (int) Shapes.I_.H.invokeExact(F1731);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18105,7 +18205,7 @@ public final class Render {
     /** {@code void setShowVertexDensityBlend(float blend)} */
     public static void setShowVertexDensityBlend(float blend) {
         try {
-            Shapes.V_F.H.invokeExact(F1722, blend);
+            Shapes.V_F.H.invokeExact(F1732, blend);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18114,7 +18214,7 @@ public final class Render {
     /** {@code float getShowVertexDensityBlend()} */
     public static float getShowVertexDensityBlend() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1723);
+            return (float) Shapes.F_.H.invokeExact(F1733);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18123,7 +18223,7 @@ public final class Render {
     /** {@code void setShowQuadOverdrawEnabled(bool enabled)} */
     public static void setShowQuadOverdrawEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F1724, enabled);
+            Shapes.V_Z.H.invokeExact(F1734, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18132,7 +18232,7 @@ public final class Render {
     /** {@code bool isShowQuadOverdrawEnabled()} */
     public static boolean isShowQuadOverdrawEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1725);
+            return (boolean) Shapes.Z_.H.invokeExact(F1735);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18141,7 +18241,7 @@ public final class Render {
     /** {@code void setShowQuadOverdrawDisplayMode(Render::SHOW_QUAD_OVERDRAW_DISPLAY_MODE mode)} */
     public static void setShowQuadOverdrawDisplayMode(Render.SHOW_QUAD_OVERDRAW_DISPLAY_MODE mode) {
         try {
-            Shapes.V_I.H.invokeExact(F1726, mode.value());
+            Shapes.V_I.H.invokeExact(F1736, mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18150,7 +18250,7 @@ public final class Render {
     /** {@code Render::SHOW_QUAD_OVERDRAW_DISPLAY_MODE getShowQuadOverdrawDisplayMode()} */
     public static Render.SHOW_QUAD_OVERDRAW_DISPLAY_MODE getShowQuadOverdrawDisplayMode() {
         try {
-            return Render.SHOW_QUAD_OVERDRAW_DISPLAY_MODE.of((int) Shapes.I_.H.invokeExact(F1727));
+            return Render.SHOW_QUAD_OVERDRAW_DISPLAY_MODE.of((int) Shapes.I_.H.invokeExact(F1737));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18159,7 +18259,7 @@ public final class Render {
     /** {@code void setShowQuadOverdrawPasses(Render::SHOW_QUAD_OVERDRAW_PASSES passes)} */
     public static void setShowQuadOverdrawPasses(Render.SHOW_QUAD_OVERDRAW_PASSES passes) {
         try {
-            Shapes.V_I.H.invokeExact(F1728, passes.value());
+            Shapes.V_I.H.invokeExact(F1738, passes.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18168,7 +18268,7 @@ public final class Render {
     /** {@code Render::SHOW_QUAD_OVERDRAW_PASSES getShowQuadOverdrawPasses()} */
     public static Render.SHOW_QUAD_OVERDRAW_PASSES getShowQuadOverdrawPasses() {
         try {
-            return Render.SHOW_QUAD_OVERDRAW_PASSES.of((int) Shapes.I_.H.invokeExact(F1729));
+            return Render.SHOW_QUAD_OVERDRAW_PASSES.of((int) Shapes.I_.H.invokeExact(F1739));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18177,7 +18277,7 @@ public final class Render {
     /** {@code void setShowQuadOverdrawWireframe(bool wireframe)} */
     public static void setShowQuadOverdrawWireframe(boolean wireframe) {
         try {
-            Shapes.V_Z.H.invokeExact(F1730, wireframe);
+            Shapes.V_Z.H.invokeExact(F1740, wireframe);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18186,7 +18286,7 @@ public final class Render {
     /** {@code bool isShowQuadOverdrawWireframe()} */
     public static boolean isShowQuadOverdrawWireframe() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1731);
+            return (boolean) Shapes.Z_.H.invokeExact(F1741);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18195,7 +18295,7 @@ public final class Render {
     /** {@code void setShowQuadOverdrawLandscapeTerrain(bool terrain)} */
     public static void setShowQuadOverdrawLandscapeTerrain(boolean terrain) {
         try {
-            Shapes.V_Z.H.invokeExact(F1732, terrain);
+            Shapes.V_Z.H.invokeExact(F1742, terrain);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18204,7 +18304,7 @@ public final class Render {
     /** {@code bool isShowQuadOverdrawLandscapeTerrain()} */
     public static boolean isShowQuadOverdrawLandscapeTerrain() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1733);
+            return (boolean) Shapes.Z_.H.invokeExact(F1743);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18213,7 +18313,7 @@ public final class Render {
     /** {@code void setShowQuadOverdrawWaterGlobal(bool global)} */
     public static void setShowQuadOverdrawWaterGlobal(boolean global) {
         try {
-            Shapes.V_Z.H.invokeExact(F1734, global);
+            Shapes.V_Z.H.invokeExact(F1744, global);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18222,7 +18322,7 @@ public final class Render {
     /** {@code bool isShowQuadOverdrawWaterGlobal()} */
     public static boolean isShowQuadOverdrawWaterGlobal() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F1735);
+            return (boolean) Shapes.Z_.H.invokeExact(F1745);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18231,7 +18331,7 @@ public final class Render {
     /** {@code void setShowQuadOverdrawThreshold(int threshold)} */
     public static void setShowQuadOverdrawThreshold(int threshold) {
         try {
-            Shapes.V_I.H.invokeExact(F1736, threshold);
+            Shapes.V_I.H.invokeExact(F1746, threshold);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18240,7 +18340,7 @@ public final class Render {
     /** {@code int getShowQuadOverdrawThreshold()} */
     public static int getShowQuadOverdrawThreshold() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1737);
+            return (int) Shapes.I_.H.invokeExact(F1747);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18249,7 +18349,7 @@ public final class Render {
     /** {@code void setShowQuadOverdrawBlend(float blend)} */
     public static void setShowQuadOverdrawBlend(float blend) {
         try {
-            Shapes.V_F.H.invokeExact(F1738, blend);
+            Shapes.V_F.H.invokeExact(F1748, blend);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18258,7 +18358,7 @@ public final class Render {
     /** {@code float getShowQuadOverdrawBlend()} */
     public static float getShowQuadOverdrawBlend() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F1739);
+            return (float) Shapes.F_.H.invokeExact(F1749);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18267,7 +18367,7 @@ public final class Render {
     /** {@code int getHDRTextureFormat()} */
     public static int getHDRTextureFormat() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1740);
+            return (int) Shapes.I_.H.invokeExact(F1750);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18277,7 +18377,7 @@ public final class Render {
     public static Texture getTemporaryTexture(int width, int height, int depth, int format, int flags, int type, String name, Render.TEXTURE_ACCESSORY accessory, Render.TEXTURE_LIFETIME lifetime, boolean auto_release) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AIIIIIIAIIZ.H.invokeExact(F1741, r, width, height, depth, format, flags, type, s.utf8(name), accessory.value(), lifetime.value(), auto_release);
+            MemorySegment ignored = (MemorySegment) Shapes.A_AIIIIIIAIIZ.H.invokeExact(F1751, r, width, height, depth, format, flags, type, s.utf8(name), accessory.value(), lifetime.value(), auto_release);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18288,7 +18388,7 @@ public final class Render {
     public static Texture getTemporaryTexture(Texture texture, String name, Render.TEXTURE_ACCESSORY accessory, Render.TEXTURE_LIFETIME lifetime, boolean auto_release) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AAAIIZ.H.invokeExact(F1742, r, s.cell(texture), s.utf8(name), accessory.value(), lifetime.value(), auto_release);
+            MemorySegment ignored = (MemorySegment) Shapes.A_AAAIIZ.H.invokeExact(F1752, r, s.cell(texture), s.utf8(name), accessory.value(), lifetime.value(), auto_release);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18299,7 +18399,7 @@ public final class Render {
     public static Texture getTemporaryTexture(Image image, int flags, String name, Render.TEXTURE_ACCESSORY accessory, Render.TEXTURE_LIFETIME lifetime, boolean auto_release) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AAIAIIZ.H.invokeExact(F1743, r, s.cell(image), flags, s.utf8(name), accessory.value(), lifetime.value(), auto_release);
+            MemorySegment ignored = (MemorySegment) Shapes.A_AAIAIIZ.H.invokeExact(F1753, r, s.cell(image), flags, s.utf8(name), accessory.value(), lifetime.value(), auto_release);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18310,7 +18410,7 @@ public final class Render {
     public static Texture getTemporaryTexture2D(int width, int height, int format, int flags, String name, Render.TEXTURE_ACCESSORY accessory, Render.TEXTURE_LIFETIME lifetime, boolean auto_release) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AIIIIAIIZ.H.invokeExact(F1744, r, width, height, format, flags, s.utf8(name), accessory.value(), lifetime.value(), auto_release);
+            MemorySegment ignored = (MemorySegment) Shapes.A_AIIIIAIIZ.H.invokeExact(F1754, r, width, height, format, flags, s.utf8(name), accessory.value(), lifetime.value(), auto_release);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18321,7 +18421,7 @@ public final class Render {
     public static Texture getTemporaryTexture2DArray(int width, int height, int depth, int format, int flags, String name, Render.TEXTURE_ACCESSORY accessory, Render.TEXTURE_LIFETIME lifetime, boolean auto_release) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AIIIIIAIIZ.H.invokeExact(F1745, r, width, height, depth, format, flags, s.utf8(name), accessory.value(), lifetime.value(), auto_release);
+            MemorySegment ignored = (MemorySegment) Shapes.A_AIIIIIAIIZ.H.invokeExact(F1755, r, width, height, depth, format, flags, s.utf8(name), accessory.value(), lifetime.value(), auto_release);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18332,7 +18432,7 @@ public final class Render {
     public static Texture getTemporaryTexture3D(int width, int height, int depth, int format, int flags, String name, Render.TEXTURE_ACCESSORY accessory, Render.TEXTURE_LIFETIME lifetime, boolean auto_release) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AIIIIIAIIZ.H.invokeExact(F1746, r, width, height, depth, format, flags, s.utf8(name), accessory.value(), lifetime.value(), auto_release);
+            MemorySegment ignored = (MemorySegment) Shapes.A_AIIIIIAIIZ.H.invokeExact(F1756, r, width, height, depth, format, flags, s.utf8(name), accessory.value(), lifetime.value(), auto_release);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18343,7 +18443,7 @@ public final class Render {
     public static Texture getTemporaryTextureCube(int width, int height, int format, int flags, String name, Render.TEXTURE_ACCESSORY accessory, Render.TEXTURE_LIFETIME lifetime, boolean auto_release) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AIIIIAIIZ.H.invokeExact(F1747, r, width, height, format, flags, s.utf8(name), accessory.value(), lifetime.value(), auto_release);
+            MemorySegment ignored = (MemorySegment) Shapes.A_AIIIIAIIZ.H.invokeExact(F1757, r, width, height, format, flags, s.utf8(name), accessory.value(), lifetime.value(), auto_release);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18354,7 +18454,7 @@ public final class Render {
     public static Texture getTemporaryTextureCubeArray(int width, int height, int depth, int format, int flags, String name, Render.TEXTURE_ACCESSORY accessory, Render.TEXTURE_LIFETIME lifetime, boolean auto_release) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AIIIIIAIIZ.H.invokeExact(F1748, r, width, height, depth, format, flags, s.utf8(name), accessory.value(), lifetime.value(), auto_release);
+            MemorySegment ignored = (MemorySegment) Shapes.A_AIIIIIAIIZ.H.invokeExact(F1758, r, width, height, depth, format, flags, s.utf8(name), accessory.value(), lifetime.value(), auto_release);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18365,7 +18465,7 @@ public final class Render {
     public static Texture getTemporaryOldTexture(Material mat, int texture_id, int width, int height, int depth, int format, int flags, int type, String name, Render.TEXTURE_ACCESSORY accessory) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AAIIIIIIIAI.H.invokeExact(F1749, r, s.cell(mat), texture_id, width, height, depth, format, flags, type, s.utf8(name), accessory.value());
+            MemorySegment ignored = (MemorySegment) Shapes.A_AAIIIIIIIAI.H.invokeExact(F1759, r, s.cell(mat), texture_id, width, height, depth, format, flags, type, s.utf8(name), accessory.value());
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18376,7 +18476,7 @@ public final class Render {
     public static Texture getTemporaryOldTexture(Material mat, int texture_id, Texture texture, String name, Render.TEXTURE_ACCESSORY accessory) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AAIAAI.H.invokeExact(F1750, r, s.cell(mat), texture_id, s.cell(texture), s.utf8(name), accessory.value());
+            MemorySegment ignored = (MemorySegment) Shapes.A_AAIAAI.H.invokeExact(F1760, r, s.cell(mat), texture_id, s.cell(texture), s.utf8(name), accessory.value());
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18387,7 +18487,7 @@ public final class Render {
     public static Texture getTemporaryOldTexture(Material mat, int texture_id, Image image, int flags, String name, Render.TEXTURE_ACCESSORY accessory) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AAIAIAI.H.invokeExact(F1751, r, s.cell(mat), texture_id, s.cell(image), flags, s.utf8(name), accessory.value());
+            MemorySegment ignored = (MemorySegment) Shapes.A_AAIAIAI.H.invokeExact(F1761, r, s.cell(mat), texture_id, s.cell(image), flags, s.utf8(name), accessory.value());
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18398,7 +18498,7 @@ public final class Render {
     public static Texture getTemporaryOldTexture2D(Material mat, int texture_id, int width, int height, int format, int flags, String name, Render.TEXTURE_ACCESSORY accessory) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AAIIIIIAI.H.invokeExact(F1752, r, s.cell(mat), texture_id, width, height, format, flags, s.utf8(name), accessory.value());
+            MemorySegment ignored = (MemorySegment) Shapes.A_AAIIIIIAI.H.invokeExact(F1762, r, s.cell(mat), texture_id, width, height, format, flags, s.utf8(name), accessory.value());
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18409,7 +18509,7 @@ public final class Render {
     public static Texture getTemporaryOldTexture2DArray(Material mat, int texture_id, int width, int height, int depth, int format, int flags, String name, Render.TEXTURE_ACCESSORY accessory) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AAIIIIIIAI.H.invokeExact(F1753, r, s.cell(mat), texture_id, width, height, depth, format, flags, s.utf8(name), accessory.value());
+            MemorySegment ignored = (MemorySegment) Shapes.A_AAIIIIIIAI.H.invokeExact(F1763, r, s.cell(mat), texture_id, width, height, depth, format, flags, s.utf8(name), accessory.value());
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18420,7 +18520,7 @@ public final class Render {
     public static Texture getTemporaryOldTexture3D(Material mat, int texture_id, int width, int height, int depth, int format, int flags, String name, Render.TEXTURE_ACCESSORY accessory) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AAIIIIIIAI.H.invokeExact(F1754, r, s.cell(mat), texture_id, width, height, depth, format, flags, s.utf8(name), accessory.value());
+            MemorySegment ignored = (MemorySegment) Shapes.A_AAIIIIIIAI.H.invokeExact(F1764, r, s.cell(mat), texture_id, width, height, depth, format, flags, s.utf8(name), accessory.value());
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18431,7 +18531,7 @@ public final class Render {
     public static Texture getTemporaryOldTextureCube(Material mat, int texture_id, int width, int height, int format, int flags, String name, Render.TEXTURE_ACCESSORY accessory) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AAIIIIIAI.H.invokeExact(F1755, r, s.cell(mat), texture_id, width, height, format, flags, s.utf8(name), accessory.value());
+            MemorySegment ignored = (MemorySegment) Shapes.A_AAIIIIIAI.H.invokeExact(F1765, r, s.cell(mat), texture_id, width, height, format, flags, s.utf8(name), accessory.value());
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18442,7 +18542,7 @@ public final class Render {
     public static Texture getTemporaryOldTextureCubeArray(Material mat, int texture_id, int width, int height, int depth, int format, int flags, String name, Render.TEXTURE_ACCESSORY accessory) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AAIIIIIIAI.H.invokeExact(F1756, r, s.cell(mat), texture_id, width, height, depth, format, flags, s.utf8(name), accessory.value());
+            MemorySegment ignored = (MemorySegment) Shapes.A_AAIIIIIIAI.H.invokeExact(F1766, r, s.cell(mat), texture_id, width, height, depth, format, flags, s.utf8(name), accessory.value());
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18452,7 +18552,7 @@ public final class Render {
     /** {@code void releaseTemporaryTexture(const Ptr<Texture> & texture)} */
     public static void releaseTemporaryTexture(Texture texture) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1757, s.cell(texture));
+            Shapes.V_A.H.invokeExact(F1767, s.cell(texture));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18461,7 +18561,7 @@ public final class Render {
     /** {@code void releaseTemporaryTextures(const Vector<Ptr<Texture>> & textures)} */
     public static void releaseTemporaryTextures(List<Texture> textures) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1758, s.list(NativeObject.codec(), textures));
+            Shapes.V_A.H.invokeExact(F1768, s.list(NativeObject.codec(), textures));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18470,7 +18570,7 @@ public final class Render {
     /** {@code bool isTemporaryTexture(const Ptr<Texture> & texture)} */
     public static boolean isTemporaryTexture(Texture texture) {
         try (Scratch s = Scratch.push()) {
-            return (boolean) Shapes.Z_A.H.invokeExact(F1759, s.cell(texture));
+            return (boolean) Shapes.Z_A.H.invokeExact(F1769, s.cell(texture));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18479,7 +18579,7 @@ public final class Render {
     /** {@code bool isTemporaryOldTexture(const Ptr<Texture> & texture)} */
     public static boolean isTemporaryOldTexture(Texture texture) {
         try (Scratch s = Scratch.push()) {
-            return (boolean) Shapes.Z_A.H.invokeExact(F1760, s.cell(texture));
+            return (boolean) Shapes.Z_A.H.invokeExact(F1770, s.cell(texture));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18489,7 +18589,7 @@ public final class Render {
     public static RenderTarget getTemporaryRenderTarget() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1761, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1771, r);
             return (RenderTarget) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18499,7 +18599,7 @@ public final class Render {
     /** {@code void releaseTemporaryRenderTarget(const Ptr<RenderTarget> & render_target)} */
     public static void releaseTemporaryRenderTarget(RenderTarget render_target) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1762, s.cell(render_target));
+            Shapes.V_A.H.invokeExact(F1772, s.cell(render_target));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18509,7 +18609,7 @@ public final class Render {
     public static Texture getBlack2DTexture() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1763, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1773, r);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18520,7 +18620,7 @@ public final class Render {
     public static Texture getBlack2DUIntTexture() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1764, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1774, r);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18531,7 +18631,7 @@ public final class Render {
     public static Texture getBlack2DArrayTexture() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1765, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1775, r);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18542,7 +18642,7 @@ public final class Render {
     public static Texture getBlackCubeTexture() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1766, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1776, r);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18553,7 +18653,7 @@ public final class Render {
     public static Texture getBlack3DTexture() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1767, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1777, r);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18564,7 +18664,7 @@ public final class Render {
     public static Texture getWhite2DTexture() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1768, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1778, r);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18575,7 +18675,7 @@ public final class Render {
     public static Texture getWhite2DUIntTexture() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1769, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1779, r);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18586,7 +18686,7 @@ public final class Render {
     public static Texture getWhite2DArrayTexture() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1770, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1780, r);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18597,7 +18697,7 @@ public final class Render {
     public static Texture getWhiteCubeTexture() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1771, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1781, r);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18608,7 +18708,7 @@ public final class Render {
     public static Texture getWhite3DTexture() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1772, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1782, r);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18619,7 +18719,7 @@ public final class Render {
     public static Texture getGray2DTexture() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1773, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1783, r);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18630,7 +18730,7 @@ public final class Render {
     public static Texture getGray2DUIntTexture() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1774, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1784, r);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18641,7 +18741,7 @@ public final class Render {
     public static Texture getGray2DArrayTexture() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1775, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1785, r);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18652,7 +18752,7 @@ public final class Render {
     public static Texture getGrayCubeTexture() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1776, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1786, r);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18663,7 +18763,7 @@ public final class Render {
     public static Texture getGray3DTexture() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1777, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F1787, r);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18673,7 +18773,7 @@ public final class Render {
     /** {@code int getNumDecals()} */
     public static int getNumDecals() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1778);
+            return (int) Shapes.I_.H.invokeExact(F1788);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18682,7 +18782,7 @@ public final class Render {
     /** {@code int getNumDips()} */
     public static int getNumDips() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1779);
+            return (int) Shapes.I_.H.invokeExact(F1789);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18691,7 +18791,7 @@ public final class Render {
     /** {@code int getNumLights()} */
     public static int getNumLights() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1780);
+            return (int) Shapes.I_.H.invokeExact(F1790);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18700,7 +18800,7 @@ public final class Render {
     /** {@code int getNumMaterials()} */
     public static int getNumMaterials() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1781);
+            return (int) Shapes.I_.H.invokeExact(F1791);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18709,7 +18809,7 @@ public final class Render {
     /** {@code int getNumPrimitives()} */
     public static int getNumPrimitives() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1782);
+            return (int) Shapes.I_.H.invokeExact(F1792);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18718,7 +18818,7 @@ public final class Render {
     /** {@code int getNumReflections()} */
     public static int getNumReflections() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1783);
+            return (int) Shapes.I_.H.invokeExact(F1793);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18727,7 +18827,7 @@ public final class Render {
     /** {@code long long getNumShaders()} */
     public static long getNumShaders() {
         try {
-            return (long) Shapes.J_.H.invokeExact(F1784);
+            return (long) Shapes.J_.H.invokeExact(F1794);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18736,7 +18836,7 @@ public final class Render {
     /** {@code int getNumShadows()} */
     public static int getNumShadows() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1785);
+            return (int) Shapes.I_.H.invokeExact(F1795);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18745,7 +18845,7 @@ public final class Render {
     /** {@code int getNumSurfaces()} */
     public static int getNumSurfaces() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1786);
+            return (int) Shapes.I_.H.invokeExact(F1796);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18754,7 +18854,7 @@ public final class Render {
     /** {@code int getNumTriangles()} */
     public static int getNumTriangles() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F1787);
+            return (int) Shapes.I_.H.invokeExact(F1797);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18763,7 +18863,7 @@ public final class Render {
     /** {@code bool loadSettings(const char * file, bool clear)} */
     public static boolean loadSettings(String file, boolean clear) {
         try (Scratch s = Scratch.push()) {
-            return (boolean) Shapes.Z_AZ.H.invokeExact(F1788, s.utf8(file), clear);
+            return (boolean) Shapes.Z_AZ.H.invokeExact(F1798, s.utf8(file), clear);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18772,7 +18872,7 @@ public final class Render {
     /** {@code bool saveSettings(const char * file)} */
     public static boolean saveSettings(String file) {
         try (Scratch s = Scratch.push()) {
-            return (boolean) Shapes.Z_A.H.invokeExact(F1789, s.utf8(file));
+            return (boolean) Shapes.Z_A.H.invokeExact(F1799, s.utf8(file));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18781,7 +18881,7 @@ public final class Render {
     /** {@code bool loadWorld(const Ptr<Xml> & xml)} */
     public static boolean loadWorld(Xml xml) {
         try (Scratch s = Scratch.push()) {
-            return (boolean) Shapes.Z_A.H.invokeExact(F1790, s.cell(xml));
+            return (boolean) Shapes.Z_A.H.invokeExact(F1800, s.cell(xml));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18790,7 +18890,7 @@ public final class Render {
     /** {@code bool saveWorld(const Ptr<Xml> & xml)} */
     public static boolean saveWorld(Xml xml) {
         try (Scratch s = Scratch.push()) {
-            return (boolean) Shapes.Z_A.H.invokeExact(F1791, s.cell(xml));
+            return (boolean) Shapes.Z_A.H.invokeExact(F1801, s.cell(xml));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18799,7 +18899,7 @@ public final class Render {
     /** {@code bool restoreState(const Ptr<Stream> & stream)} */
     public static boolean restoreState(Stream stream) {
         try (Scratch s = Scratch.push()) {
-            return (boolean) Shapes.Z_A.H.invokeExact(F1792, s.cell(stream));
+            return (boolean) Shapes.Z_A.H.invokeExact(F1802, s.cell(stream));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18808,7 +18908,7 @@ public final class Render {
     /** {@code bool saveState(const Ptr<Stream> & stream)} */
     public static boolean saveState(Stream stream) {
         try (Scratch s = Scratch.push()) {
-            return (boolean) Shapes.Z_A.H.invokeExact(F1793, s.cell(stream));
+            return (boolean) Shapes.Z_A.H.invokeExact(F1803, s.cell(stream));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18818,7 +18918,7 @@ public final class Render {
     public static Texture getCacheTexture(UGUID guid, boolean forced) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AAZ.H.invokeExact(F1794, r, s.in(UGUID.CODEC, guid), forced);
+            MemorySegment ignored = (MemorySegment) Shapes.A_AAZ.H.invokeExact(F1804, r, s.in(UGUID.CODEC, guid), forced);
             return (Texture) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -18828,7 +18928,7 @@ public final class Render {
     /** {@code void reloadResource(const char * path)} */
     public static void reloadResource(String path) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1795, s.utf8(path));
+            Shapes.V_A.H.invokeExact(F1805, s.utf8(path));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -18837,7 +18937,7 @@ public final class Render {
     /** {@code void reloadResource(const Vector<String> & paths)} */
     public static void reloadResource(List<String> paths) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F1796, s.list(Codec.STRING, paths));
+            Shapes.V_A.H.invokeExact(F1806, s.list(Codec.STRING, paths));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }

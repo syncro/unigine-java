@@ -35,103 +35,107 @@ public final class VR {
     private static final MemorySegment F20 = Native.symbol("_ZN7Unigine2VR32getPeripheralRenderingFocusScaleEv");
     private static final MemorySegment F21 = Native.symbol("_ZN7Unigine2VR35setPeripheralRenderingFocusDeadzoneEf");
     private static final MemorySegment F22 = Native.symbol("_ZN7Unigine2VR35getPeripheralRenderingFocusDeadzoneEv");
-    private static final MemorySegment F23 = Native.symbol("_ZN7Unigine2VR13setMirrorModeENS0_11MIRROR_MODEE");
-    private static final MemorySegment F24 = Native.symbol("_ZN7Unigine2VR13getMirrorModeEv");
-    private static final MemorySegment F25 = Native.symbol("_ZN7Unigine2VR13setMirrorCropEf");
-    private static final MemorySegment F26 = Native.symbol("_ZN7Unigine2VR13getMirrorCropEv");
-    private static final MemorySegment F27 = Native.symbol("_ZN7Unigine2VR19setMirrorCropOffsetERKNS_4Math4vec2E");
-    private static final MemorySegment F28 = Native.symbol("_ZN7Unigine2VR19getMirrorCropOffsetEv");
-    private static final MemorySegment F29 = Native.symbol("_ZN7Unigine2VR22setEmulationMirrorModeENS0_11MIRROR_MODEE");
-    private static final MemorySegment F30 = Native.symbol("_ZN7Unigine2VR22getEmulationMirrorModeEv");
-    private static final MemorySegment F31 = Native.symbol("_ZN7Unigine2VR22setEmulationMirrorCropEf");
-    private static final MemorySegment F32 = Native.symbol("_ZN7Unigine2VR22getEmulationMirrorCropEv");
-    private static final MemorySegment F33 = Native.symbol("_ZN7Unigine2VR28setEmulationMirrorCropOffsetERKNS_4Math4vec2E");
-    private static final MemorySegment F34 = Native.symbol("_ZN7Unigine2VR28getEmulationMirrorCropOffsetEv");
-    private static final MemorySegment F35 = Native.symbol("_ZN7Unigine2VR15setShowProfilerENS0_13SHOW_PROFILERE");
-    private static final MemorySegment F36 = Native.symbol("_ZN7Unigine2VR15getShowProfilerEv");
-    private static final MemorySegment F37 = Native.symbol("_ZN7Unigine2VR19setShowProfilerMiscEb");
-    private static final MemorySegment F38 = Native.symbol("_ZN7Unigine2VR18isShowProfilerMiscEv");
-    private static final MemorySegment F39 = Native.symbol("_ZN7Unigine2VR26setShowProfilerPerformanceEb");
-    private static final MemorySegment F40 = Native.symbol("_ZN7Unigine2VR25isShowProfilerPerformanceEv");
-    private static final MemorySegment F41 = Native.symbol("_ZN7Unigine2VR21setShowProfilerMemoryEb");
-    private static final MemorySegment F42 = Native.symbol("_ZN7Unigine2VR20isShowProfilerMemoryEv");
-    private static final MemorySegment F43 = Native.symbol("_ZN7Unigine2VR19setProfilerPositionENS0_17PROFILER_POSITIONE");
-    private static final MemorySegment F44 = Native.symbol("_ZN7Unigine2VR19getProfilerPositionEv");
-    private static final MemorySegment F45 = Native.symbol("_ZN7Unigine2VR26setProfilerBackgroundAlphaEi");
-    private static final MemorySegment F46 = Native.symbol("_ZN7Unigine2VR26getProfilerBackgroundAlphaEv");
-    private static final MemorySegment F47 = Native.symbol("_ZN7Unigine2VR13setWindowModeENS0_11WINDOW_MODEE");
-    private static final MemorySegment F48 = Native.symbol("_ZN7Unigine2VR13getWindowModeEv");
-    private static final MemorySegment F49 = Native.symbol("_ZN7Unigine2VR16setTrackingSpaceENS0_14TRACKING_SPACEE");
-    private static final MemorySegment F50 = Native.symbol("_ZN7Unigine2VR16getTrackingSpaceEv");
-    private static final MemorySegment F51 = Native.symbol("_ZN7Unigine2VR19setMotionPredictionEb");
-    private static final MemorySegment F52 = Native.symbol("_ZN7Unigine2VR18isMotionPredictionEv");
-    private static final MemorySegment F53 = Native.symbol("_ZN7Unigine2VR36setMotionPredictionVelocityPrecisionEf");
-    private static final MemorySegment F54 = Native.symbol("_ZN7Unigine2VR36getMotionPredictionVelocityPrecisionEv");
-    private static final MemorySegment F55 = Native.symbol("_ZN7Unigine2VR36setMotionPredictionVelocityTimeDeltaEf");
-    private static final MemorySegment F56 = Native.symbol("_ZN7Unigine2VR36getMotionPredictionVelocityTimeDeltaEv");
-    private static final MemorySegment F57 = Native.symbol("_ZN7Unigine2VR27setFoveatedRenderingEnabledEb");
-    private static final MemorySegment F58 = Native.symbol("_ZN7Unigine2VR26isFoveatedRenderingEnabledEv");
-    private static final MemorySegment F59 = Native.symbol("_ZN7Unigine2VR29setFoveatedFixedEyeCenterBiasEf");
-    private static final MemorySegment F60 = Native.symbol("_ZN7Unigine2VR29getFoveatedFixedEyeCenterBiasEv");
-    private static final MemorySegment F61 = Native.symbol("_ZN7Unigine2VR10getApiNameEv");
-    private static final MemorySegment F62 = Native.symbol("_ZN7Unigine2VR10getApiTypeEv");
-    private static final MemorySegment F63 = Native.symbol("_ZN7Unigine2VR19getInputRuntimeNameEv");
-    private static final MemorySegment F64 = Native.symbol("_ZN7Unigine2VR19getInputRuntimeTypeEv");
-    private static final MemorySegment F65 = Native.symbol("_ZN7Unigine2VR22getInputRuntimeVersionEv");
-    private static final MemorySegment F66 = Native.symbol("_ZN7Unigine2VR17getHMDRefreshRateEv");
-    private static final MemorySegment F67 = Native.symbol("_ZN7Unigine2VR16getHMDResolutionENS0_13VIEWPORT_TYPEE");
-    private static final MemorySegment F68 = Native.symbol("_ZN7Unigine2VR21getHandTrackingOffsetEv");
-    private static final MemorySegment F69 = Native.symbol("_ZN7Unigine2VR29isPeripheralRenderingModeUsedEv");
-    private static final MemorySegment F70 = Native.symbol("_ZN7Unigine2VR29isHandTrackingOffsetSupportedEv");
-    private static final MemorySegment F71 = Native.symbol("_ZN7Unigine2VR22hasFeatureMixedRealityEv");
-    private static final MemorySegment F72 = Native.symbol("_ZN7Unigine2VR22hasFeatureHandTrackingEv");
-    private static final MemorySegment F73 = Native.symbol("_ZN7Unigine2VR21hasFeatureEyeTrackingEv");
-    private static final MemorySegment F74 = Native.symbol("_ZN7Unigine2VR26hasFeatureMotionPredictionEv");
-    private static final MemorySegment F75 = Native.symbol("_ZN7Unigine2VR27hasFeatureFoveatedRenderingEv");
-    private static final MemorySegment F76 = Native.symbol("_ZN7Unigine2VR31hasFeatureReportProximitySensorEv");
-    private static final MemorySegment F77 = Native.symbol("_ZN7Unigine2VR29hasFeatureSupportForTreadmillEv");
-    private static final MemorySegment F78 = Native.symbol("_ZN7Unigine2VR32hasFeatureSupportForBaseStationsEv");
-    private static final MemorySegment F79 = Native.symbol("_ZN7Unigine2VR28hasFeatureSupportForTrackersEv");
-    private static final MemorySegment F80 = Native.symbol("_ZN7Unigine2VR31hasFeatureSupportForRenderModelEv");
-    private static final MemorySegment F81 = Native.symbol("_ZN7Unigine2VR41hasFeatureSupportForRenderModelComponentsEv");
-    private static final MemorySegment F82 = Native.symbol("_ZN7Unigine2VR21hasFeatureFadeToColorEv");
-    private static final MemorySegment F83 = Native.symbol("_ZN7Unigine2VR18hasFeatureFadeGridEv");
-    private static final MemorySegment F84 = Native.symbol("_ZN7Unigine2VR24hasFeatureGetAudioDeviceEv");
-    private static final MemorySegment F85 = Native.symbol("_ZN7Unigine2VR14isHMDConnectedEv");
-    private static final MemorySegment F86 = Native.symbol("_ZN7Unigine2VR24isUsingFoveatedRenderingEv");
-    private static final MemorySegment F87 = Native.symbol("_ZN7Unigine2VR11getViewportEv");
-    private static final MemorySegment F88 = Native.symbol("_ZN7Unigine2VR24isSteamVRDashboardActiveEv");
-    private static final MemorySegment F89 = Native.symbol("_ZN7Unigine2VR23getPlayerWorldTransformEv");
-    private static final MemorySegment F90 = Native.symbol("_ZN7Unigine2VR18getPlayerModelviewEv");
-    private static final MemorySegment F91 = Native.symbol("_ZN7Unigine2VR19getPlayerIModelviewEv");
-    private static final MemorySegment F92 = Native.symbol("_ZN7Unigine2VR15getFoveatedModeEv");
-    private static final MemorySegment F93 = Native.symbol("_ZN7Unigine2VR13resetZeroPoseEv");
-    private static final MemorySegment F94 = Native.symbol("_ZN7Unigine2VR11fadeToColorEfRKNS_4Math4vec4Eb");
-    private static final MemorySegment F95 = Native.symbol("_ZN7Unigine2VR8fadeGridEfb");
-    private static final MemorySegment F96 = Native.symbol("_ZN7Unigine2VR32getAbsoluteToLocalWorldTransformEv");
-    private static final MemorySegment F97 = Native.symbol("_ZN7Unigine2VR24clearScriptableMaterialsENS0_8EYE_TYPEE");
-    private static final MemorySegment F98 = Native.symbol("_ZN7Unigine2VR25getNumScriptableMaterialsENS0_8EYE_TYPEE");
-    private static final MemorySegment F99 = Native.symbol("_ZN7Unigine2VR21getScriptableMaterialENS0_8EYE_TYPEEi");
-    private static final MemorySegment F100 = Native.symbol("_ZN7Unigine2VR21setScriptableMaterialENS0_8EYE_TYPEEiRKNS_3PtrINS_8MaterialEEE");
-    private static final MemorySegment F101 = Native.symbol("_ZN7Unigine2VR24insertScriptableMaterialENS0_8EYE_TYPEEiRKNS_3PtrINS_8MaterialEEE");
-    private static final MemorySegment F102 = Native.symbol("_ZN7Unigine2VR22findScriptableMaterialENS0_8EYE_TYPEERKNS_3PtrINS_8MaterialEEE");
-    private static final MemorySegment F103 = Native.symbol("_ZN7Unigine2VR21addScriptableMaterialENS0_8EYE_TYPEERKNS_3PtrINS_8MaterialEEE");
-    private static final MemorySegment F104 = Native.symbol("_ZN7Unigine2VR24removeScriptableMaterialENS0_8EYE_TYPEEi");
-    private static final MemorySegment F105 = Native.symbol("_ZN7Unigine2VR23swapScriptableMaterialsENS0_8EYE_TYPEEii");
-    private static final MemorySegment F106 = Native.symbol("_ZN7Unigine2VR28setScriptableMaterialEnabledENS0_8EYE_TYPEEib");
-    private static final MemorySegment F107 = Native.symbol("_ZN7Unigine2VR28getScriptableMaterialEnabledENS0_8EYE_TYPEEi");
-    private static final MemorySegment F108 = Native.symbol("_ZN7Unigine2VR12setEyeOffsetENS0_8EYE_TYPEERKNS_4Math4mat4E");
-    private static final MemorySegment F109 = Native.symbol("_ZN7Unigine2VR12getEyeOffsetENS0_8EYE_TYPEE");
-    private static final MemorySegment F110 = Native.symbol("_ZN7Unigine2VR14resetEyeOffsetENS0_8EYE_TYPEE");
-    private static final MemorySegment F111 = Native.symbol("_ZN7Unigine2VR14resetEyeOffsetEv");
-    private static final MemorySegment F112 = Native.symbol("_ZN7Unigine2VR18isEyeOverriddenFOVEv");
-    private static final MemorySegment F113 = Native.symbol("_ZN7Unigine2VR17setEyeOverrideFOVEf");
-    private static final MemorySegment F114 = Native.symbol("_ZN7Unigine2VR17getEyeOverrideFOVEv");
-    private static final MemorySegment F115 = Native.symbol("_ZN7Unigine2VR19resetEyeOverrideFOVEv");
-    private static final MemorySegment F116 = Native.symbol("_ZN7Unigine2VR15getEyeNativeFOVEv");
-    private static final MemorySegment F117 = Native.symbol("_ZN7Unigine2VR32getEventDeviceRenderModelChangedEv");
-    private static final MemorySegment F118 = Native.symbol("_ZN7Unigine2VR28getEventAudioSettingsChangedEv");
-    private static final MemorySegment F119 = Native.symbol("_ZN7Unigine2VR30getEventRenderModelsVisibilityEv");
+    private static final MemorySegment F23 = Native.symbol("_ZN7Unigine2VR54setPeripheralRenderingStereoResolutionSwapchainEnabledEb");
+    private static final MemorySegment F24 = Native.symbol("_ZN7Unigine2VR53isPeripheralRenderingStereoResolutionSwapchainEnabledEv");
+    private static final MemorySegment F25 = Native.symbol("_ZN7Unigine2VR13setMirrorModeENS0_11MIRROR_MODEE");
+    private static final MemorySegment F26 = Native.symbol("_ZN7Unigine2VR13getMirrorModeEv");
+    private static final MemorySegment F27 = Native.symbol("_ZN7Unigine2VR13setMirrorCropEf");
+    private static final MemorySegment F28 = Native.symbol("_ZN7Unigine2VR13getMirrorCropEv");
+    private static final MemorySegment F29 = Native.symbol("_ZN7Unigine2VR19setMirrorCropOffsetERKNS_4Math4vec2E");
+    private static final MemorySegment F30 = Native.symbol("_ZN7Unigine2VR19getMirrorCropOffsetEv");
+    private static final MemorySegment F31 = Native.symbol("_ZN7Unigine2VR22setEmulationMirrorModeENS0_11MIRROR_MODEE");
+    private static final MemorySegment F32 = Native.symbol("_ZN7Unigine2VR22getEmulationMirrorModeEv");
+    private static final MemorySegment F33 = Native.symbol("_ZN7Unigine2VR22setEmulationMirrorCropEf");
+    private static final MemorySegment F34 = Native.symbol("_ZN7Unigine2VR22getEmulationMirrorCropEv");
+    private static final MemorySegment F35 = Native.symbol("_ZN7Unigine2VR28setEmulationMirrorCropOffsetERKNS_4Math4vec2E");
+    private static final MemorySegment F36 = Native.symbol("_ZN7Unigine2VR28getEmulationMirrorCropOffsetEv");
+    private static final MemorySegment F37 = Native.symbol("_ZN7Unigine2VR15setShowProfilerENS0_13SHOW_PROFILERE");
+    private static final MemorySegment F38 = Native.symbol("_ZN7Unigine2VR15getShowProfilerEv");
+    private static final MemorySegment F39 = Native.symbol("_ZN7Unigine2VR19setShowProfilerMiscEb");
+    private static final MemorySegment F40 = Native.symbol("_ZN7Unigine2VR18isShowProfilerMiscEv");
+    private static final MemorySegment F41 = Native.symbol("_ZN7Unigine2VR26setShowProfilerPerformanceEb");
+    private static final MemorySegment F42 = Native.symbol("_ZN7Unigine2VR25isShowProfilerPerformanceEv");
+    private static final MemorySegment F43 = Native.symbol("_ZN7Unigine2VR21setShowProfilerMemoryEb");
+    private static final MemorySegment F44 = Native.symbol("_ZN7Unigine2VR20isShowProfilerMemoryEv");
+    private static final MemorySegment F45 = Native.symbol("_ZN7Unigine2VR19setProfilerPositionENS0_17PROFILER_POSITIONE");
+    private static final MemorySegment F46 = Native.symbol("_ZN7Unigine2VR19getProfilerPositionEv");
+    private static final MemorySegment F47 = Native.symbol("_ZN7Unigine2VR26setProfilerBackgroundAlphaEi");
+    private static final MemorySegment F48 = Native.symbol("_ZN7Unigine2VR26getProfilerBackgroundAlphaEv");
+    private static final MemorySegment F49 = Native.symbol("_ZN7Unigine2VR13setWindowModeENS0_11WINDOW_MODEE");
+    private static final MemorySegment F50 = Native.symbol("_ZN7Unigine2VR13getWindowModeEv");
+    private static final MemorySegment F51 = Native.symbol("_ZN7Unigine2VR16setTrackingSpaceENS0_14TRACKING_SPACEE");
+    private static final MemorySegment F52 = Native.symbol("_ZN7Unigine2VR16getTrackingSpaceEv");
+    private static final MemorySegment F53 = Native.symbol("_ZN7Unigine2VR19setMotionPredictionEb");
+    private static final MemorySegment F54 = Native.symbol("_ZN7Unigine2VR18isMotionPredictionEv");
+    private static final MemorySegment F55 = Native.symbol("_ZN7Unigine2VR36setMotionPredictionVelocityPrecisionEf");
+    private static final MemorySegment F56 = Native.symbol("_ZN7Unigine2VR36getMotionPredictionVelocityPrecisionEv");
+    private static final MemorySegment F57 = Native.symbol("_ZN7Unigine2VR36setMotionPredictionVelocityTimeDeltaEf");
+    private static final MemorySegment F58 = Native.symbol("_ZN7Unigine2VR36getMotionPredictionVelocityTimeDeltaEv");
+    private static final MemorySegment F59 = Native.symbol("_ZN7Unigine2VR27setFoveatedRenderingEnabledEb");
+    private static final MemorySegment F60 = Native.symbol("_ZN7Unigine2VR26isFoveatedRenderingEnabledEv");
+    private static final MemorySegment F61 = Native.symbol("_ZN7Unigine2VR29setFoveatedFixedEyeCenterBiasEf");
+    private static final MemorySegment F62 = Native.symbol("_ZN7Unigine2VR29getFoveatedFixedEyeCenterBiasEv");
+    private static final MemorySegment F63 = Native.symbol("_ZN7Unigine2VR10getApiNameEv");
+    private static final MemorySegment F64 = Native.symbol("_ZN7Unigine2VR10getApiTypeEv");
+    private static final MemorySegment F65 = Native.symbol("_ZN7Unigine2VR19getInputRuntimeNameEv");
+    private static final MemorySegment F66 = Native.symbol("_ZN7Unigine2VR19getInputRuntimeTypeEv");
+    private static final MemorySegment F67 = Native.symbol("_ZN7Unigine2VR22getInputRuntimeVersionEv");
+    private static final MemorySegment F68 = Native.symbol("_ZN7Unigine2VR17getHMDRefreshRateEv");
+    private static final MemorySegment F69 = Native.symbol("_ZN7Unigine2VR20getRuntimeResolutionENS0_13VIEWPORT_TYPEE");
+    private static final MemorySegment F70 = Native.symbol("_ZN7Unigine2VR22getSwapchainResolutionENS0_13VIEWPORT_TYPEE");
+    private static final MemorySegment F71 = Native.symbol("_ZN7Unigine2VR19getRenderResolutionENS0_13VIEWPORT_TYPEE");
+    private static final MemorySegment F72 = Native.symbol("_ZN7Unigine2VR21getHandTrackingOffsetEv");
+    private static final MemorySegment F73 = Native.symbol("_ZN7Unigine2VR29isPeripheralRenderingModeUsedEv");
+    private static final MemorySegment F74 = Native.symbol("_ZN7Unigine2VR29isHandTrackingOffsetSupportedEv");
+    private static final MemorySegment F75 = Native.symbol("_ZN7Unigine2VR22hasFeatureMixedRealityEv");
+    private static final MemorySegment F76 = Native.symbol("_ZN7Unigine2VR22hasFeatureHandTrackingEv");
+    private static final MemorySegment F77 = Native.symbol("_ZN7Unigine2VR21hasFeatureEyeTrackingEv");
+    private static final MemorySegment F78 = Native.symbol("_ZN7Unigine2VR26hasFeatureMotionPredictionEv");
+    private static final MemorySegment F79 = Native.symbol("_ZN7Unigine2VR27hasFeatureFoveatedRenderingEv");
+    private static final MemorySegment F80 = Native.symbol("_ZN7Unigine2VR31hasFeatureReportProximitySensorEv");
+    private static final MemorySegment F81 = Native.symbol("_ZN7Unigine2VR29hasFeatureSupportForTreadmillEv");
+    private static final MemorySegment F82 = Native.symbol("_ZN7Unigine2VR32hasFeatureSupportForBaseStationsEv");
+    private static final MemorySegment F83 = Native.symbol("_ZN7Unigine2VR28hasFeatureSupportForTrackersEv");
+    private static final MemorySegment F84 = Native.symbol("_ZN7Unigine2VR31hasFeatureSupportForRenderModelEv");
+    private static final MemorySegment F85 = Native.symbol("_ZN7Unigine2VR41hasFeatureSupportForRenderModelComponentsEv");
+    private static final MemorySegment F86 = Native.symbol("_ZN7Unigine2VR21hasFeatureFadeToColorEv");
+    private static final MemorySegment F87 = Native.symbol("_ZN7Unigine2VR18hasFeatureFadeGridEv");
+    private static final MemorySegment F88 = Native.symbol("_ZN7Unigine2VR24hasFeatureGetAudioDeviceEv");
+    private static final MemorySegment F89 = Native.symbol("_ZN7Unigine2VR14isHMDConnectedEv");
+    private static final MemorySegment F90 = Native.symbol("_ZN7Unigine2VR24isUsingFoveatedRenderingEv");
+    private static final MemorySegment F91 = Native.symbol("_ZN7Unigine2VR11getViewportEv");
+    private static final MemorySegment F92 = Native.symbol("_ZN7Unigine2VR24isSteamVRDashboardActiveEv");
+    private static final MemorySegment F93 = Native.symbol("_ZN7Unigine2VR23getPlayerWorldTransformEv");
+    private static final MemorySegment F94 = Native.symbol("_ZN7Unigine2VR18getPlayerModelviewEv");
+    private static final MemorySegment F95 = Native.symbol("_ZN7Unigine2VR19getPlayerIModelviewEv");
+    private static final MemorySegment F96 = Native.symbol("_ZN7Unigine2VR15getFoveatedModeEv");
+    private static final MemorySegment F97 = Native.symbol("_ZN7Unigine2VR13resetZeroPoseEv");
+    private static final MemorySegment F98 = Native.symbol("_ZN7Unigine2VR11fadeToColorEfRKNS_4Math4vec4Eb");
+    private static final MemorySegment F99 = Native.symbol("_ZN7Unigine2VR8fadeGridEfb");
+    private static final MemorySegment F100 = Native.symbol("_ZN7Unigine2VR32getAbsoluteToLocalWorldTransformEv");
+    private static final MemorySegment F101 = Native.symbol("_ZN7Unigine2VR24clearScriptableMaterialsENS0_8EYE_TYPEE");
+    private static final MemorySegment F102 = Native.symbol("_ZN7Unigine2VR25getNumScriptableMaterialsENS0_8EYE_TYPEE");
+    private static final MemorySegment F103 = Native.symbol("_ZN7Unigine2VR21getScriptableMaterialENS0_8EYE_TYPEEi");
+    private static final MemorySegment F104 = Native.symbol("_ZN7Unigine2VR21setScriptableMaterialENS0_8EYE_TYPEEiRKNS_3PtrINS_8MaterialEEE");
+    private static final MemorySegment F105 = Native.symbol("_ZN7Unigine2VR24insertScriptableMaterialENS0_8EYE_TYPEEiRKNS_3PtrINS_8MaterialEEE");
+    private static final MemorySegment F106 = Native.symbol("_ZN7Unigine2VR22findScriptableMaterialENS0_8EYE_TYPEERKNS_3PtrINS_8MaterialEEE");
+    private static final MemorySegment F107 = Native.symbol("_ZN7Unigine2VR21addScriptableMaterialENS0_8EYE_TYPEERKNS_3PtrINS_8MaterialEEE");
+    private static final MemorySegment F108 = Native.symbol("_ZN7Unigine2VR24removeScriptableMaterialENS0_8EYE_TYPEEi");
+    private static final MemorySegment F109 = Native.symbol("_ZN7Unigine2VR23swapScriptableMaterialsENS0_8EYE_TYPEEii");
+    private static final MemorySegment F110 = Native.symbol("_ZN7Unigine2VR28setScriptableMaterialEnabledENS0_8EYE_TYPEEib");
+    private static final MemorySegment F111 = Native.symbol("_ZN7Unigine2VR28getScriptableMaterialEnabledENS0_8EYE_TYPEEi");
+    private static final MemorySegment F112 = Native.symbol("_ZN7Unigine2VR12setEyeOffsetENS0_8EYE_TYPEERKNS_4Math4mat4E");
+    private static final MemorySegment F113 = Native.symbol("_ZN7Unigine2VR12getEyeOffsetENS0_8EYE_TYPEE");
+    private static final MemorySegment F114 = Native.symbol("_ZN7Unigine2VR14resetEyeOffsetENS0_8EYE_TYPEE");
+    private static final MemorySegment F115 = Native.symbol("_ZN7Unigine2VR14resetEyeOffsetEv");
+    private static final MemorySegment F116 = Native.symbol("_ZN7Unigine2VR18isEyeOverriddenFOVEv");
+    private static final MemorySegment F117 = Native.symbol("_ZN7Unigine2VR17setEyeOverrideFOVEf");
+    private static final MemorySegment F118 = Native.symbol("_ZN7Unigine2VR17getEyeOverrideFOVEv");
+    private static final MemorySegment F119 = Native.symbol("_ZN7Unigine2VR19resetEyeOverrideFOVEv");
+    private static final MemorySegment F120 = Native.symbol("_ZN7Unigine2VR15getEyeNativeFOVEv");
+    private static final MemorySegment F121 = Native.symbol("_ZN7Unigine2VR32getEventDeviceRenderModelChangedEv");
+    private static final MemorySegment F122 = Native.symbol("_ZN7Unigine2VR28getEventAudioSettingsChangedEv");
+    private static final MemorySegment F123 = Native.symbol("_ZN7Unigine2VR30getEventRenderModelsVisibilityEv");
 
     private VR() {}
 
@@ -562,10 +566,28 @@ public final class VR {
         }
     }
 
+    /** {@code void setPeripheralRenderingStereoResolutionSwapchainEnabled(bool enabled)} */
+    public static void setPeripheralRenderingStereoResolutionSwapchainEnabled(boolean enabled) {
+        try {
+            Shapes.V_Z.H.invokeExact(F23, enabled);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        }
+    }
+
+    /** {@code bool isPeripheralRenderingStereoResolutionSwapchainEnabled()} */
+    public static boolean isPeripheralRenderingStereoResolutionSwapchainEnabled() {
+        try {
+            return (boolean) Shapes.Z_.H.invokeExact(F24);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        }
+    }
+
     /** {@code void setMirrorMode(VR::MIRROR_MODE mode)} */
     public static void setMirrorMode(VR.MIRROR_MODE mode) {
         try {
-            Shapes.V_I.H.invokeExact(F23, mode.value());
+            Shapes.V_I.H.invokeExact(F25, mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -574,7 +596,7 @@ public final class VR {
     /** {@code VR::MIRROR_MODE getMirrorMode()} */
     public static VR.MIRROR_MODE getMirrorMode() {
         try {
-            return VR.MIRROR_MODE.of((int) Shapes.I_.H.invokeExact(F24));
+            return VR.MIRROR_MODE.of((int) Shapes.I_.H.invokeExact(F26));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -583,7 +605,7 @@ public final class VR {
     /** {@code void setMirrorCrop(float crop)} */
     public static void setMirrorCrop(float crop) {
         try {
-            Shapes.V_F.H.invokeExact(F25, crop);
+            Shapes.V_F.H.invokeExact(F27, crop);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -592,7 +614,7 @@ public final class VR {
     /** {@code float getMirrorCrop()} */
     public static float getMirrorCrop() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F26);
+            return (float) Shapes.F_.H.invokeExact(F28);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -601,7 +623,7 @@ public final class VR {
     /** {@code void setMirrorCropOffset(const Math::vec2 & offset)} */
     public static void setMirrorCropOffset(Vec2f offset) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F27, s.in(Vec2f.CODEC, offset));
+            Shapes.V_A.H.invokeExact(F29, s.in(Vec2f.CODEC, offset));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -610,7 +632,7 @@ public final class VR {
     /** {@code Math::vec2 getMirrorCropOffset()} */
     public static Vec2f getMirrorCropOffset() {
         try (Scratch s = Scratch.push()) {
-            return Vec2f.CODEC.read((MemorySegment) Shapes.f2_.H.invokeExact(F28, (SegmentAllocator) s), 0);
+            return Vec2f.CODEC.read((MemorySegment) Shapes.f2_.H.invokeExact(F30, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -619,7 +641,7 @@ public final class VR {
     /** {@code void setEmulationMirrorMode(VR::MIRROR_MODE mode)} */
     public static void setEmulationMirrorMode(VR.MIRROR_MODE mode) {
         try {
-            Shapes.V_I.H.invokeExact(F29, mode.value());
+            Shapes.V_I.H.invokeExact(F31, mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -628,7 +650,7 @@ public final class VR {
     /** {@code VR::MIRROR_MODE getEmulationMirrorMode()} */
     public static VR.MIRROR_MODE getEmulationMirrorMode() {
         try {
-            return VR.MIRROR_MODE.of((int) Shapes.I_.H.invokeExact(F30));
+            return VR.MIRROR_MODE.of((int) Shapes.I_.H.invokeExact(F32));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -637,7 +659,7 @@ public final class VR {
     /** {@code void setEmulationMirrorCrop(float crop)} */
     public static void setEmulationMirrorCrop(float crop) {
         try {
-            Shapes.V_F.H.invokeExact(F31, crop);
+            Shapes.V_F.H.invokeExact(F33, crop);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -646,7 +668,7 @@ public final class VR {
     /** {@code float getEmulationMirrorCrop()} */
     public static float getEmulationMirrorCrop() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F32);
+            return (float) Shapes.F_.H.invokeExact(F34);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -655,7 +677,7 @@ public final class VR {
     /** {@code void setEmulationMirrorCropOffset(const Math::vec2 & offset)} */
     public static void setEmulationMirrorCropOffset(Vec2f offset) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_A.H.invokeExact(F33, s.in(Vec2f.CODEC, offset));
+            Shapes.V_A.H.invokeExact(F35, s.in(Vec2f.CODEC, offset));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -664,7 +686,7 @@ public final class VR {
     /** {@code Math::vec2 getEmulationMirrorCropOffset()} */
     public static Vec2f getEmulationMirrorCropOffset() {
         try (Scratch s = Scratch.push()) {
-            return Vec2f.CODEC.read((MemorySegment) Shapes.f2_.H.invokeExact(F34, (SegmentAllocator) s), 0);
+            return Vec2f.CODEC.read((MemorySegment) Shapes.f2_.H.invokeExact(F36, (SegmentAllocator) s), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -673,7 +695,7 @@ public final class VR {
     /** {@code void setShowProfiler(VR::SHOW_PROFILER profiler)} */
     public static void setShowProfiler(VR.SHOW_PROFILER profiler) {
         try {
-            Shapes.V_I.H.invokeExact(F35, profiler.value());
+            Shapes.V_I.H.invokeExact(F37, profiler.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -682,7 +704,7 @@ public final class VR {
     /** {@code VR::SHOW_PROFILER getShowProfiler()} */
     public static VR.SHOW_PROFILER getShowProfiler() {
         try {
-            return VR.SHOW_PROFILER.of((int) Shapes.I_.H.invokeExact(F36));
+            return VR.SHOW_PROFILER.of((int) Shapes.I_.H.invokeExact(F38));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -691,7 +713,7 @@ public final class VR {
     /** {@code void setShowProfilerMisc(bool misc)} */
     public static void setShowProfilerMisc(boolean misc) {
         try {
-            Shapes.V_Z.H.invokeExact(F37, misc);
+            Shapes.V_Z.H.invokeExact(F39, misc);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -700,7 +722,7 @@ public final class VR {
     /** {@code bool isShowProfilerMisc()} */
     public static boolean isShowProfilerMisc() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F38);
+            return (boolean) Shapes.Z_.H.invokeExact(F40);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -709,7 +731,7 @@ public final class VR {
     /** {@code void setShowProfilerPerformance(bool performance)} */
     public static void setShowProfilerPerformance(boolean performance) {
         try {
-            Shapes.V_Z.H.invokeExact(F39, performance);
+            Shapes.V_Z.H.invokeExact(F41, performance);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -718,7 +740,7 @@ public final class VR {
     /** {@code bool isShowProfilerPerformance()} */
     public static boolean isShowProfilerPerformance() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F40);
+            return (boolean) Shapes.Z_.H.invokeExact(F42);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -727,7 +749,7 @@ public final class VR {
     /** {@code void setShowProfilerMemory(bool memory)} */
     public static void setShowProfilerMemory(boolean memory) {
         try {
-            Shapes.V_Z.H.invokeExact(F41, memory);
+            Shapes.V_Z.H.invokeExact(F43, memory);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -736,7 +758,7 @@ public final class VR {
     /** {@code bool isShowProfilerMemory()} */
     public static boolean isShowProfilerMemory() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F42);
+            return (boolean) Shapes.Z_.H.invokeExact(F44);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -745,7 +767,7 @@ public final class VR {
     /** {@code void setProfilerPosition(VR::PROFILER_POSITION position)} */
     public static void setProfilerPosition(VR.PROFILER_POSITION position) {
         try {
-            Shapes.V_I.H.invokeExact(F43, position.value());
+            Shapes.V_I.H.invokeExact(F45, position.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -754,7 +776,7 @@ public final class VR {
     /** {@code VR::PROFILER_POSITION getProfilerPosition()} */
     public static VR.PROFILER_POSITION getProfilerPosition() {
         try {
-            return VR.PROFILER_POSITION.of((int) Shapes.I_.H.invokeExact(F44));
+            return VR.PROFILER_POSITION.of((int) Shapes.I_.H.invokeExact(F46));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -763,7 +785,7 @@ public final class VR {
     /** {@code void setProfilerBackgroundAlpha(int alpha)} */
     public static void setProfilerBackgroundAlpha(int alpha) {
         try {
-            Shapes.V_I.H.invokeExact(F45, alpha);
+            Shapes.V_I.H.invokeExact(F47, alpha);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -772,7 +794,7 @@ public final class VR {
     /** {@code int getProfilerBackgroundAlpha()} */
     public static int getProfilerBackgroundAlpha() {
         try {
-            return (int) Shapes.I_.H.invokeExact(F46);
+            return (int) Shapes.I_.H.invokeExact(F48);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -781,7 +803,7 @@ public final class VR {
     /** {@code void setWindowMode(VR::WINDOW_MODE mode)} */
     public static void setWindowMode(VR.WINDOW_MODE mode) {
         try {
-            Shapes.V_I.H.invokeExact(F47, mode.value());
+            Shapes.V_I.H.invokeExact(F49, mode.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -790,7 +812,7 @@ public final class VR {
     /** {@code VR::WINDOW_MODE getWindowMode()} */
     public static VR.WINDOW_MODE getWindowMode() {
         try {
-            return VR.WINDOW_MODE.of((int) Shapes.I_.H.invokeExact(F48));
+            return VR.WINDOW_MODE.of((int) Shapes.I_.H.invokeExact(F50));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -799,7 +821,7 @@ public final class VR {
     /** {@code void setTrackingSpace(VR::TRACKING_SPACE space)} */
     public static void setTrackingSpace(VR.TRACKING_SPACE space) {
         try {
-            Shapes.V_I.H.invokeExact(F49, space.value());
+            Shapes.V_I.H.invokeExact(F51, space.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -808,7 +830,7 @@ public final class VR {
     /** {@code VR::TRACKING_SPACE getTrackingSpace()} */
     public static VR.TRACKING_SPACE getTrackingSpace() {
         try {
-            return VR.TRACKING_SPACE.of((int) Shapes.I_.H.invokeExact(F50));
+            return VR.TRACKING_SPACE.of((int) Shapes.I_.H.invokeExact(F52));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -817,7 +839,7 @@ public final class VR {
     /** {@code void setMotionPrediction(bool prediction)} */
     public static void setMotionPrediction(boolean prediction) {
         try {
-            Shapes.V_Z.H.invokeExact(F51, prediction);
+            Shapes.V_Z.H.invokeExact(F53, prediction);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -826,7 +848,7 @@ public final class VR {
     /** {@code bool isMotionPrediction()} */
     public static boolean isMotionPrediction() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F52);
+            return (boolean) Shapes.Z_.H.invokeExact(F54);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -835,7 +857,7 @@ public final class VR {
     /** {@code void setMotionPredictionVelocityPrecision(float precision)} */
     public static void setMotionPredictionVelocityPrecision(float precision) {
         try {
-            Shapes.V_F.H.invokeExact(F53, precision);
+            Shapes.V_F.H.invokeExact(F55, precision);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -844,7 +866,7 @@ public final class VR {
     /** {@code float getMotionPredictionVelocityPrecision()} */
     public static float getMotionPredictionVelocityPrecision() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F54);
+            return (float) Shapes.F_.H.invokeExact(F56);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -853,7 +875,7 @@ public final class VR {
     /** {@code void setMotionPredictionVelocityTimeDelta(float delta)} */
     public static void setMotionPredictionVelocityTimeDelta(float delta) {
         try {
-            Shapes.V_F.H.invokeExact(F55, delta);
+            Shapes.V_F.H.invokeExact(F57, delta);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -862,7 +884,7 @@ public final class VR {
     /** {@code float getMotionPredictionVelocityTimeDelta()} */
     public static float getMotionPredictionVelocityTimeDelta() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F56);
+            return (float) Shapes.F_.H.invokeExact(F58);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -871,7 +893,7 @@ public final class VR {
     /** {@code void setFoveatedRenderingEnabled(bool enabled)} */
     public static void setFoveatedRenderingEnabled(boolean enabled) {
         try {
-            Shapes.V_Z.H.invokeExact(F57, enabled);
+            Shapes.V_Z.H.invokeExact(F59, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -880,7 +902,7 @@ public final class VR {
     /** {@code bool isFoveatedRenderingEnabled()} */
     public static boolean isFoveatedRenderingEnabled() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F58);
+            return (boolean) Shapes.Z_.H.invokeExact(F60);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -889,7 +911,7 @@ public final class VR {
     /** {@code void setFoveatedFixedEyeCenterBias(float bias)} */
     public static void setFoveatedFixedEyeCenterBias(float bias) {
         try {
-            Shapes.V_F.H.invokeExact(F59, bias);
+            Shapes.V_F.H.invokeExact(F61, bias);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -898,7 +920,7 @@ public final class VR {
     /** {@code float getFoveatedFixedEyeCenterBias()} */
     public static float getFoveatedFixedEyeCenterBias() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F60);
+            return (float) Shapes.F_.H.invokeExact(F62);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -907,7 +929,7 @@ public final class VR {
     /** {@code const char * getApiName()} */
     public static String getApiName() {
         try {
-            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F61));
+            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F63));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -916,7 +938,7 @@ public final class VR {
     /** {@code VR::API getApiType()} */
     public static VR.API getApiType() {
         try {
-            return VR.API.of((int) Shapes.I_.H.invokeExact(F62));
+            return VR.API.of((int) Shapes.I_.H.invokeExact(F64));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -925,7 +947,7 @@ public final class VR {
     /** {@code const char * getInputRuntimeName()} */
     public static String getInputRuntimeName() {
         try {
-            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F63));
+            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F65));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -934,7 +956,7 @@ public final class VR {
     /** {@code VR::RUNTIME_TYPE getInputRuntimeType()} */
     public static VR.RUNTIME_TYPE getInputRuntimeType() {
         try {
-            return VR.RUNTIME_TYPE.of((int) Shapes.I_.H.invokeExact(F64));
+            return VR.RUNTIME_TYPE.of((int) Shapes.I_.H.invokeExact(F66));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -943,7 +965,7 @@ public final class VR {
     /** {@code const char * getInputRuntimeVersion()} */
     public static String getInputRuntimeVersion() {
         try {
-            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F65));
+            return Native.string((MemorySegment) Shapes.A_.H.invokeExact(F67));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -952,16 +974,34 @@ public final class VR {
     /** {@code float getHMDRefreshRate()} */
     public static float getHMDRefreshRate() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F66);
+            return (float) Shapes.F_.H.invokeExact(F68);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
     }
 
-    /** {@code Math::ivec2 getHMDResolution(VR::VIEWPORT_TYPE viewport_type)} */
-    public static Vec2i getHMDResolution(VR.VIEWPORT_TYPE viewport_type) {
+    /** {@code Math::ivec2 getRuntimeResolution(VR::VIEWPORT_TYPE viewport_type)} */
+    public static Vec2i getRuntimeResolution(VR.VIEWPORT_TYPE viewport_type) {
         try (Scratch s = Scratch.push()) {
-            return Vec2i.CODEC.read((MemorySegment) Shapes.i2_I.H.invokeExact(F67, (SegmentAllocator) s, viewport_type.value()), 0);
+            return Vec2i.CODEC.read((MemorySegment) Shapes.i2_I.H.invokeExact(F69, (SegmentAllocator) s, viewport_type.value()), 0);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        }
+    }
+
+    /** {@code Math::ivec2 getSwapchainResolution(VR::VIEWPORT_TYPE viewport_type)} */
+    public static Vec2i getSwapchainResolution(VR.VIEWPORT_TYPE viewport_type) {
+        try (Scratch s = Scratch.push()) {
+            return Vec2i.CODEC.read((MemorySegment) Shapes.i2_I.H.invokeExact(F70, (SegmentAllocator) s, viewport_type.value()), 0);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        }
+    }
+
+    /** {@code Math::ivec2 getRenderResolution(VR::VIEWPORT_TYPE viewport_type)} */
+    public static Vec2i getRenderResolution(VR.VIEWPORT_TYPE viewport_type) {
+        try (Scratch s = Scratch.push()) {
+            return Vec2i.CODEC.read((MemorySegment) Shapes.i2_I.H.invokeExact(F71, (SegmentAllocator) s, viewport_type.value()), 0);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -971,7 +1011,7 @@ public final class VR {
     public static Vec3d getHandTrackingOffset() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(32, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F68, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F72, r);
             return Codec.take(Vec3d.CODEC, r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -981,7 +1021,7 @@ public final class VR {
     /** {@code bool isPeripheralRenderingModeUsed()} */
     public static boolean isPeripheralRenderingModeUsed() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F69);
+            return (boolean) Shapes.Z_.H.invokeExact(F73);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -990,7 +1030,7 @@ public final class VR {
     /** {@code bool isHandTrackingOffsetSupported()} */
     public static boolean isHandTrackingOffsetSupported() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F70);
+            return (boolean) Shapes.Z_.H.invokeExact(F74);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -999,7 +1039,7 @@ public final class VR {
     /** {@code bool hasFeatureMixedReality()} */
     public static boolean hasFeatureMixedReality() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F71);
+            return (boolean) Shapes.Z_.H.invokeExact(F75);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1008,7 +1048,7 @@ public final class VR {
     /** {@code bool hasFeatureHandTracking()} */
     public static boolean hasFeatureHandTracking() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F72);
+            return (boolean) Shapes.Z_.H.invokeExact(F76);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1017,7 +1057,7 @@ public final class VR {
     /** {@code bool hasFeatureEyeTracking()} */
     public static boolean hasFeatureEyeTracking() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F73);
+            return (boolean) Shapes.Z_.H.invokeExact(F77);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1026,7 +1066,7 @@ public final class VR {
     /** {@code bool hasFeatureMotionPrediction()} */
     public static boolean hasFeatureMotionPrediction() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F74);
+            return (boolean) Shapes.Z_.H.invokeExact(F78);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1035,7 +1075,7 @@ public final class VR {
     /** {@code bool hasFeatureFoveatedRendering()} */
     public static boolean hasFeatureFoveatedRendering() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F75);
+            return (boolean) Shapes.Z_.H.invokeExact(F79);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1044,7 +1084,7 @@ public final class VR {
     /** {@code bool hasFeatureReportProximitySensor()} */
     public static boolean hasFeatureReportProximitySensor() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F76);
+            return (boolean) Shapes.Z_.H.invokeExact(F80);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1053,7 +1093,7 @@ public final class VR {
     /** {@code bool hasFeatureSupportForTreadmill()} */
     public static boolean hasFeatureSupportForTreadmill() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F77);
+            return (boolean) Shapes.Z_.H.invokeExact(F81);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1062,7 +1102,7 @@ public final class VR {
     /** {@code bool hasFeatureSupportForBaseStations()} */
     public static boolean hasFeatureSupportForBaseStations() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F78);
+            return (boolean) Shapes.Z_.H.invokeExact(F82);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1071,7 +1111,7 @@ public final class VR {
     /** {@code bool hasFeatureSupportForTrackers()} */
     public static boolean hasFeatureSupportForTrackers() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F79);
+            return (boolean) Shapes.Z_.H.invokeExact(F83);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1080,7 +1120,7 @@ public final class VR {
     /** {@code bool hasFeatureSupportForRenderModel()} */
     public static boolean hasFeatureSupportForRenderModel() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F80);
+            return (boolean) Shapes.Z_.H.invokeExact(F84);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1089,7 +1129,7 @@ public final class VR {
     /** {@code bool hasFeatureSupportForRenderModelComponents()} */
     public static boolean hasFeatureSupportForRenderModelComponents() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F81);
+            return (boolean) Shapes.Z_.H.invokeExact(F85);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1098,7 +1138,7 @@ public final class VR {
     /** {@code bool hasFeatureFadeToColor()} */
     public static boolean hasFeatureFadeToColor() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F82);
+            return (boolean) Shapes.Z_.H.invokeExact(F86);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1107,7 +1147,7 @@ public final class VR {
     /** {@code bool hasFeatureFadeGrid()} */
     public static boolean hasFeatureFadeGrid() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F83);
+            return (boolean) Shapes.Z_.H.invokeExact(F87);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1116,7 +1156,7 @@ public final class VR {
     /** {@code bool hasFeatureGetAudioDevice()} */
     public static boolean hasFeatureGetAudioDevice() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F84);
+            return (boolean) Shapes.Z_.H.invokeExact(F88);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1125,7 +1165,7 @@ public final class VR {
     /** {@code bool isHMDConnected()} */
     public static boolean isHMDConnected() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F85);
+            return (boolean) Shapes.Z_.H.invokeExact(F89);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1134,7 +1174,7 @@ public final class VR {
     /** {@code bool isUsingFoveatedRendering()} */
     public static boolean isUsingFoveatedRendering() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F86);
+            return (boolean) Shapes.Z_.H.invokeExact(F90);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1144,7 +1184,7 @@ public final class VR {
     public static Viewport getViewport() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F87, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F91, r);
             return (Viewport) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -1154,7 +1194,7 @@ public final class VR {
     /** {@code bool isSteamVRDashboardActive()} */
     public static boolean isSteamVRDashboardActive() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F88);
+            return (boolean) Shapes.Z_.H.invokeExact(F92);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1164,7 +1204,7 @@ public final class VR {
     public static Mat4d getPlayerWorldTransform() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(96, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F89, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F93, r);
             return Codec.take(Mat4d.CODEC, r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -1175,7 +1215,7 @@ public final class VR {
     public static Mat4d getPlayerModelview() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(96, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F90, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F94, r);
             return Codec.take(Mat4d.CODEC, r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -1186,7 +1226,7 @@ public final class VR {
     public static Mat4d getPlayerIModelview() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(96, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F91, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F95, r);
             return Codec.take(Mat4d.CODEC, r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -1196,7 +1236,7 @@ public final class VR {
     /** {@code VR::FOVEATED_MODE getFoveatedMode()} */
     public static VR.FOVEATED_MODE getFoveatedMode() {
         try {
-            return VR.FOVEATED_MODE.of((int) Shapes.I_.H.invokeExact(F92));
+            return VR.FOVEATED_MODE.of((int) Shapes.I_.H.invokeExact(F96));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1205,7 +1245,7 @@ public final class VR {
     /** {@code bool resetZeroPose()} */
     public static boolean resetZeroPose() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F93);
+            return (boolean) Shapes.Z_.H.invokeExact(F97);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1214,7 +1254,7 @@ public final class VR {
     /** {@code void fadeToColor(float seconds, const Math::vec4 & color, bool background)} */
     public static void fadeToColor(float seconds, Vec4f color, boolean background) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_FAZ.H.invokeExact(F94, seconds, s.in(Vec4f.CODEC, color), background);
+            Shapes.V_FAZ.H.invokeExact(F98, seconds, s.in(Vec4f.CODEC, color), background);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1223,7 +1263,7 @@ public final class VR {
     /** {@code void fadeGrid(float seconds, bool fade_in)} */
     public static void fadeGrid(float seconds, boolean fade_in) {
         try {
-            Shapes.V_FZ.H.invokeExact(F95, seconds, fade_in);
+            Shapes.V_FZ.H.invokeExact(F99, seconds, fade_in);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1233,7 +1273,7 @@ public final class VR {
     public static Mat4d getAbsoluteToLocalWorldTransform() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(96, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F96, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F100, r);
             return Codec.take(Mat4d.CODEC, r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -1243,7 +1283,7 @@ public final class VR {
     /** {@code void clearScriptableMaterials(VR::EYE_TYPE eye)} */
     public static void clearScriptableMaterials(VR.EYE_TYPE eye) {
         try {
-            Shapes.V_I.H.invokeExact(F97, eye.value());
+            Shapes.V_I.H.invokeExact(F101, eye.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1252,7 +1292,7 @@ public final class VR {
     /** {@code int getNumScriptableMaterials(VR::EYE_TYPE eye)} */
     public static int getNumScriptableMaterials(VR.EYE_TYPE eye) {
         try {
-            return (int) Shapes.I_I.H.invokeExact(F98, eye.value());
+            return (int) Shapes.I_I.H.invokeExact(F102, eye.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1262,7 +1302,7 @@ public final class VR {
     public static Material getScriptableMaterial(VR.EYE_TYPE eye, int num) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AII.H.invokeExact(F99, r, eye.value(), num);
+            MemorySegment ignored = (MemorySegment) Shapes.A_AII.H.invokeExact(F103, r, eye.value(), num);
             return (Material) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -1272,7 +1312,7 @@ public final class VR {
     /** {@code void setScriptableMaterial(VR::EYE_TYPE eye, int num, const Ptr<Material> & material)} */
     public static void setScriptableMaterial(VR.EYE_TYPE eye, int num, Material material) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_IIA.H.invokeExact(F100, eye.value(), num, s.cell(material));
+            Shapes.V_IIA.H.invokeExact(F104, eye.value(), num, s.cell(material));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1281,7 +1321,7 @@ public final class VR {
     /** {@code void insertScriptableMaterial(VR::EYE_TYPE eye, int num, const Ptr<Material> & material)} */
     public static void insertScriptableMaterial(VR.EYE_TYPE eye, int num, Material material) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_IIA.H.invokeExact(F101, eye.value(), num, s.cell(material));
+            Shapes.V_IIA.H.invokeExact(F105, eye.value(), num, s.cell(material));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1290,7 +1330,7 @@ public final class VR {
     /** {@code int findScriptableMaterial(VR::EYE_TYPE eye, const Ptr<Material> & material)} */
     public static int findScriptableMaterial(VR.EYE_TYPE eye, Material material) {
         try (Scratch s = Scratch.push()) {
-            return (int) Shapes.I_IA.H.invokeExact(F102, eye.value(), s.cell(material));
+            return (int) Shapes.I_IA.H.invokeExact(F106, eye.value(), s.cell(material));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1299,7 +1339,7 @@ public final class VR {
     /** {@code void addScriptableMaterial(VR::EYE_TYPE eye, const Ptr<Material> & material)} */
     public static void addScriptableMaterial(VR.EYE_TYPE eye, Material material) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_IA.H.invokeExact(F103, eye.value(), s.cell(material));
+            Shapes.V_IA.H.invokeExact(F107, eye.value(), s.cell(material));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1308,7 +1348,7 @@ public final class VR {
     /** {@code void removeScriptableMaterial(VR::EYE_TYPE eye, int num)} */
     public static void removeScriptableMaterial(VR.EYE_TYPE eye, int num) {
         try {
-            Shapes.V_II.H.invokeExact(F104, eye.value(), num);
+            Shapes.V_II.H.invokeExact(F108, eye.value(), num);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1317,7 +1357,7 @@ public final class VR {
     /** {@code void swapScriptableMaterials(VR::EYE_TYPE eye, int num_0, int num_1)} */
     public static void swapScriptableMaterials(VR.EYE_TYPE eye, int num_0, int num_1) {
         try {
-            Shapes.V_III.H.invokeExact(F105, eye.value(), num_0, num_1);
+            Shapes.V_III.H.invokeExact(F109, eye.value(), num_0, num_1);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1326,7 +1366,7 @@ public final class VR {
     /** {@code void setScriptableMaterialEnabled(VR::EYE_TYPE eye, int num, bool enabled)} */
     public static void setScriptableMaterialEnabled(VR.EYE_TYPE eye, int num, boolean enabled) {
         try {
-            Shapes.V_IIZ.H.invokeExact(F106, eye.value(), num, enabled);
+            Shapes.V_IIZ.H.invokeExact(F110, eye.value(), num, enabled);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1335,7 +1375,7 @@ public final class VR {
     /** {@code bool getScriptableMaterialEnabled(VR::EYE_TYPE eye, int num)} */
     public static boolean getScriptableMaterialEnabled(VR.EYE_TYPE eye, int num) {
         try {
-            return (boolean) Shapes.Z_II.H.invokeExact(F107, eye.value(), num);
+            return (boolean) Shapes.Z_II.H.invokeExact(F111, eye.value(), num);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1344,7 +1384,7 @@ public final class VR {
     /** {@code void setEyeOffset(VR::EYE_TYPE eye, const Math::mat4 & offset)} */
     public static void setEyeOffset(VR.EYE_TYPE eye, Mat4f offset) {
         try (Scratch s = Scratch.push()) {
-            Shapes.V_IA.H.invokeExact(F108, eye.value(), s.in(Mat4f.CODEC, offset));
+            Shapes.V_IA.H.invokeExact(F112, eye.value(), s.in(Mat4f.CODEC, offset));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1354,7 +1394,7 @@ public final class VR {
     public static Mat4f getEyeOffset(VR.EYE_TYPE eye) {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(64, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_AI.H.invokeExact(F109, r, eye.value());
+            MemorySegment ignored = (MemorySegment) Shapes.A_AI.H.invokeExact(F113, r, eye.value());
             return Codec.take(Mat4f.CODEC, r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -1364,7 +1404,7 @@ public final class VR {
     /** {@code void resetEyeOffset(VR::EYE_TYPE eye)} */
     public static void resetEyeOffset(VR.EYE_TYPE eye) {
         try {
-            Shapes.V_I.H.invokeExact(F110, eye.value());
+            Shapes.V_I.H.invokeExact(F114, eye.value());
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1373,7 +1413,7 @@ public final class VR {
     /** {@code void resetEyeOffset()} */
     public static void resetEyeOffset() {
         try {
-            Shapes.V_.H.invokeExact(F111);
+            Shapes.V_.H.invokeExact(F115);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1382,7 +1422,7 @@ public final class VR {
     /** {@code bool isEyeOverriddenFOV()} */
     public static boolean isEyeOverriddenFOV() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F112);
+            return (boolean) Shapes.Z_.H.invokeExact(F116);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1391,7 +1431,7 @@ public final class VR {
     /** {@code void setEyeOverrideFOV(float eyeoverridefov)} */
     public static void setEyeOverrideFOV(float eyeoverridefov) {
         try {
-            Shapes.V_F.H.invokeExact(F113, eyeoverridefov);
+            Shapes.V_F.H.invokeExact(F117, eyeoverridefov);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1400,7 +1440,7 @@ public final class VR {
     /** {@code float getEyeOverrideFOV()} */
     public static float getEyeOverrideFOV() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F114);
+            return (float) Shapes.F_.H.invokeExact(F118);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1409,7 +1449,7 @@ public final class VR {
     /** {@code void resetEyeOverrideFOV()} */
     public static void resetEyeOverrideFOV() {
         try {
-            Shapes.V_.H.invokeExact(F115);
+            Shapes.V_.H.invokeExact(F119);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1418,7 +1458,7 @@ public final class VR {
     /** {@code float getEyeNativeFOV()} */
     public static float getEyeNativeFOV() {
         try {
-            return (float) Shapes.F_.H.invokeExact(F116);
+            return (float) Shapes.F_.H.invokeExact(F120);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1427,7 +1467,7 @@ public final class VR {
     /** {@code Event<int> & getEventDeviceRenderModelChanged()} */
     public static Event1<Integer> getEventDeviceRenderModelChanged() {
         try {
-            return new Event1<>((MemorySegment) Shapes.A_.H.invokeExact(F117), null, EventArg.byValue(Codec.INT));
+            return new Event1<>((MemorySegment) Shapes.A_.H.invokeExact(F121), null, EventArg.byValue(Codec.INT));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1436,7 +1476,7 @@ public final class VR {
     /** {@code Event<> & getEventAudioSettingsChanged()} */
     public static Event0 getEventAudioSettingsChanged() {
         try {
-            return new Event0((MemorySegment) Shapes.A_.H.invokeExact(F118), null);
+            return new Event0((MemorySegment) Shapes.A_.H.invokeExact(F122), null);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -1445,14 +1485,24 @@ public final class VR {
     /** {@code Event<bool> & getEventRenderModelsVisibility()} */
     public static Event1<Boolean> getEventRenderModelsVisibility() {
         try {
-            return new Event1<>((MemorySegment) Shapes.A_.H.invokeExact(F119), null, EventArg.byValue(Codec.BOOLEAN));
+            return new Event1<>((MemorySegment) Shapes.A_.H.invokeExact(F123), null, EventArg.byValue(Codec.BOOLEAN));
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
     }
 
     /** Uses the C++ default arguments: {@code VR.VIEWPORT_TYPE.VIEWPORT_TYPE_CONTEXT}. */
-    public static Vec2i getHMDResolution() {
-        return getHMDResolution(VR.VIEWPORT_TYPE.VIEWPORT_TYPE_CONTEXT);
+    public static Vec2i getRuntimeResolution() {
+        return getRuntimeResolution(VR.VIEWPORT_TYPE.VIEWPORT_TYPE_CONTEXT);
+    }
+
+    /** Uses the C++ default arguments: {@code VR.VIEWPORT_TYPE.VIEWPORT_TYPE_CONTEXT}. */
+    public static Vec2i getSwapchainResolution() {
+        return getSwapchainResolution(VR.VIEWPORT_TYPE.VIEWPORT_TYPE_CONTEXT);
+    }
+
+    /** Uses the C++ default arguments: {@code VR.VIEWPORT_TYPE.VIEWPORT_TYPE_CONTEXT}. */
+    public static Vec2i getRenderResolution() {
+        return getRenderResolution(VR.VIEWPORT_TYPE.VIEWPORT_TYPE_CONTEXT);
     }
 }

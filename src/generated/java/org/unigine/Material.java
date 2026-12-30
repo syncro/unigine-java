@@ -357,6 +357,8 @@ public class Material extends NativeObject {
     private static final MemorySegment F227 = Native.symbol("_ZN7Unigine8Material12renderScreenENS_6Render4PASSE");
     private static final MemorySegment F228 = Native.symbol("_ZN7Unigine8Material13renderComputeEPKciii");
     private static final MemorySegment F229 = Native.symbol("_ZN7Unigine8Material13renderComputeENS_6Render4PASSEiii");
+    private static final MemorySegment F230 = Native.symbol("_ZN7Unigine8Material21renderComputeIndirectEPKcRKNS_3PtrINS_16StructuredBufferEEEi");
+    private static final MemorySegment F231 = Native.symbol("_ZN7Unigine8Material21renderComputeIndirectENS_6Render4PASSERKNS_3PtrINS_16StructuredBufferEEEi");
 
     protected Material(long address) { super(address); }
 
@@ -3021,6 +3023,28 @@ public class Material extends NativeObject {
         }
     }
 
+    /** {@code bool renderComputeIndirect(const char * pass_name, const Ptr<StructuredBuffer> & args, int byte_offset)} */
+    public boolean renderComputeIndirect(String pass_name, StructuredBuffer args, int byte_offset) {
+        try (Scratch s = Scratch.push()) {
+            return (boolean) Shapes.Z_AAAI.H.invokeExact(F230, self(), s.utf8(pass_name), s.cell(args), byte_offset);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
+    /** {@code void renderComputeIndirect(Render::PASS pass, const Ptr<StructuredBuffer> & args, int byte_offset)} */
+    public void renderComputeIndirect(Render.PASS pass, StructuredBuffer args, int byte_offset) {
+        try (Scratch s = Scratch.push()) {
+            Shapes.V_AIAI.H.invokeExact(F231, self(), pass.value(), s.cell(args), byte_offset);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        } finally {
+            Reference.reachabilityFence(this);
+        }
+    }
+
     /** Uses the C++ default arguments: {@code true}. */
     public boolean setParent(Material material) {
         return setParent(material, true);
@@ -3089,5 +3113,15 @@ public class Material extends NativeObject {
     /** Uses the C++ default arguments: {@code 1, 1, 1}. */
     public void renderCompute(Render.PASS pass) {
         renderCompute(pass, 1, 1, 1);
+    }
+
+    /** Uses the C++ default arguments: {@code 0}. */
+    public boolean renderComputeIndirect(String pass_name, StructuredBuffer args) {
+        return renderComputeIndirect(pass_name, args, 0);
+    }
+
+    /** Uses the C++ default arguments: {@code 0}. */
+    public void renderComputeIndirect(Render.PASS pass, StructuredBuffer args) {
+        renderComputeIndirect(pass, args, 0);
     }
 }

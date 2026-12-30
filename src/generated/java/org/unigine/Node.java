@@ -316,7 +316,6 @@ public class Node extends NativeObject {
         SOUND_REVERB(79),
         NUM_NODES(80);
 
-        public static final TYPE NUM_OBSTACLES = ANY_TYPE;
         public static final TYPE NODE_BEGIN = NODE_DUMMY;
         public static final TYPE DUMMY = NODE_DUMMY;
         public static final TYPE NUM_GEODETICS = NODE_LAYER;
@@ -326,6 +325,7 @@ public class Node extends NativeObject {
         public static final TYPE NUM_SOUNDS = NODE_TRIGGER;
         public static final TYPE TRIGGER = NODE_TRIGGER;
         public static final TYPE NUM_DECALS = NODE_REFERENCE;
+        public static final TYPE NUM_OBSTACLES = NODE_REFERENCE;
         public static final TYPE REFERENCE = NODE_REFERENCE;
         public static final TYPE NUM_PLAYERS = NODE_EXTERN;
         public static final TYPE EXTERN = NODE_EXTERN;

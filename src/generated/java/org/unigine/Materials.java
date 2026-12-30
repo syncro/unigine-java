@@ -28,21 +28,22 @@ public final class Materials {
     private static final MemorySegment F14 = Native.symbol("_ZN7Unigine9Materials13saveMaterialsEv");
     private static final MemorySegment F15 = Native.symbol("_ZN7Unigine9Materials23setPrecompileAllShadersEb");
     private static final MemorySegment F16 = Native.symbol("_ZN7Unigine9Materials22isPrecompileAllShadersEv");
-    private static final MemorySegment F17 = Native.symbol("_ZN7Unigine9Materials15reloadMaterialsEv");
-    private static final MemorySegment F18 = Native.symbol("_ZN7Unigine9Materials15destroyTexturesEv");
-    private static final MemorySegment F19 = Native.symbol("_ZN7Unigine9Materials21createRenderMaterialsEv");
-    private static final MemorySegment F20 = Native.symbol("_ZN7Unigine9Materials22createShaderCacheAsyncEv");
-    private static final MemorySegment F21 = Native.symbol("_ZN7Unigine9Materials22createShaderCacheForceEv");
-    private static final MemorySegment F22 = Native.symbol("_ZN7Unigine9Materials13createShadersEv");
-    private static final MemorySegment F23 = Native.symbol("_ZN7Unigine9Materials22createShadersFromCacheEv");
-    private static final MemorySegment F24 = Native.symbol("_ZN7Unigine9Materials14destroyShadersEv");
-    private static final MemorySegment F25 = Native.symbol("_ZN7Unigine9Materials18isShadersCompilingEv");
-    private static final MemorySegment F26 = Native.symbol("_ZN7Unigine9Materials21flushShadersCompilingEv");
-    private static final MemorySegment F27 = Native.symbol("_ZN7Unigine9Materials21getMaterialParametersEv");
-    private static final MemorySegment F28 = Native.symbol("_ZN7Unigine9Materials22getMaterialFeatureBitsEj");
-    private static final MemorySegment F29 = Native.symbol("_ZN7Unigine9Materials15getMaterialMaskEj");
-    private static final MemorySegment F30 = Native.symbol("_ZN7Unigine9Materials19getEventBeginReloadEv");
-    private static final MemorySegment F31 = Native.symbol("_ZN7Unigine9Materials17getEventEndReloadEv");
+    private static final MemorySegment F17 = Native.symbol("_ZN7Unigine9Materials28isPrecompileAllShadersActiveEv");
+    private static final MemorySegment F18 = Native.symbol("_ZN7Unigine9Materials15reloadMaterialsEv");
+    private static final MemorySegment F19 = Native.symbol("_ZN7Unigine9Materials15destroyTexturesEv");
+    private static final MemorySegment F20 = Native.symbol("_ZN7Unigine9Materials21createRenderMaterialsEv");
+    private static final MemorySegment F21 = Native.symbol("_ZN7Unigine9Materials22createShaderCacheAsyncEv");
+    private static final MemorySegment F22 = Native.symbol("_ZN7Unigine9Materials22createShaderCacheForceEv");
+    private static final MemorySegment F23 = Native.symbol("_ZN7Unigine9Materials13createShadersEv");
+    private static final MemorySegment F24 = Native.symbol("_ZN7Unigine9Materials22createShadersFromCacheEv");
+    private static final MemorySegment F25 = Native.symbol("_ZN7Unigine9Materials14destroyShadersEv");
+    private static final MemorySegment F26 = Native.symbol("_ZN7Unigine9Materials18isShadersCompilingEv");
+    private static final MemorySegment F27 = Native.symbol("_ZN7Unigine9Materials21flushShadersCompilingEv");
+    private static final MemorySegment F28 = Native.symbol("_ZN7Unigine9Materials21getMaterialParametersEv");
+    private static final MemorySegment F29 = Native.symbol("_ZN7Unigine9Materials22getMaterialFeatureBitsEj");
+    private static final MemorySegment F30 = Native.symbol("_ZN7Unigine9Materials15getMaterialMaskEj");
+    private static final MemorySegment F31 = Native.symbol("_ZN7Unigine9Materials19getEventBeginReloadEv");
+    private static final MemorySegment F32 = Native.symbol("_ZN7Unigine9Materials17getEventEndReloadEv");
 
     private Materials() {}
 
@@ -213,10 +214,19 @@ public final class Materials {
         }
     }
 
+    /** {@code bool isPrecompileAllShadersActive()} */
+    public static boolean isPrecompileAllShadersActive() {
+        try {
+            return (boolean) Shapes.Z_.H.invokeExact(F17);
+        } catch (Throwable t) {
+            throw Native.rethrow(t);
+        }
+    }
+
     /** {@code void reloadMaterials()} */
     public static void reloadMaterials() {
         try {
-            Shapes.V_.H.invokeExact(F17);
+            Shapes.V_.H.invokeExact(F18);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -225,7 +235,7 @@ public final class Materials {
     /** {@code void destroyTextures()} */
     public static void destroyTextures() {
         try {
-            Shapes.V_.H.invokeExact(F18);
+            Shapes.V_.H.invokeExact(F19);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -234,7 +244,7 @@ public final class Materials {
     /** {@code void createRenderMaterials()} */
     public static void createRenderMaterials() {
         try {
-            Shapes.V_.H.invokeExact(F19);
+            Shapes.V_.H.invokeExact(F20);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -243,7 +253,7 @@ public final class Materials {
     /** {@code void createShaderCacheAsync()} */
     public static void createShaderCacheAsync() {
         try {
-            Shapes.V_.H.invokeExact(F20);
+            Shapes.V_.H.invokeExact(F21);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -252,7 +262,7 @@ public final class Materials {
     /** {@code void createShaderCacheForce()} */
     public static void createShaderCacheForce() {
         try {
-            Shapes.V_.H.invokeExact(F21);
+            Shapes.V_.H.invokeExact(F22);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -261,7 +271,7 @@ public final class Materials {
     /** {@code void createShaders()} */
     public static void createShaders() {
         try {
-            Shapes.V_.H.invokeExact(F22);
+            Shapes.V_.H.invokeExact(F23);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -270,7 +280,7 @@ public final class Materials {
     /** {@code void createShadersFromCache()} */
     public static void createShadersFromCache() {
         try {
-            Shapes.V_.H.invokeExact(F23);
+            Shapes.V_.H.invokeExact(F24);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -279,7 +289,7 @@ public final class Materials {
     /** {@code void destroyShaders()} */
     public static void destroyShaders() {
         try {
-            Shapes.V_.H.invokeExact(F24);
+            Shapes.V_.H.invokeExact(F25);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -288,7 +298,7 @@ public final class Materials {
     /** {@code bool isShadersCompiling()} */
     public static boolean isShadersCompiling() {
         try {
-            return (boolean) Shapes.Z_.H.invokeExact(F25);
+            return (boolean) Shapes.Z_.H.invokeExact(F26);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -297,7 +307,7 @@ public final class Materials {
     /** {@code void flushShadersCompiling()} */
     public static void flushShadersCompiling() {
         try {
-            Shapes.V_.H.invokeExact(F26);
+            Shapes.V_.H.invokeExact(F27);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -307,7 +317,7 @@ public final class Materials {
     public static CustomParameterLayout getMaterialParameters() {
         try (Scratch s = Scratch.push()) {
             MemorySegment r = s.allocate(8, 16);
-            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F27, r);
+            MemorySegment ignored = (MemorySegment) Shapes.A_A.H.invokeExact(F28, r);
             return (CustomParameterLayout) NativeObject.adopt(r);
         } catch (Throwable t) {
             throw Native.rethrow(t);
@@ -317,7 +327,7 @@ public final class Materials {
     /** {@code unsigned int getMaterialFeatureBits(unsigned int material_id)} */
     public static int getMaterialFeatureBits(int material_id) {
         try {
-            return (int) Shapes.I_I.H.invokeExact(F28, material_id);
+            return (int) Shapes.I_I.H.invokeExact(F29, material_id);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -326,7 +336,7 @@ public final class Materials {
     /** {@code unsigned int getMaterialMask(unsigned int material_id)} */
     public static int getMaterialMask(int material_id) {
         try {
-            return (int) Shapes.I_I.H.invokeExact(F29, material_id);
+            return (int) Shapes.I_I.H.invokeExact(F30, material_id);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -335,7 +345,7 @@ public final class Materials {
     /** {@code Event<> & getEventBeginReload()} */
     public static Event0 getEventBeginReload() {
         try {
-            return new Event0((MemorySegment) Shapes.A_.H.invokeExact(F30), null);
+            return new Event0((MemorySegment) Shapes.A_.H.invokeExact(F31), null);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
@@ -344,7 +354,7 @@ public final class Materials {
     /** {@code Event<> & getEventEndReload()} */
     public static Event0 getEventEndReload() {
         try {
-            return new Event0((MemorySegment) Shapes.A_.H.invokeExact(F31), null);
+            return new Event0((MemorySegment) Shapes.A_.H.invokeExact(F32), null);
         } catch (Throwable t) {
             throw Native.rethrow(t);
         }
