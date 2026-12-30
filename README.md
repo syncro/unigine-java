@@ -149,3 +149,7 @@ Found by the test sweeps and reproduced with plain C++ programs, on 2.22.0.0:
 
 - `WidgetButton.getImage()` and `getStyleImage()` on a button without an image
 - `Json.getVec4()`, `getDVec4()` and `getIVec4()` on a 3-element array
+
+## License
+
+[MIT](LICENSE). It covers this project only, not UNIGINE itself, which has its own [license](https://unigine.com/en/company/legal/).
