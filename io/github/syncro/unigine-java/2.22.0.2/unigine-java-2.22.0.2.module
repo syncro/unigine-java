@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.syncro",
+    "module": "unigine-java",
+    "version": "2.22.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "unigine-java-2.22.0.2.jar",
+          "url": "unigine-java-2.22.0.2.jar",
+          "size": 3203340,
+          "sha512": "0c2e3bd5becbc61310f84cbb5b30b9fee45281fd4570c3c9cdbec1a87d61e113b497b39298222e6806b465286b995b979bc0ec817dcbb032d32c4d0e19432845",
+          "sha256": "0ceca22f722ad7cdbad4f4cd6b6ac523ecb8f768bc0bbb68192f81fc7cb86d6f",
+          "sha1": "43f36884874dce0404e148897dd6f7635713fdfc",
+          "md5": "26c5c5810a12ad00564dd1d7829fcc81"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "unigine-java-2.22.0.2.jar",
+          "url": "unigine-java-2.22.0.2.jar",
+          "size": 3203340,
+          "sha512": "0c2e3bd5becbc61310f84cbb5b30b9fee45281fd4570c3c9cdbec1a87d61e113b497b39298222e6806b465286b995b979bc0ec817dcbb032d32c4d0e19432845",
+          "sha256": "0ceca22f722ad7cdbad4f4cd6b6ac523ecb8f768bc0bbb68192f81fc7cb86d6f",
+          "sha1": "43f36884874dce0404e148897dd6f7635713fdfc",
+          "md5": "26c5c5810a12ad00564dd1d7829fcc81"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "unigine-java-2.22.0.2-sources.jar",
+          "url": "unigine-java-2.22.0.2-sources.jar",
+          "size": 1004030,
+          "sha512": "89f312103517d6513b722d4ea00b4f1ddbf71afb27af353a0f1842e419d422d423029e6962806c634853a1d5530fbe03e7fe075310cdcfb5ca7933020c665f95",
+          "sha256": "54a88d5ec810802883acc07cd55746b02ac1940cb12fc7695363b7b18ba98d5c",
+          "sha1": "f1d10f10fe4463cfcbb8014b56424b7dd7aee772",
+          "md5": "38d8608f7632a19bf42918bc26a30f73"
+        }
+      ]
+    }
+  ]
+}
