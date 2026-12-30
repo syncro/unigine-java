@@ -111,13 +111,21 @@ Names match the C++ API, so the UNIGINE C++ documentation applies. What differs:
 | `Unigine::Object` | `SceneObject` |
 | `vec3`, `dvec3`/`Vec3`, `ivec3`, `mat4`, `dmat4`/`Mat4` | records `Vec3f`, `Vec3d`, `Vec3i`, `Mat4f`, `Mat4d` in `org.unigine.math` |
 | `const char *`, `String` | `String` (UTF-8) |
-| `Vector<T> &` | a mutable `List<T>`, updated in place |
+| `Vector<T> &` | any mutable `java.util.List<T>`, updated in place: `ArrayList`, `java.util.Vector`, ... |
 | `T &` (output) | `Ref<T>` |
 | `Variable` | `Variable.of(value)` |
 | `getEventX().connect(...)` | the same, with a lambda; returns an `EventConnection` |
 | default arguments | overloads |
 | `unsigned` types | the signed Java type with the same bits |
 | other raw pointers | `MemorySegment` |
+
+```java
+List<Node> list = new ArrayList<>();
+World.getRootNodes(list);
+
+Vector<Node> vector = new Vector<>();       // java.util.Vector works too
+World.getRootNodes(vector);
+```
 
 An overload whose Java signature would clash gets a trailing `_`, for example `World.getIntersection_(bounds, objects)`.
 
