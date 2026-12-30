@@ -13,6 +13,12 @@
   <name>unigine-java</name>
   <description>Unofficial Java (FFM API) bindings for the UNIGINE 2.22 engine</description>
   <url>https://github.com/syncro/unigine-java</url>
+  <licenses>
+    <license>
+      <name>MIT License</name>
+      <url>https://opensource.org/license/mit</url>
+    </license>
+  </licenses>
   <scm>
     <url>https://github.com/syncro/unigine-java</url>
   </scm>
