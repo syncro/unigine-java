@@ -25,8 +25,8 @@ try (Engine engine = Engine.init(Engine.options().dataPath(data))) {
 ## Requirements
 
 - Linux x86-64. JDK 22 or newer at run time; building this repository uses JDK 25, which Gradle downloads if needed
-- UNIGINE, **double precision**, and the SDK Browser running and signed in. The library version is the SDK
-  release it was built for, and they have to match:
+- UNIGINE, **double precision**. The library version is the SDK release it was built for, and they have to match
+- For development builds of the engine, the SDK Browser running and signed in
 
 | unigine-java | UNIGINE SDK |
 |---|---|
@@ -42,8 +42,9 @@ applies to it. `src/generated/java` is derived from the declarations in the UNIG
 
 1. Install the [UNIGINE SDK Browser](https://unigine.com/get-unigine/), sign in and install SDK 2.22.0.2.
 2. Create a C++ project: *Templates*, choose a template, *Create Project*, set *Precision* to *Double*.
-3. Keep the SDK Browser running. Without it the Community edition shows "Failed to connect to SDK Browser", or, when headless,
-   quits by itself after a few seconds.
+3. Keep the SDK Browser running while you develop. The engine library in a project's `bin/` is a development build, which checks
+   the license through the SDK Browser: without it a window shows "Failed to connect to SDK Browser", and a headless run quits by
+   itself after a few seconds. Release builds of the engine, in `bin/` of the SDK itself, do not need the SDK Browser.
 
 The project directory, the one with `bin/`, `data/` and `include/`, is called `<project>` below.
 
