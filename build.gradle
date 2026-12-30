@@ -8,10 +8,10 @@ version = '2.22.0.2'    // the UNIGINE SDK release; fixes of the bindings alone 
 
 repositories { mavenCentral() }
 
-// UNIGINE project directory (the one with bin/, data/ and include/): -PunigineSdk=..., gradle.properties or $UNIGINE_SDK
-def sdkPath = providers.gradleProperty('unigineSdk').orElse(providers.environmentVariable('UNIGINE_SDK'))
-def sdk = sdkPath.getOrElse('UNIGINE_SDK-is-not-set')
-def needsSdk = { if (!sdkPath.present) throw new GradleException('Set unigineSdk or UNIGINE_SDK to a UNIGINE project directory') }
+// UNIGINE project directory (the one with bin/, data/ and include/): -PunigineSdkBrowserProject=..., gradle.properties or $UNIGINE_SDK_BROWSER_PROJECT
+def sdkPath = providers.gradleProperty('unigineSdkBrowserProject').orElse(providers.environmentVariable('UNIGINE_SDK_BROWSER_PROJECT'))
+def sdk = sdkPath.getOrElse('UNIGINE_SDK_BROWSER_PROJECT-is-not-set')
+def needsSdk = { if (!sdkPath.present) throw new GradleException('Set unigineSdkBrowserProject or UNIGINE_SDK_BROWSER_PROJECT to a UNIGINE project directory') }
 
 java {
     toolchain { languageVersion = JavaLanguageVersion.of(25) }

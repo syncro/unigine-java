@@ -1,5 +1,5 @@
 # Copy to gradle.properties and adjust.
 # A UNIGINE 2.22 double precision project directory, with bin/, data/ and include/
-unigineSdk=/path/to/unigine/project
+unigineSdkBrowserProject=/path/to/unigine/project
 # Only for ./gradlew generate: a Python with the libclang package
 python=python3

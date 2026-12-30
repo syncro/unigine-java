@@ -105,7 +105,7 @@ plugins (see [How it works](#how-it-works)).
 
 ## Building from source
 
-Copy `gradle.properties.example` to `gradle.properties` and set `unigineSdk` to `<project>`, or set `UNIGINE_SDK`.
+Copy `gradle.properties.example` to `gradle.properties` and set `unigineSdkBrowserProject` to `<project>`, or set `UNIGINE_SDK_BROWSER_PROJECT`.
 
 ```bash
 ./gradlew build                                 # includes 26 tests against the real engine, headless
